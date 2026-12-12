@@ -1,0 +1,61 @@
+;   MEGA-CC (Molecular Evolutionary Genetics Analysis Compute Core)
+;
+;   Suggested Citation for MEGA-CC 12:
+;
+;   Kumar S, Stecher G, Suleski M, Sanderford M, Sharma S, and Tamura K.
+;   Molecular Evolutionary Genetics Analysis Version 12 for adaptive and green computing.
+;   Molecular Biology and Evolution (2024) 41:1-9
+;
+;   Kumar S, Stecher G, Peterson D, and Tamura K
+;   MEGA-CC: Computing Core of Molecular Evolutionary Genetics Analysis Program for Automated and Iterative Data Analysis
+;   Bioinformatics (2012) 28:2685-2686 (Epub 2012 Aug 24)
+
+[Application Info]
+
+	Version                                 = 12.0.15
+	Build                                   = 12251022-x86_64
+	User Interface                          = CommandLine
+	Operating System                        = windows
+
+[General Info]
+
+	Data Type                               = amino acid
+	No. of Taxa                             =       56
+	No. of Sites                            =      151
+	Data File                               = 'D:\Github\Any\ABC\mega\02_alignments\RT_expanded.meg'
+	Settings File                           = 'D:\Github\Any\ABC\mega\settings\NJ_protein_no_bootstrap.mao'
+	Command Line                            = C:\Program Files\MEGACC\megacc.exe -a D:\Github\Any\ABC\mega\settings\NJ_protein_no_bootstrap.mao -d D:\Github\Any\ABC\mega\02_alignments\RT_expanded.meg -o D:\Github\Any\ABC\mega\04_MEGACC_results\RT_expanded_NJ_no_bootstrap -s
+
+[Analysis Settings]
+
+	Analysis                                = Phylogeny Reconstruction
+	Scope                                   = All Selected Taxa
+	Statistical Method                      = Neighbor-joining
+	Test of Phylogeny                       = None
+	No. of Bootstrap Replications           = Not Applicable
+	Substitutions Type                      = Amino acid
+	Model/Method                            = Poisson model
+	Rates among Sites                       = Uniform Rates
+	Gamma Parameter                         = Not Applicable
+	Pattern among Lineages                  = Same (Homogeneous)
+	Gaps/Missing Data Treatment             = Complete deletion
+	Site Coverage Cutoff (%)                = Not Applicable
+	Number of Threads                       = 2
+	Has Time Limit                          = False
+	Maximum Execution Time                  = -1
+	datatype                                = snProtein
+	MissingBaseSymbol                       = ?
+	IdenticalBaseSymbol                     = .
+	GapSymbol                               = -
+
+[Analysis Statistics]
+
+	Start Time                              = 2026/12/12 15:31:17
+	End Time                                = 2026/12/12 15:31:19
+	Execution Time                          =    2.018 (seconds)
+	Peak Memory Used(Working Set)           =   17.855 (MB)
+	NJ Tree Search Start Time               = 2026/12/12 15:31:17
+	NJ Tree Search End Time                 = 2026/12/12 15:31:17
+	NJ Tree Search Execution Time           = 0.00E+000 (seconds)
+	NJ Tree Search Memory Used              =    0.020 (MB)
+	Sum of branch lengths                   =   15.993

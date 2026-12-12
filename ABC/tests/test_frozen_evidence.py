@@ -80,5 +80,27 @@ class FrozenEvidenceTests(unittest.TestCase):
         for name in ['histones_expanded','RT_expanded','RT_cellular']:
             self.assertEqual((ROOT/'results/expansion_v2'/(name+'.ufboot')).read_text().count(';'),1000)
 
+    def test_notepad_and_mega_exports_preserve_inputs(self):
+        for entry in json.loads((ROOT/'mega/export_manifest.json').read_text(encoding='utf8')):
+            if entry['kind'].startswith('raw_'):
+                self.assertEqual((ROOT/entry['file']).read_bytes(),(ROOT/entry['source']).read_bytes())
+        for name,n,sites in [('histones_expanded',79,89),('RT_expanded',56,151),('wheat_family_7',7,195)]:
+            lines=(ROOT/'mega/02_alignments'/(name+'.meg')).read_text().splitlines()
+            self.assertTrue(lines[0].upper()=='#MEGA')
+            self.assertEqual(sum(x.startswith('#') for x in lines)-1,n)
+            seqs=[x for x in lines if x and not x.startswith(('#','!'))]
+            self.assertEqual({len(x) for x in seqs},{sites})
+
+    def test_megacc_completed_three_real_analyses(self):
+        folder=ROOT/'mega/04_MEGACC_results'
+        jobs=json.loads((folder/'run_manifest.json').read_text(encoding='utf8'))
+        self.assertEqual(len(jobs),3)
+        self.assertTrue(all(x['status']=='PASS' and x['returncode']==0 for x in jobs))
+        for x in jobs:
+            summary=(folder/(x['name']+'_NJ_MEGA12_summary.txt')).read_text(encoding='utf8')
+            self.assertIn('Bootstrap Replicates',summary)
+            self.assertNotIn('\tError:',summary)
+            self.assertTrue((folder/(x['name']+'_NJ_MEGA12.nwk')).is_file())
+
 
 if __name__=='__main__':unittest.main()

@@ -1,0 +1,63 @@
+;   MEGA-CC (Molecular Evolutionary Genetics Analysis Compute Core)
+;
+;   Suggested Citation for MEGA-CC 12:
+;
+;   Kumar S, Stecher G, Suleski M, Sanderford M, Sharma S, and Tamura K.
+;   Molecular Evolutionary Genetics Analysis Version 12 for adaptive and green computing.
+;   Molecular Biology and Evolution (2024) 41:1-9
+;
+;   Kumar S, Stecher G, Peterson D, and Tamura K
+;   MEGA-CC: Computing Core of Molecular Evolutionary Genetics Analysis Program for Automated and Iterative Data Analysis
+;   Bioinformatics (2012) 28:2685-2686 (Epub 2012 Aug 24)
+
+[Application Info]
+
+	Version                                 = 12.0.15
+	Build                                   = 12251022-x86_64
+	User Interface                          = CommandLine
+	Operating System                        = windows
+
+[General Info]
+
+	Data Type                               = nucleotide (non-coding)
+	No. of Taxa                             =        7
+	No. of Sites                            =      195
+	Data File                               = 'D:\Github\Any\ABC\mega\02_alignments\wheat_family_7.meg'
+	Settings File                           = 'D:\Github\Any\ABC\mega\settings\NJ_DNA_1000.mao'
+	Command Line                            = C:\Program Files\MEGACC\megacc.exe -a D:\Github\Any\ABC\mega\settings\NJ_DNA_1000.mao -d D:\Github\Any\ABC\mega\02_alignments\wheat_family_7.meg -o D:\Github\Any\ABC\mega\04_MEGACC_results\wheat_family_NJ_MEGA12 -s
+
+[Analysis Settings]
+
+	Analysis                                = Phylogeny Reconstruction
+	Scope                                   = All Selected Taxa
+	Statistical Method                      = Neighbor-joining
+	Test of Phylogeny                       = Standard Bootstrap (slow)
+	Bootstrap Replicates                    = 1000
+	Substitutions Type                      = Nucleotide
+	Model/Method                            = p-distance
+	Substitutions to Include                = d: Transitions + Transversions
+	Rates among Sites                       = Uniform Rates
+	Gamma Parameter                         = Not Applicable
+	Pattern among Lineages                  = Same (Homogeneous)
+	Gaps/Missing Data Treatment             = Complete deletion
+	Site Coverage Cutoff (%)                = Not Applicable
+	Number of Threads                       = 2
+	Has Time Limit                          = False
+	Maximum Execution Time                  = -1
+	datatype                                = snNucleotide
+	containsCodingNuc                       = False
+	MissingBaseSymbol                       = ?
+	IdenticalBaseSymbol                     = .
+	GapSymbol                               = -
+
+[Analysis Statistics]
+
+	Start Time                              = 2026/12/12 15:31:52
+	End Time                                = 2026/12/12 15:31:54
+	Execution Time                          =    2.030 (seconds)
+	Peak Memory Used(Working Set)           =   17.840 (MB)
+	NJ Bootstrap Start Time                 = 2026/12/12 15:31:52
+	NJ Bootstrap End Time                   = 2026/12/12 15:31:54
+	NJ Bootstrap Execution Time             =    2.015 (seconds)
+	NJ Bootstrap Memory Used                =    0.387 (MB)
+	Sum of branch lengths                   =    0.299

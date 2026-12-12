@@ -1,0 +1,59 @@
+[
+  {
+    "name": "histones_expanded",
+    "command": [
+      "C:\\Program Files\\MEGACC\\megacc.exe",
+      "-a",
+      "D:\\Github\\Any\\ABC\\mega\\settings\\NJ_protein_1000.mao",
+      "-d",
+      "D:\\Github\\Any\\ABC\\mega\\02_alignments\\histones_expanded.meg",
+      "-o",
+      "D:\\Github\\Any\\ABC\\mega\\04_MEGACC_results\\histones_expanded_NJ_MEGA12",
+      "-s"
+    ],
+    "returncode": 0,
+    "seconds": 3.006,
+    "input_sha256": "8cb1a79cc39d6e28629da405f0063268e8d8bacf252aa121855a5bcc80dc5dcd",
+    "settings_sha256": "c00679f3149d05dc356ef5414effd746210df8bab3d51e4490816302de3cb2e9",
+    "status": "PASS",
+    "bootstrap": "1000 standard replicates; not UFBoot"
+  },
+  {
+    "name": "RT_expanded",
+    "command": [
+      "C:\\Program Files\\MEGACC\\megacc.exe",
+      "-a",
+      "D:\\Github\\Any\\ABC\\mega\\settings\\NJ_protein_1000.mao",
+      "-d",
+      "D:\\Github\\Any\\ABC\\mega\\02_alignments\\RT_expanded.meg",
+      "-o",
+      "D:\\Github\\Any\\ABC\\mega\\04_MEGACC_results\\RT_expanded_NJ_MEGA12",
+      "-s"
+    ],
+    "returncode": 0,
+    "seconds": 2.69,
+    "input_sha256": "de8eb6ad9e915c07e97b69c979ffd8a411ef601a396f4e03fbc26bd827015e4b",
+    "settings_sha256": "c00679f3149d05dc356ef5414effd746210df8bab3d51e4490816302de3cb2e9",
+    "status": "PASS",
+    "bootstrap": "1000 standard replicates; not UFBoot"
+  },
+  {
+    "name": "wheat_family_7",
+    "command": [
+      "C:\\Program Files\\MEGACC\\megacc.exe",
+      "-a",
+      "D:\\Github\\Any\\ABC\\mega\\settings\\NJ_DNA_1000.mao",
+      "-d",
+      "D:\\Github\\Any\\ABC\\mega\\02_alignments\\wheat_family_7.meg",
+      "-o",
+      "D:\\Github\\Any\\ABC\\mega\\04_MEGACC_results\\wheat_family_7_NJ_MEGA12",
+      "-s"
+    ],
+    "returncode": 0,
+    "seconds": 2.091,
+    "input_sha256": "94f1e28a31b1a63755d0ba261b671e5e7242323a45aa282df79ae3e538e681b1",
+    "settings_sha256": "bb181393149615a0a880616b9494439f9669e4fb24e40c33ddae932e7e325b1c",
+    "status": "PASS",
+    "bootstrap": "1000 standard replicates; not UFBoot"
+  }
+]

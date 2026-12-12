@@ -1,0 +1,274 @@
+[
+  {
+    "file": "mega/01_raw_sequences/histones_expanded_79.fasta",
+    "source": "data/expansion_v2/histones_expanded.faa",
+    "kind": "raw_protein",
+    "sequences": 79,
+    "sites": null,
+    "sha256": "797d2890e1803756b95212beec6a1241c6e7718803ad4cbee9ab2075258580b8"
+  },
+  {
+    "file": "mega/01_raw_sequences/histones_expanded_79.fasta.txt",
+    "source": "data/expansion_v2/histones_expanded.faa",
+    "kind": "raw_protein",
+    "sequences": 79,
+    "sites": null,
+    "sha256": "797d2890e1803756b95212beec6a1241c6e7718803ad4cbee9ab2075258580b8"
+  },
+  {
+    "file": "mega/01_raw_sequences/RT_expanded_56.fasta",
+    "source": "data/expansion_v2/RT_expanded.faa",
+    "kind": "raw_protein",
+    "sequences": 56,
+    "sites": null,
+    "sha256": "cda1371404f697ec1339f99d2ba97774de5209226d58d6a7977a30821f31922c"
+  },
+  {
+    "file": "mega/01_raw_sequences/RT_expanded_56.fasta.txt",
+    "source": "data/expansion_v2/RT_expanded.faa",
+    "kind": "raw_protein",
+    "sequences": 56,
+    "sites": null,
+    "sha256": "cda1371404f697ec1339f99d2ba97774de5209226d58d6a7977a30821f31922c"
+  },
+  {
+    "file": "mega/01_raw_sequences/RT_cellular_51.fasta",
+    "source": "data/expansion_v2/RT_cellular.faa",
+    "kind": "raw_protein",
+    "sequences": 51,
+    "sites": null,
+    "sha256": "ac2802f72dec611ac67f247be29ffd65f20b5deafe3cf8e48a845aa35ef8af02"
+  },
+  {
+    "file": "mega/01_raw_sequences/RT_cellular_51.fasta.txt",
+    "source": "data/expansion_v2/RT_cellular.faa",
+    "kind": "raw_protein",
+    "sequences": 51,
+    "sites": null,
+    "sha256": "ac2802f72dec611ac67f247be29ffd65f20b5deafe3cf8e48a845aa35ef8af02"
+  },
+  {
+    "file": "mega/01_raw_sequences/histones_original_66.fasta",
+    "source": "data/inputs/histones.faa",
+    "kind": "raw_protein",
+    "sequences": 66,
+    "sites": null,
+    "sha256": "7cc4464d803dc6afd209feb2c398d39c4ea93cca5553c9af9b1ac27cab595e8e"
+  },
+  {
+    "file": "mega/01_raw_sequences/histones_original_66.fasta.txt",
+    "source": "data/inputs/histones.faa",
+    "kind": "raw_protein",
+    "sequences": 66,
+    "sites": null,
+    "sha256": "7cc4464d803dc6afd209feb2c398d39c4ea93cca5553c9af9b1ac27cab595e8e"
+  },
+  {
+    "file": "mega/01_raw_sequences/RT_original_45.fasta",
+    "source": "data/inputs/all_RT.faa",
+    "kind": "raw_protein",
+    "sequences": 45,
+    "sites": null,
+    "sha256": "44f6cc808abf73ac45ddd60d06970476f20ec8a413ae7033c3b641c7c6616d0c"
+  },
+  {
+    "file": "mega/01_raw_sequences/RT_original_45.fasta.txt",
+    "source": "data/inputs/all_RT.faa",
+    "kind": "raw_protein",
+    "sequences": 45,
+    "sites": null,
+    "sha256": "44f6cc808abf73ac45ddd60d06970476f20ec8a413ae7033c3b641c7c6616d0c"
+  },
+  {
+    "file": "mega/01_raw_sequences/satellite_queries_14_with_technical_control.fasta",
+    "source": "data/inputs/satellite_queries.fna",
+    "kind": "raw_DNA",
+    "sequences": 14,
+    "sites": null,
+    "sha256": "c32b4c170e06cec2988ead20633ba2fde843c33327f38047dd81b6f8e94df5ee"
+  },
+  {
+    "file": "mega/01_raw_sequences/satellite_queries_14_with_technical_control.fasta.txt",
+    "source": "data/inputs/satellite_queries.fna",
+    "kind": "raw_DNA",
+    "sequences": 14,
+    "sites": null,
+    "sha256": "c32b4c170e06cec2988ead20633ba2fde843c33327f38047dd81b6f8e94df5ee"
+  },
+  {
+    "file": "mega/01_raw_sequences/wheat_homologous_family_7.fasta",
+    "source": "results/reference/trees/satellite_family.fna",
+    "kind": "raw_DNA",
+    "sequences": 7,
+    "sites": null,
+    "sha256": "8255e40d2f632ce4904b5bd08bcc516446abd16961f1b76380fad9b4e49cead8"
+  },
+  {
+    "file": "mega/01_raw_sequences/wheat_homologous_family_7.fasta.txt",
+    "source": "results/reference/trees/satellite_family.fna",
+    "kind": "raw_DNA",
+    "sequences": 7,
+    "sites": null,
+    "sha256": "8255e40d2f632ce4904b5bd08bcc516446abd16961f1b76380fad9b4e49cead8"
+  },
+  {
+    "file": "mega/02_alignments/histones_expanded.fasta",
+    "source": "results/expansion_v2/histones_expanded.trim.faa",
+    "kind": "aligned_protein",
+    "sequences": 79,
+    "sites": 89,
+    "sha256": "66b0a665fc04be0ba7e680208cde75e2f3a09389be56d4c292025aa9214fc2fd"
+  },
+  {
+    "file": "mega/02_alignments/histones_expanded.meg",
+    "source": "results/expansion_v2/histones_expanded.trim.faa",
+    "kind": "MEGA_aligned_protein",
+    "sequences": 79,
+    "sites": 89,
+    "sha256": "8cb1a79cc39d6e28629da405f0063268e8d8bacf252aa121855a5bcc80dc5dcd"
+  },
+  {
+    "file": "mega/02_alignments/RT_expanded.fasta",
+    "source": "results/expansion_v2/RT_expanded.trim.faa",
+    "kind": "aligned_protein",
+    "sequences": 56,
+    "sites": 151,
+    "sha256": "af35f5663c95773975c3d282996a4da59b72ba7e4fbbb694aa6141818f55735b"
+  },
+  {
+    "file": "mega/02_alignments/RT_expanded.meg",
+    "source": "results/expansion_v2/RT_expanded.trim.faa",
+    "kind": "MEGA_aligned_protein",
+    "sequences": 56,
+    "sites": 151,
+    "sha256": "de8eb6ad9e915c07e97b69c979ffd8a411ef601a396f4e03fbc26bd827015e4b"
+  },
+  {
+    "file": "mega/02_alignments/RT_cellular.fasta",
+    "source": "results/expansion_v2/RT_cellular.trim.faa",
+    "kind": "aligned_protein",
+    "sequences": 51,
+    "sites": 221,
+    "sha256": "12b2a35da9f1ab39bd38254aacda5d3eefc2cd987dcbe60d9da2d858b03fa0b2"
+  },
+  {
+    "file": "mega/02_alignments/RT_cellular.meg",
+    "source": "results/expansion_v2/RT_cellular.trim.faa",
+    "kind": "MEGA_aligned_protein",
+    "sequences": 51,
+    "sites": 221,
+    "sha256": "bdd6cf0a93be32f6b15fe4b86471b3047cc4a4ae5e64055a458909ec61ae5478"
+  },
+  {
+    "file": "mega/02_alignments/histones_original.fasta",
+    "source": "results/reference/trees/histones.trim.faa",
+    "kind": "aligned_protein",
+    "sequences": 66,
+    "sites": 90,
+    "sha256": "8e3e2ccf88a50322796d11fe13b76beec3f9a4becaa7a7245ec935532326de43"
+  },
+  {
+    "file": "mega/02_alignments/histones_original.meg",
+    "source": "results/reference/trees/histones.trim.faa",
+    "kind": "MEGA_aligned_protein",
+    "sequences": 66,
+    "sites": 90,
+    "sha256": "ac5ff24e535b48db339fb62f1ee73ae9f64997e89973a66b908eaaeeddb17305"
+  },
+  {
+    "file": "mega/02_alignments/RT_original.fasta",
+    "source": "results/reference/trees/RT.trim.faa",
+    "kind": "aligned_protein",
+    "sequences": 45,
+    "sites": 274,
+    "sha256": "ff30d2ba95cec9afcbd8dd7e93878d9a07cd0833c7d2e9a75aafa9b85a817921"
+  },
+  {
+    "file": "mega/02_alignments/RT_original.meg",
+    "source": "results/reference/trees/RT.trim.faa",
+    "kind": "MEGA_aligned_protein",
+    "sequences": 45,
+    "sites": 274,
+    "sha256": "4a79e02a4e18498d54af637217076407b6fdb58daed8e113f75351837ec881ee"
+  },
+  {
+    "file": "mega/02_alignments/plant_CENH3_original.fasta",
+    "source": "results/reference/trees/plant_CENH3.trim.faa",
+    "kind": "aligned_protein",
+    "sequences": 27,
+    "sites": 111,
+    "sha256": "1b368ee51ed7a205aca8d6cba5f3c95db1b7bb3fbbed053aef0fe8f3037b5d86"
+  },
+  {
+    "file": "mega/02_alignments/plant_CENH3_original.meg",
+    "source": "results/reference/trees/plant_CENH3.trim.faa",
+    "kind": "MEGA_aligned_protein",
+    "sequences": 27,
+    "sites": 111,
+    "sha256": "908a9e2588e3adda80e4823fedc65a644be55a76428ec27c5d49feb2575beaae"
+  },
+  {
+    "file": "mega/02_alignments/wheat_family_7.fasta",
+    "source": "results/reference/trees/satellite_family.complete_deletion.fna",
+    "kind": "aligned_DNA",
+    "sequences": 7,
+    "sites": 195,
+    "sha256": "b7d884ef4bb1b88950d5b5b427114e3004ce309cb9234c8a4d53b0bcdb2f7f8a"
+  },
+  {
+    "file": "mega/02_alignments/wheat_family_7.meg",
+    "source": "results/reference/trees/satellite_family.complete_deletion.fna",
+    "kind": "MEGA_aligned_DNA",
+    "sequences": 7,
+    "sites": 195,
+    "sha256": "94f1e28a31b1a63755d0ba261b671e5e7242323a45aa282df79ae3e538e681b1"
+  },
+  {
+    "file": "mega/03_IQTREE_trees/histones_expanded_UFBoot.nwk",
+    "source": "results/expansion_v2/histones_expanded.treefile",
+    "kind": "IQTREE_ML_UFBoot_only",
+    "sequences": 79,
+    "sites": null,
+    "sha256": "10b2a3a0070931a455febe4061f7e1bab2c912122f3ff332d502fd9c89e9016d"
+  },
+  {
+    "file": "mega/03_IQTREE_trees/RT_expanded_UFBoot.nwk",
+    "source": "results/expansion_v2/RT_expanded.treefile",
+    "kind": "IQTREE_ML_UFBoot_only",
+    "sequences": 56,
+    "sites": null,
+    "sha256": "94ec7ae4f2e6e9139cd08e73255c3d77ed408dc495e5e30d8879041fded6e761"
+  },
+  {
+    "file": "mega/03_IQTREE_trees/RT_cellular_UFBoot.nwk",
+    "source": "results/expansion_v2/RT_cellular.treefile",
+    "kind": "IQTREE_ML_UFBoot_only",
+    "sequences": 51,
+    "sites": null,
+    "sha256": "284c92048af2b2fa581cac34974ff7d2ec3b3d99e3a87bc982a4e35ec53c3ba6"
+  },
+  {
+    "file": "mega/03_IQTREE_trees/histones_original_UFBoot.nwk",
+    "source": "results/reference/trees/histones.treefile",
+    "kind": "IQTREE_ML_UFBoot_only",
+    "sequences": 66,
+    "sites": null,
+    "sha256": "23d0c50cd8cc5024f606f5306e31d27a1d7b99e3aa9dfb68c583a4b3713c671f"
+  },
+  {
+    "file": "mega/03_IQTREE_trees/RT_original_UFBoot.nwk",
+    "source": "results/reference/trees/RT.treefile",
+    "kind": "IQTREE_ML_UFBoot_only",
+    "sequences": 45,
+    "sites": null,
+    "sha256": "a8bb9ca2f6ff23a2d2129ff8857be124154dc0b5caa507e38e34698ea3874e3d"
+  },
+  {
+    "file": "mega/03_IQTREE_trees/plant_CENH3_original_UFBoot.nwk",
+    "source": "results/reference/trees/plant_CENH3.treefile",
+    "kind": "IQTREE_ML_UFBoot_only",
+    "sequences": 27,
+    "sites": null,
+    "sha256": "992f938c475984f45c74f272f2a0df52577c91c05deb129a2e5ea385786a6978"
+  }
+]

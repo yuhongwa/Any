@@ -1,0 +1,136 @@
+sequence_id	module	organism	type	accession	source_url
+Zma_CENH3	histone	Zea mays	CENH3	NP_001105520.1	
+Osa_CENH3	histone	Oryza sativa Japonica Group	CENH3	NP_001407555.1	
+Ath_CENH3	histone	Arabidopsis thaliana	CENH3	NP_563627.1	
+Stu_CENH3	histone	Solanum tuberosum	CENH3	XP_006339687.1	
+Hsa_CENH3	histone	Homo sapiens	CENH3	NP_001800.1	
+Dme_CENH3	histone	Drosophila melanogaster	CENH3	NP_523730.2	
+Spo_CENH3	histone	Schizosaccharomyces pombe	CENH3	NP_596473.1	
+Sce_CENH3	histone	Saccharomyces cerevisiae S288C	CENH3	NP_012875.2	
+Mmu_CENH3	histone	Mus musculus	CENH3	NP_031707.1	
+Cel_CENH3	histone	Caenorhabditis elegans	CENH3	NP_499128.1	
+Pfa_CENH3	histone	Plasmodium falciparum 3D7	CENH3	XP_001350068.1	
+Tth_CENH3	histone	Tetrahymena thermophila SB210	CENH3	XP_001011273.1	
+Ppa_CENH3	histone	Physcomitrium patens	CENH3	XP_024369047.1	
+Hvu_CENH3a	histone	Hordeum vulgare subsp. vulgare	CENH3	G1APU2	
+Hvu_CENH3b	histone	Hordeum vulgare subsp. vulgare	CENH3	G1APU3	
+Cre_CENH3a	histone	Chlamydomonas reinhardtii	CENH3	A8J8Q1	
+Ath_H3	histone	Arabidopsis thaliana	H3	P59169	
+Osa_H3	histone	Oryza sativa subsp. japonica	H3	Q0JCT1	
+Zma_H3	histone	Zea mays	H3	P69246	
+Stu_H3	histone	Solanum tuberosum	H3	A0A513RB38	
+Ppa_H3	histone	Physcomitrium patens	H3	A9RDR6	
+Cre_H3	histone	Chlamydomonas reinhardtii	H3	P50564	
+Hsa_H3	histone	Homo sapiens	H3	P68431	
+Mmu_H3	histone	Mus musculus	H3	P02301	
+Dme_H3	histone	Drosophila melanogaster	H3	C0HL66	
+Cel_H3	histone	Caenorhabditis elegans	H3	P08898	
+Sce_H3	histone	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	H3	P61830	
+Spo_H3	histone	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	H3	P09988	
+Pfa_H3	histone	Plasmodium falciparum (isolate 3D7)	H3	C6KSV0	
+Tth_H3	histone	Tetrahymena thermophila (strain SB210)	H3	P41353	
+Hvu_H3	histone	Hordeum vulgare	H3	KAE8814771.1	
+Sbi_CENH3	histone	Sorghum bicolor	CENH3	XP_002441290.1	
+Sbi_H3	histone	Sorghum bicolor	H3	A0A1B6QLV9	
+Cam_CENH3	histone	Cenchrus americanus	CENH3	BAP26970.1	
+Asa_CENH3	histone	Avena sativa	CENH3	BAQ19382.1	
+Sof_CENH3	histone	Saccharum officinarum	CENH3	ANC33050.1	
+Egu_CENH3	histone	Elaeis guineensis	CENH3	XP_010931498.1	
+Egu_H3	histone	Elaeis guineensis var. tenera	H3	A0A6I9QX79	
+Pda_CENH3	histone	Phoenix dactylifera	CENH3	XP_008792454.1	
+Pda_H3	histone	Phoenix dactylifera	H3	A0A8B7BNJ8	
+Mac_CENH3	histone	Musa acuminata var. zebrina	CENH3	AKI32604.1	
+Aco_CENH3	histone	Ananas comosus	CENH3	XP_020113817.1	
+Aco_H3	histone	Ananas comosus	H3	A0A199UYP4	
+Ace_CENH3	histone	Allium cepa	CENH3	BAL45432.1	
+Peq_CENH3	histone	Phalaenopsis equestris	CENH3	XP_020572267.1	
+Bra_CENH3	histone	Brassica rapa	CENH3	NP_001288957.1	
+Bra_H3	histone	Brassica campestris	H3	A0A397YSL9	
+Dpu_CENH3	histone	Daucus pusillus	CENH3	AID21730.1	
+Ppe_CENH3	histone	Prunus persica	CENH3	XP_007219168.2	
+Ppe_H3	histone	Prunus persica	H3	A0A251NSN5	
+Vvi_CENH3	histone	Vitis vinifera	CENH3	XP_010661899.1	
+Vvi_H3	histone	Vitis vinifera	H3	Q71H73	
+Csa_CENH3	histone	Cucumis sativus	CENH3	XP_011659153.1	
+Csa_H3	histone	Cucumis sativus	H3	A0A0A0KX00	
+Cmo_CENH3	histone	Cucurbita moschata	CENH3	XP_022959605.1	
+Cmo_H3	histone	Cucurbita moschata	H3	A0A6J1ETI9	
+Ssy_CENH3a	histone	Secale sylvestre	CENH3	AUN88454.1	
+Ssy_CENH3b	histone	Secale sylvestre	CENH3	AUN88469.1	
+Tae_CENH3	histone	Triticum aestivum	CENH3	AEH95350.1	
+Tae_H3	histone	Triticum aestivum	H3	P68428	
+Dre_CENH3	histone	Danio rerio	CENH3	Q803H4	
+Dre_H3	histone	Danio rerio	H3	Q4QRF4	
+Gga_CENH3	histone	Gallus gallus	CENH3	Q6XXM1	
+Gga_H3	histone	Gallus gallus	H3	P84229	
+Xtr_CENH3	histone	Xenopus tropicalis	CENH3	Q28I31	
+Xtr_H3	histone	Xenopus tropicalis	H3	Q28D37	
+Cal_CENH3	histone	Candida albicans (strain SC5314 / ATCC MYA-2876)	CENH3	Q59LN9	https://www.uniprot.org/uniprotkb/Q59LN9/entry
+Cal_H3	histone	Candida albicans (strain SC5314 / ATCC MYA-2876)	H3	Q59VN2	https://www.uniprot.org/uniprotkb/Q59VN2/entry
+Cgl_CENH3	histone	Candida glabrata (strain ATCC 2001 / BCRC 20586 / JCM 3761 / NBRC 0622 / NRRL Y-65 / CBS 138)	CENH3	Q874J6	https://www.uniprot.org/uniprotkb/Q874J6/entry
+Cgl_H3	histone	Candida glabrata (strain ATCC 2001 / BCRC 20586 / JCM 3761 / NBRC 0622 / NRRL Y-65 / CBS 138)	H3	P61833	https://www.uniprot.org/uniprotkb/P61833/entry
+Kla_CENH3	histone	Kluyveromyces lactis (strain ATCC 8585 / CBS 2359 / DSM 70799 / NBRC 1267 / NRRL Y-1140 / WM37)	CENH3	Q6CTI2	https://www.uniprot.org/uniprotkb/Q6CTI2/entry
+Kla_H3	histone	Kluyveromyces lactis (strain ATCC 8585 / CBS 2359 / DSM 70799 / NBRC 1267 / NRRL Y-1140 / WM37)	H3	P61831	https://www.uniprot.org/uniprotkb/P61831/entry
+Yli_CENH3	histone	Yarrowia lipolytica (strain CLIB 122 / E 150)	CENH3	Q6CER9	https://www.uniprot.org/uniprotkb/Q6CER9/entry
+Yli_H3	histone	Yarrowia lipolytica (strain CLIB 122 / E 150)	H3	Q6C0C4	https://www.uniprot.org/uniprotkb/Q6C0C4/entry
+Vca_H3	histone	Volvox carteri	H3	P08437	https://www.uniprot.org/uniprotkb/P08437/entry
+Cva_H3	histone	Chlorella variabilis	H3	E1ZFV1	https://www.uniprot.org/uniprotkb/E1ZFV1/entry
+Cme_CENH3	histone	Cyanidioschyzon merolae (strain NIES-3377 / 10D)	CENH3	M1UPI1	https://www.uniprot.org/uniprotkb/M1UPI1/entry
+Cme_H3	histone	Cyanidioschyzon merolae (strain NIES-3377 / 10D)	H3	M1UTW6	https://www.uniprot.org/uniprotkb/M1UTW6/entry
+Ptr_H3	histone	Phaeodactylum tricornutum (strain CCAP 1055/1)	H3	B7FR39	https://www.uniprot.org/uniprotkb/B7FR39/entry
+AB028236_RT	RT	Tricholoma matsutake	Fungal_fish_reference		
+AF030881_RT	RT	Fugu rubripes	Fungal_fish_reference		
+AF314096_RT	RT	Pyricularia grisea	Fungal_fish_reference		
+Ale_R1093	RT	Salix purpurea	Ale		
+Ale_R1413	RT	Vitis vinifera	Ale		
+Ale_R166	RT	Citrus clementina	Ale		
+Ale_R252	RT	Capsella rubella	Ale		
+Alga_REXdb_ID13868	RT	Volvox carteri	chromo-unclass	REXdb_ID13868	https://github.com/repeatexplorer/rexdb
+Alga_REXdb_ID3860	RT	Chlamydomonas reinhardtii	Osser	REXdb_ID3860	https://github.com/repeatexplorer/rexdb
+Alga_REXdb_ID3862	RT	Volvox carteri	Osser	REXdb_ID3862	https://github.com/repeatexplorer/rexdb
+Alga_REXdb_ID9822	RT	Chlamydomonas reinhardtii	Chlamyvir	REXdb_ID9822	https://github.com/repeatexplorer/rexdb
+Athila_R5924	RT	Eutrema salsugineum	Athila		
+Athila_R6109	RT	Citrus clementina	Athila		
+Athila_R6285	RT	Vitis vinifera	Athila		
+Athila_R6536	RT	Sorghum bicolor	Athila		
+CRM_R11416	RT	Setaria italica	CRM		
+CRM_R11597	RT	Eutrema salsugineum	CRM		
+CRM_R11734	RT	Capsella rubella	CRM		
+CRM_R11907	RT	Pinus taeda	CRM		
+CRM_R11966	RT	Gossypium raimondii	CRM		
+CRM_R12003	RT	Arabidopsis thaliana	CRM		
+Galadriel_R12157	RT	Selaginella moellendorffii	Galadriel		
+Galadriel_R12188	RT	Citrus clementina	Galadriel		
+Galadriel_R12277	RT	Eucalyptus grandis	Galadriel		
+Galadriel_R12294	RT	Aquilegia coerulea	Galadriel		
+Galadriel_R12305	RT	Fragaria vesca	Galadriel		
+Galadriel_R12323	RT	Solanum tuberosum	Galadriel		
+HIV1_RT	RT	Human immunodeficiency virus type 1 group M subtype B (isolate HXB2)	Retrovirus	P04585	https://www.uniprot.org/uniprotkb/P04585/entry
+HTLV1_RT	RT	Human T-cell leukemia virus 1 (strain Japan ATK-1 subtype A)	Retrovirus	P03362	https://www.uniprot.org/uniprotkb/P03362/entry
+L34658_RT	RT	Fusarium oxysporum	Fungal_fish_reference		
+L35053_RT	RT	Pyricularia grisea	Fungal_fish_reference		
+MLV_RT	RT	Moloney murine leukemia virus (isolate Shinnick)	Retrovirus	P03355	https://www.uniprot.org/uniprotkb/P03355/entry
+PFV_RT	RT	Human spumaretrovirus	Retrovirus	P14350	https://www.uniprot.org/uniprotkb/P14350/entry
+RSV_RT	RT	Rous sarcoma virus subgroup C (strain Prague)	Retrovirus	P03354	https://www.uniprot.org/uniprotkb/P03354/entry
+Reina_R13298	RT	Triticum aestivum	Reina		
+Reina_R13371	RT	Medicago truncatula	Reina		
+Reina_R13484	RT	Boechera stricta	Reina		
+Reina_R13663	RT	Malus domestica	Reina		
+Reina_R13774	RT	Solanum tuberosum	Reina		
+Reina_R18091	RT	Cupressus sempervirens	Reina		
+Retand_R8770	RT	Eutrema salsugineum	Retand		
+Retand_R9380	RT	Citrus clementina	Retand		
+Retand_R9565	RT	Arabidopsis lyrata	Retand		
+Retand_R9701	RT	Manihot esculenta	Retand		
+SIRE_R3897	RT	Aquilegia coerulea	SIRE		
+SIRE_R4069	RT	Citrus clementina	SIRE		
+SIRE_R4106	RT	Eucalyptus grandis	SIRE		
+SIRE_R4456	RT	Medicago truncatula	SIRE		
+Sc_Ty1_RT	RT	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Yeast_Ty1	O13535	https://www.uniprot.org/uniprotkb/O13535/entry
+Sc_Ty3_RT	RT	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	Yeast_Ty3	Q7LHG5	https://www.uniprot.org/uniprotkb/Q7LHG5/entry
+Tekay_R12409	RT	Setaria italica	Tekay		
+Tekay_R12629	RT	Oryza sativa	Tekay		
+Tekay_R12693	RT	Medicago truncatula	Tekay		
+Tekay_R12910	RT	Aquilegia coerulea	Tekay		
+Tekay_R12982	RT	Sorghum bicolor	Tekay		
+Tekay_R13075	RT	Mimulus guttatus	Tekay		

@@ -28,3 +28,5 @@ docs/source_documents/** -text
 docs/source_documents/** -whitespace
 archive/** -text
 archive/** -whitespace
+mega/** -text
+mega/** -whitespace

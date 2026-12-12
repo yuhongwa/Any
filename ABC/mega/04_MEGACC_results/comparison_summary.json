@@ -1,0 +1,52 @@
+[
+  {
+    "name": "histones_expanded",
+    "taxa": 79,
+    "input_sites": 89,
+    "complete_deletion_sites_independently_counted": 79,
+    "method": "MEGA-CC12.0.15 Neighbor-joining; standard bootstrap 1000; complete deletion; Poisson for protein, p-distance for DNA",
+    "key_splits": {
+      "CENH3_H3": {
+        "split_present": true,
+        "standard_bootstrap_percent": 93.5
+      }
+    },
+    "negative_branch_lengths": 2,
+    "support_unit_original": "fraction 0-1",
+    "support_unit_export": "percent 0-100",
+    "random_seed": "MEGA default; no user-specified seed in these settings; exact bootstrap values can vary"
+  },
+  {
+    "name": "RT_expanded",
+    "taxa": 56,
+    "input_sites": 151,
+    "complete_deletion_sites_independently_counted": 90,
+    "method": "MEGA-CC12.0.15 Neighbor-joining; standard bootstrap 1000; complete deletion; Poisson for protein, p-distance for DNA",
+    "key_splits": {
+      "CRM": {
+        "split_present": true,
+        "standard_bootstrap_percent": 98.5
+      },
+      "Retroviruses": {
+        "split_present": true,
+        "standard_bootstrap_percent": 78.18
+      }
+    },
+    "negative_branch_lengths": 0,
+    "support_unit_original": "fraction 0-1",
+    "support_unit_export": "percent 0-100",
+    "random_seed": "MEGA default; no user-specified seed in these settings; exact bootstrap values can vary"
+  },
+  {
+    "name": "wheat_family_7",
+    "taxa": 7,
+    "input_sites": 195,
+    "complete_deletion_sites_independently_counted": 195,
+    "method": "MEGA-CC12.0.15 Neighbor-joining; standard bootstrap 1000; complete deletion; Poisson for protein, p-distance for DNA",
+    "key_splits": {},
+    "negative_branch_lengths": 0,
+    "support_unit_original": "fraction 0-1",
+    "support_unit_export": "percent 0-100",
+    "random_seed": "MEGA default; no user-specified seed in these settings; exact bootstrap values can vary"
+  }
+]

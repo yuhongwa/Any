@@ -1,0 +1,32 @@
+[ MEGAinfo ]
+ver = 12251022-x86_64 MS Windows
+[ DataSettings ]
+datatype = snProtein
+MissingBaseSymbol = ?
+IdenticalBaseSymbol = .
+GapSymbol = -
+[ ProcessTypes ]
+ppInfer = true
+ppNJ = true
+[ AnalysisSettings ]
+Analysis = Phylogeny Reconstruction
+Scope = All Selected Taxa
+Statistical Method = Neighbor-joining
+Phylogeny Test = ====================
+Test of Phylogeny = None
+No. of Bootstrap Replications = Not Applicable
+Substitution Model = ====================
+Substitutions Type = Amino acid
+Model/Method = Poisson model
+Rates and Patterns = ====================
+Rates among Sites = Uniform Rates
+Gamma Parameter = Not Applicable
+Pattern among Lineages = Same (Homogeneous)
+Data Subset to Use = ====================
+Gaps/Missing Data Treatment = Complete deletion
+Site Coverage Cutoff (%) = Not Applicable
+System Resource Usage = ====================
+Number of Threads = 2
+Has Time Limit = False
+Maximum Execution Time = -1
+

@@ -1,0 +1,48 @@
+;   MEGA-CC (Molecular Evolutionary Genetics Analysis Compute Core)
+;
+;   Suggested Citation for MEGA-CC 12:
+;
+;   Kumar S, Stecher G, Suleski M, Sanderford M, Sharma S, and Tamura K.
+;   Molecular Evolutionary Genetics Analysis Version 12 for adaptive and green computing.
+;   Molecular Biology and Evolution (2024) 41:1-9
+;
+;   Kumar S, Stecher G, Peterson D, and Tamura K
+;   MEGA-CC: Computing Core of Molecular Evolutionary Genetics Analysis Program for Automated and Iterative Data Analysis
+;   Bioinformatics (2012) 28:2685-2686 (Epub 2012 Aug 24)
+
+
+; ****************************************************************************
+;        Please see the important message(s) at the bottom of this file 
+; ****************************************************************************
+
+[Application Info]
+
+	Version                                 = 12.0.15
+	Build                                   = 12251022-x86_64
+	User Interface                          = CommandLine
+	Operating System                        = windows
+
+[General Info]
+
+	Data Type                               = nucleotide (non-coding)
+	No. of Taxa                             =        0
+	Data File                               = 'D:\Github\Any\ABC\mega\02_alignments\wheat_family_7.meg'
+	Settings File                           = 'D:\Github\Any\ABC\mega\settings\NJ_DNA_1000.mao'
+	Command Line                            = C:\Program Files\MEGACC\megacc.exe -a D:\Github\Any\ABC\mega\settings\NJ_DNA_1000.mao -d D:\Github\Any\ABC\mega\02_alignments\wheat_family_7.meg -o D:\Github\Any\ABC\mega\04_MEGACC_results\wheat_family_NJ -s
+
+[Analysis Statistics]
+
+	Start Time                              = 2026/12/12 15:29:36
+	End Time                                = 2026/12/12 15:29:38
+	Execution Time                          =    2.019 (seconds)
+	Peak Memory Used(Working Set)           =   17.852 (MB)
+	NJ Bootstrap Start Time                 = 2026/12/12 15:29:36
+	NJ Bootstrap End Time                   = 2026/12/12 15:29:38
+	NJ Bootstrap Execution Time             =    2.010 (seconds)
+	NJ Bootstrap Memory Used                =    0.316 (MB)
+
+
+; ****************************************************************************
+;                 Please note the following important messages:
+; ****************************************************************************
+;	Error: An error occurred when finalizing the calculation: tree display setup not finalized

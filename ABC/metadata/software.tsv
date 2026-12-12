@@ -11,3 +11,4 @@ NumPy	1.26.4 (analysis)	numerical work	https://numpy.org/
 Matplotlib	3.11.1 (analysis)	vector and PNG plots	https://matplotlib.org/
 python-docx	1.2.0	Word generation	https://python-docx.readthedocs.io/
 lxml	6.2.1	OOXML processing	https://lxml.de/
+MEGA-CC	12.0.15 build12251022	NJ and standard bootstrap; optional Windows verification	https://www.megasoftware.net/
