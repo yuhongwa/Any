@@ -1,0 +1,505 @@
+{
+  "status": "PASS",
+  "pages": 30,
+  "checks": [
+    {
+      "check": "docx_crc",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "six_scientific_figures_and_ten_screenshots",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nine_tables",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "original_image_parts_preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "original_source_links_preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "reported_histone_n",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "reported_hfd_support",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "reported_rt_support",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "reported_plant_support",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "reference_count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "citations_in_first_use_order",
+      "passed": true,
+      "detail": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]"
+    },
+    {
+      "check": "distinguishes_conserved_domain_and_cds",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "crm4tr_pericentromere_boundary",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "pbs301_length_period_boundary",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no_hypothetical_results_placeholders",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "page_1_has_content",
+      "passed": true,
+      "detail": "979 characters, 0 images"
+    },
+    {
+      "check": "page_2_has_content",
+      "passed": true,
+      "detail": "566 characters, 0 images"
+    },
+    {
+      "check": "page_3_has_content",
+      "passed": true,
+      "detail": "1068 characters, 0 images"
+    },
+    {
+      "check": "page_4_has_content",
+      "passed": true,
+      "detail": "1294 characters, 0 images"
+    },
+    {
+      "check": "page_5_has_content",
+      "passed": true,
+      "detail": "1069 characters, 0 images"
+    },
+    {
+      "check": "page_6_has_content",
+      "passed": true,
+      "detail": "906 characters, 0 images"
+    },
+    {
+      "check": "page_7_has_content",
+      "passed": true,
+      "detail": "671 characters, 1 images"
+    },
+    {
+      "check": "page_8_has_content",
+      "passed": true,
+      "detail": "394 characters, 1 images"
+    },
+    {
+      "check": "page_9_has_content",
+      "passed": true,
+      "detail": "496 characters, 1 images"
+    },
+    {
+      "check": "page_10_has_content",
+      "passed": true,
+      "detail": "474 characters, 1 images"
+    },
+    {
+      "check": "page_11_has_content",
+      "passed": true,
+      "detail": "1034 characters, 0 images"
+    },
+    {
+      "check": "page_12_has_content",
+      "passed": true,
+      "detail": "607 characters, 0 images"
+    },
+    {
+      "check": "page_13_has_content",
+      "passed": true,
+      "detail": "3274 characters, 0 images"
+    },
+    {
+      "check": "page_14_has_content",
+      "passed": true,
+      "detail": "2240 characters, 0 images"
+    },
+    {
+      "check": "page_15_has_content",
+      "passed": true,
+      "detail": "1032 characters, 0 images"
+    },
+    {
+      "check": "page_16_has_content",
+      "passed": true,
+      "detail": "845 characters, 0 images"
+    },
+    {
+      "check": "page_17_has_content",
+      "passed": true,
+      "detail": "252 characters, 1 images"
+    },
+    {
+      "check": "page_18_has_content",
+      "passed": true,
+      "detail": "214 characters, 1 images"
+    },
+    {
+      "check": "page_19_has_content",
+      "passed": true,
+      "detail": "300 characters, 1 images"
+    },
+    {
+      "check": "page_20_has_content",
+      "passed": true,
+      "detail": "257 characters, 1 images"
+    },
+    {
+      "check": "page_21_has_content",
+      "passed": true,
+      "detail": "246 characters, 1 images"
+    },
+    {
+      "check": "page_22_has_content",
+      "passed": true,
+      "detail": "255 characters, 1 images"
+    },
+    {
+      "check": "page_23_has_content",
+      "passed": true,
+      "detail": "304 characters, 1 images"
+    },
+    {
+      "check": "page_24_has_content",
+      "passed": true,
+      "detail": "214 characters, 1 images"
+    },
+    {
+      "check": "page_25_has_content",
+      "passed": true,
+      "detail": "264 characters, 1 images"
+    },
+    {
+      "check": "page_26_has_content",
+      "passed": true,
+      "detail": "837 characters, 1 images"
+    },
+    {
+      "check": "page_27_has_content",
+      "passed": true,
+      "detail": "1490 characters, 0 images"
+    },
+    {
+      "check": "page_28_has_content",
+      "passed": true,
+      "detail": "1567 characters, 0 images"
+    },
+    {
+      "check": "page_29_has_content",
+      "passed": true,
+      "detail": "131 characters, 1 images"
+    },
+    {
+      "check": "page_30_has_content",
+      "passed": true,
+      "detail": "330 characters, 1 images"
+    }
+  ],
+  "page_info": [
+    {
+      "page": 1,
+      "text_characters": 979,
+      "images": 0,
+      "opening": [
+        "《实用生物信息技术》课程论文 ",
+        "植物着丝粒重复DNA 的来源线索与CENH3 演化 "
+      ]
+    },
+    {
+      "page": 2,
+      "text_characters": 566,
+      "images": 0,
+      "opening": [
+        "反转录转座子可能为新的串联重复提供序列材料，已有具体实例支持这一想法。",
+        "Cheng 和Murata 从小麦近缘种Aegilops speltoides 分离了含微卫星的301 bp 片段，并"
+      ]
+    },
+    {
+      "page": 3,
+      "text_characters": 1068,
+      "images": 0,
+      "opening": [
+        "二、材料与方法 ",
+        "2.1 研究设计与物种抽样 "
+      ]
+    },
+    {
+      "page": 4,
+      "text_characters": 1294,
+      "images": 0,
+      "opening": [
+        "2.2 数据来源、序列核验与重复单位提取 ",
+        "CENH3 和H3 来自NCBI Protein/RefSeq、UniProt 及文献中的登录号；植物扩展"
+      ]
+    },
+    {
+      "page": 5,
+      "text_characters": 1069,
+      "images": 0,
+      "opening": [
+        "察命中是否依赖重复组成；目标记录数不是独立基因座数。另从cereba 的已注释RT",
+        "区提取300 nt 作为技术阳性，仅检验搜索流程能否识别已知保守域。 "
+      ]
+    },
+    {
+      "page": 6,
+      "text_characters": 906,
+      "images": 0,
+      "opening": [
+        "三、结果 ",
+        "3.1 小麦族重复与CRW 存在稳定的核酸匹配 "
+      ]
+    },
+    {
+      "page": 7,
+      "text_characters": 671,
+      "images": 1,
+      "opening": [
+        " ",
+        "图1 重复序列的核酸匹配与串联结构。a，实际BLASTN 匹配（红色）及TBLASTN 回定位的保守蛋白域（灰蓝"
+      ]
+    },
+    {
+      "page": 8,
+      "text_characters": 394,
+      "images": 1,
+      "opening": [
+        "3.2 RT 树恢复了CRM 等部分既有谱系 ",
+        "45 条RT 比对保留274 列，其中219 列为简约信息位点，缺口比例为30.97%；最"
+      ]
+    },
+    {
+      "page": 9,
+      "text_characters": 496,
+      "images": 1,
+      "opening": [
+        "3.3 CENH3 与非着丝粒H3 可区分，深层拓扑仍不稳定 ",
+        "跨真核组蛋白比对经HFD锚定和修剪后保留90列，其中68 列为简约信息位点。"
+      ]
+    },
+    {
+      "page": 10,
+      "text_characters": 474,
+      "images": 1,
+      "opening": [
+        "3.4 植物CENH3 副本关系不等同于物种配对 ",
+        "植物子集的27条CENH3重新比对后保留111列，ModelFinder选择Q.insect+I+G4。"
+      ]
+    },
+    {
+      "page": 11,
+      "text_characters": 1034,
+      "images": 0,
+      "opening": [
+        "四、讨论与结论 ",
+        "4.1 从序列相似走向来源判断，还缺少什么 "
+      ]
+    },
+    {
+      "page": 12,
+      "text_characters": 607,
+      "images": 0,
+      "opening": [
+        "类似地，6 个小麦族重复与CRW 片段的邻接分析仅保留一个56.3%支持的内部支，",
+        "其余关系未解决（附录C）；短重复可以支持局部关联，却不足以独立判定祖先方向。 "
+      ]
+    },
+    {
+      "page": 13,
+      "text_characters": 3274,
+      "images": 0,
+      "opening": [
+        "参考文献 ",
+        "[1] Naish M, Alonge M, Wlodzimierz P, et al. The genetic and epigenetic landscape of the Arabidopsis centromeres[J]. "
+      ]
+    },
+    {
+      "page": 14,
+      "text_characters": 2240,
+      "images": 0,
+      "opening": [
+        "附录A 组蛋白物种与序列登录号 ",
+        "本表列出36 个组蛋白抽样物种及实际使用的序列。“—”表示未取得符合本次筛选条件的同种H3 对照；不"
+      ]
+    },
+    {
+      "page": 15,
+      "text_characters": 1032,
+      "images": 0,
+      "opening": [
+        "附录B 数据库检索与分析复现 ",
+        "序列核验、数据库操作与本地分析入口 "
+      ]
+    },
+    {
+      "page": 16,
+      "text_characters": 845,
+      "images": 0,
+      "opening": [
+        "B.2 物种代表性与排除记录 ",
+        "组蛋白与RT 分别覆盖36 和28 个宿主物种，按种级名称和异名合并后共58 种；这一并集不"
+      ]
+    },
+    {
+      "page": 17,
+      "text_characters": 252,
+      "images": 1,
+      "opening": [
+        "B.3 NCBI：先确认记录，再下载序列 ",
+        "打开NP_563627.1，先核对Arabidopsis thaliana、RefSeq 版本及HTR12/AT1G01370 别名，再"
+      ]
+    },
+    {
+      "page": 18,
+      "text_characters": 214,
+      "images": 1,
+      "opening": [
+        "B.4 NCBI：FASTA 中的长度与标识 ",
+        "FASTA 首行以“>”开头，后面是178 aa 序列。核酸与蛋白必须分开保存；保存时保留版本号。"
+      ]
+    },
+    {
+      "page": 19,
+      "text_characters": 300,
+      "images": 1,
+      "opening": [
+        "B.5 NCBI：克隆不等于单个卫星单体 ",
+        "AB088401.1 保存1087 nt 克隆序列，AB088402.1 保存其中的301 nt 片段，完整对应前者783–"
+      ]
+    },
+    {
+      "page": 20,
+      "text_characters": 257,
+      "images": 1,
+      "opening": [
+        "B.6 UniProt：审核状态与同一蛋白的交叉核验 ",
+        "检索P49450，核对CENPA、Homo sapiens 及reviewed (Swiss-Prot)。与本次使用的RefSeq "
+      ]
+    },
+    {
+      "page": 21,
+      "text_characters": 246,
+      "images": 1,
+      "opening": [
+        "B.7 UniProt：选择正确的下载格式 ",
+        "在Download 中把格式改为FASTA (canonical)，导出条目的代表蛋白序列；若研究目标涉及"
+      ]
+    },
+    {
+      "page": 22,
+      "text_characters": 255,
+      "images": 1,
+      "opening": [
+        "B.8 REXdb：四个文件如何对应 ",
+        "蛋白域FASTA 用于BLASTX 及RT 抽样；classification 给出谱系；ALL_DNA 是关联核酸记"
+      ]
+    },
+    {
+      "page": 23,
+      "text_characters": 304,
+      "images": 1,
+      "opening": [
+        "B.9 REXdb：识别Git LFS 指针 ",
+        "本次核酸文件真实大小134,166,009 字节。若只下载到134 字节、内容以version https://git-"
+      ]
+    },
+    {
+      "page": 24,
+      "text_characters": 214,
+      "images": 1,
+      "opening": [
+        "B.10 BLAST：真实的数据库查询填写 ",
+        "在Nucleotide BLAST 中输入AB088402.1，也可粘贴FASTA。注意选择的是数据库搜索还是"
+      ]
+    },
+    {
+      "page": 25,
+      "text_characters": 264,
+      "images": 1,
+      "opening": [
+        "B.11 BLAST：参数与检索范围 ",
+        "数据库、物种限制和blastn/megablast 策略都会影响结果。本次网页演示最终通过官方"
+      ]
+    },
+    {
+      "page": 26,
+      "text_characters": 837,
+      "images": 1,
+      "opening": [
+        "B.12 BLAST：读取真实的官方结果 ",
+        "本次额外网页检索的RID 为HRZ5BZJV014，服务器返回数据库core_nt，保留10 个目标记"
+      ]
+    },
+    {
+      "page": 27,
+      "text_characters": 1490,
+      "images": 0,
+      "opening": [
+        "B.13 本地分析如何复现 ",
+        "原始分析在本机WSL Ubuntu 中以CPU 运行。主要软件为BLAST+ 2.12.0、MAFFT 7.505、"
+      ]
+    },
+    {
+      "page": 28,
+      "text_characters": 1567,
+      "images": 0,
+      "opening": [
+        "附录C 完整检索结果与补充系统发生分析 ",
+        "表C1 列出13 个生物学查询和1 个单列的技术阳性。目标数按记录ID 去重，不"
+      ]
+    },
+    {
+      "page": 29,
+      "text_characters": 131,
+      "images": 1,
+      "opening": [
+        "C.2 未折叠的组蛋白树 ",
+        " "
+      ]
+    },
+    {
+      "page": 30,
+      "text_characters": 330,
+      "images": 1,
+      "opening": [
+        "C.3 比对列的保留与变异情况 ",
+        " "
+      ]
+    }
+  ],
+  "docx_sha256": "00624fb9f91c2890e1b4471a89c53d19394f98fd433f8898972b24af67f9723e",
+  "pdf_sha256": "0d77f171ca8be1036f71ec9be13d11011a27135aae88608ad6fa83f71758edb9"
+}

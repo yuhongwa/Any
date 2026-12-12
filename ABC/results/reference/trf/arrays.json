@@ -1,0 +1,2333 @@
+[
+  {
+    "accession": "AC213669.6",
+    "start": 24,
+    "end": 80,
+    "period": 18,
+    "copies": 3.2,
+    "consensus": "TATCCACAAAACAGATCC",
+    "match_percent": 69
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 1,
+    "end": 122,
+    "period": 36,
+    "copies": 3.4,
+    "consensus": "GATCCTATCTCTAAACCGACCATATCCACAAAACA",
+    "match_percent": 87
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 1270,
+    "end": 1343,
+    "period": 18,
+    "copies": 4.1,
+    "consensus": "CTACAAAACAGACCCTAT",
+    "match_percent": 75
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 1276,
+    "end": 1489,
+    "period": 36,
+    "copies": 6.0,
+    "consensus": "AACCGACCATATCCACAAAACAGATCCTATCTCTAC",
+    "match_percent": 86
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 1276,
+    "end": 1365,
+    "period": 18,
+    "copies": 5.1,
+    "consensus": "AACCGATCCTATCTCAC",
+    "match_percent": 74
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 6295,
+    "end": 6497,
+    "period": 64,
+    "copies": 3.2,
+    "consensus": "TACAGCGAAAAATAAACGCTGATTCCGCTGAAAGTAAAAGGCGAAGAAGCTCCTAAGGGAGGCT",
+    "match_percent": 98
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 14453,
+    "end": 14730,
+    "period": 64,
+    "copies": 4.3,
+    "consensus": "CAGCGTTTATTTTTCGCTGTAAGCCTCCCTTAGGAGCTTCTTCGCCTTTTACTTTCAGAGGAAT",
+    "match_percent": 92
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 17546,
+    "end": 17736,
+    "period": 18,
+    "copies": 10.7,
+    "consensus": "CTACAAAACCGATCCTAT",
+    "match_percent": 65
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 17550,
+    "end": 17776,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "AAAACCGACCCTATCCACAAAACAGATCCTATCTCT",
+    "match_percent": 86
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 18914,
+    "end": 19093,
+    "period": 18,
+    "copies": 10.0,
+    "consensus": "CTACAAAACAGATCCTAT",
+    "match_percent": 65
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 18924,
+    "end": 19142,
+    "period": 36,
+    "copies": 6.1,
+    "consensus": "GACCATATCCACAAAACAGATCCTATCTCTACAACC",
+    "match_percent": 87
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 20272,
+    "end": 20451,
+    "period": 18,
+    "copies": 10.0,
+    "consensus": "CTACAAAACAGATCCTAT",
+    "match_percent": 67
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 20287,
+    "end": 20491,
+    "period": 36,
+    "copies": 5.7,
+    "consensus": "TATCCACAAAACAGATCCTATCTCTACAACCGACCA",
+    "match_percent": 84
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 20285,
+    "end": 20499,
+    "period": 72,
+    "copies": 3.0,
+    "consensus": "CCTATCTACAAAACAGATCCTATCTCTACAACCGACCATATCCACAAAACAAATCCTATCTCTAAAACTGA",
+    "match_percent": 85
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 21640,
+    "end": 21713,
+    "period": 18,
+    "copies": 4.1,
+    "consensus": "CTACAAAACAGACCCTAT",
+    "match_percent": 72
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 21646,
+    "end": 21872,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "AACCGACCCTATCCACAAAACAGATCCTATCTCTAC",
+    "match_percent": 83
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 21669,
+    "end": 21759,
+    "period": 18,
+    "copies": 5.1,
+    "consensus": "ATCCTATCTCTACAACCG",
+    "match_percent": 69
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 21653,
+    "end": 21826,
+    "period": 18,
+    "copies": 9.7,
+    "consensus": "CCTATCTCTAAAACAGAT",
+    "match_percent": 65
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 23010,
+    "end": 23082,
+    "period": 18,
+    "copies": 4.1,
+    "consensus": "TACAAAACAGACCCTATC",
+    "match_percent": 71
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 23015,
+    "end": 23241,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "AACCGACCCTATCCACAAAACAGATCCTATCTCTAC",
+    "match_percent": 88
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 23036,
+    "end": 23124,
+    "period": 18,
+    "copies": 4.9,
+    "consensus": "AGATCCTATCTCTACAAC",
+    "match_percent": 70
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 23132,
+    "end": 23188,
+    "period": 18,
+    "copies": 3.2,
+    "consensus": "TATCCACAAAACAGATCC",
+    "match_percent": 69
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 17246,
+    "end": 23456,
+    "period": 1368,
+    "copies": 4.5,
+    "consensus": "TCCACTCAATCAAATTATCGTATCTCACGGAAGATCGGGCCGCGTCTACTATCAATTGGTATCAGATTTCCAGGTTGCCCGTGAGGTATAATTCTACCTTTAGATTAGTTTTGTTTCGTCCCATAGTCCACAAAAAGCCAAAAAAAATTACGATCAGTTTATTCCGACCTAAAACCATCGCCTTAGCCTTTGCACAATTCAGTTTTAGAGTCCGCAGTTCTGAGTTCGTGTTCTAGTTGAGTTTGGTTGCTGGATTAGATTTGTTTTGGTTCAGTTTGATTGTATCCATCCGCTTCCATCCTACAAAACCGACCCTATCTACAAAACAGATCCTATCTCTACAACCGACCCTATCCACAAAACAGATCCTATCTCTACAACCGATCCTATTCACAAAATAGATCCTATCTCTACAACCGACAATATCCACAAAACATATCCTATCTCTAAAACCGACCATATCCACAAAACAGATCCTATATCTAAACCGACCATATCCAGAAAACAAATCCTATCTCTAAAACTGACCCTGTGCTCCATAGCCGTCGCTTCGGTTCCTGCCGATTTGTGCCTTTGAAAACCATAACTTGAGGTACCTTCCATAAAACGGGCATAACTTTTCGCTCGGTGCTCCGTTTGAGCTCAAATTTTTACAGCAGATTCCTGACTTCATTCTGGGGTGACCCAAACTTGATTAGGTACCTTGGAGAGGACCAGCAAGGACTTGGGAAAGGCCAAGGTGTTCAGGAGGAGCAGCAAGGGCGTCCACAACAGGAAGGAGATCAAGTCCGAGTCGGCTGCGACTCTATCTCGGGTTCCAGGACCAGTCTGCACTAAAATGGACGCCCAAGATGCATCCGGACTCCGATTGCGACGGACTGGATATGGTTGGAAAGATAACGAGATTATCTAACCAACCCAACTGGTTCCACCCTAAAATTCATCCGGAGTCAACGGGAATCATCGAAACAAGTCAGCGTTCAGATTCTGTTTTGGTGCTGCGACACCGTCTGTTGGGCCGTTGGGCCGTGTATCGCGTCGGAGCCCATTAGGGGCGAGTCCAGGGCTACGCACGCCCTAATACTCTATTTATTCAGCAGCCGCCGCCACATTTAGGTTTGGGTTTTGCTTAGATCAATTCTGTCATCGAACAGTGTCGCCGTCATCGGCTTGTGAGACCCCCTCCCGTAATCAATACAATTTTGGTTGCGTTTCTTTCCTGTTCTTGCTTGTGTTCTTGATTGCGCTTGCAGGGATAAGCCTTCGTGGCGAGGTCATTCGTGTGTCACGGGTGATAACCAACGGAGCCGTGGTGTAGTGATTGCGAGGAACCGTTCGCTCGGAGCCTTGGATCATCAACGTCGAGATC",
+    "match_percent": 95
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 24024,
+    "end": 24248,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "AACCGACCCTATCCACAAAACAGATCCTATCTCTAC",
+    "match_percent": 85
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 24024,
+    "end": 24113,
+    "period": 18,
+    "copies": 5.1,
+    "consensus": "AACCGATCCTATCTCAC",
+    "match_percent": 74
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 24159,
+    "end": 24216,
+    "period": 18,
+    "copies": 3.3,
+    "consensus": "TATCTCTAAAACCGACCA",
+    "match_percent": 66
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 25388,
+    "end": 25460,
+    "period": 18,
+    "copies": 4.1,
+    "consensus": "TACAAAACAGACCCTATC",
+    "match_percent": 71
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 25393,
+    "end": 25619,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "AACCGACCCTATCCACAAAACAGATCCTATCTCTAC",
+    "match_percent": 88
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 25414,
+    "end": 25502,
+    "period": 18,
+    "copies": 4.9,
+    "consensus": "AGATCCTATCTCTACAAC",
+    "match_percent": 70
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 25510,
+    "end": 25566,
+    "period": 18,
+    "copies": 3.2,
+    "consensus": "TATCCACAAAACAGATCC",
+    "match_percent": 69
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 23577,
+    "end": 27546,
+    "period": 1369,
+    "copies": 2.9,
+    "consensus": "TGCTTGTGTTCTTGATTGCGCTTGCAGGGATAAGCCTTCGTGGCGAGGTCATTCGTGTGTCACGGGTGATAACCAACGGAGCCGTGGTGTAGTGATTGCGAGGAACCGTTCGCTCGGAGCCTTGGATCATCAACGCCGAGATCTCCACTCAATCAAATTATCGTATCTCACGGAAGATCGGGCCGCGTCTACTATCAATTGGTATCAGATTTCCAGGTTGCCCGTGAGGTATAATTCTACCTTTAGATTAGTTTTGTTTCGTCCCATAGTCCACAAAAAGCCAAAAAAAATTACGATCTGTTTATTCCGACCTAAAACCATCGCCTTAGCCTTTGCACAATTCAGTTTTAGAGTCTGCAGTTCTGAGTTCGTGTTCTAGTTGAGTTTGGTTGCTGGATTAGATTTGTTTTGGTTCAGTTTGATTGTATCCATCCGCTTCCATCATACAAAACCGACCCTATCTACAAAATAGATCCTATCTCTACAACCGACCCTATCCACAAAACAGATCCTATCTCTACAACCGATCCTATTCACAAAATAGATCCTATCTCTACAATCGACAATATCCACAAAACATATCCTATCTCTAAAACCGACCATATCCACAAAACAGATCCTATATCTAAACCGACCATATCCAGAAAACAAATCCTATATCTAAAACTGACCCTGTGCTCCATAGCCGTCGATTCGGTTCCTGCCGATTTGTGCCTTTGAAAACCATAACTTGAGGTACCTTCCATAAAACGGGCATAACTTTTCGCTCGGTGCTCCGTTTGAGCTCAAATTTTTACAGCAGATTCCTGACTTCATTCTGGGGTGACCCAAACTTGATTAGGTACCTTGGAGAGGACCAGCAAGGACTTGGGAAAGGCCAAGGTGTTCAGGAGGAGCAGCAAGGGCGTCCACAACAGGAAGGAGATCAAGTCCGAGTCGGCTGCGACTCTATCTCGGGTTCCAGGACAAGTCTGCACTAAAATGGACGCCCAAGATGCATCCGGACTCCGATTGCGACGGACTGGATATGGTTGGAAAGATAACGAGATTATCTAACCAACCCAACTGGTTCCACCCTAAAATTCATCCGGAGTCAACGGGAATCATCGAAACAATTAAGCGTTCAGATTCTGTTTTGGTGCTGCGACACCGTCTGTTGGGCCGTTGGGCCGTGTATCGCGTCGGAGCCCATTAGGGGCGAGTCCAGGGCTACGCACGCCCTAATACTCTATTTATTCAGTAGCCTCCGCCACATTTAGGTTTGGGTTTTGCTTAGAACAATTCTGTCATCGAACAGTGTCGCCGTCATCAGCTTGTGAGACCCCCTCCCGTAATCAATACAATTTTAGTTGCGTTTCTTTCCTGTTCT",
+    "match_percent": 97
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 26757,
+    "end": 26829,
+    "period": 18,
+    "copies": 4.1,
+    "consensus": "TACAAAACAGACCCTATC",
+    "match_percent": 71
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 26762,
+    "end": 26984,
+    "period": 36,
+    "copies": 6.2,
+    "consensus": "AACCGACCATATCCACAAAACAGATCCTATCTCTAC",
+    "match_percent": 87
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 26783,
+    "end": 26871,
+    "period": 18,
+    "copies": 4.9,
+    "consensus": "AGATCCTATCTCTACAAC",
+    "match_percent": 70
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 26879,
+    "end": 26935,
+    "period": 18,
+    "copies": 3.2,
+    "consensus": "TATCCACAAAACAGATCC",
+    "match_percent": 69
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 28621,
+    "end": 28693,
+    "period": 18,
+    "copies": 4.1,
+    "consensus": "TACAAAACAGACCCTATC",
+    "match_percent": 71
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 28626,
+    "end": 28852,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "AACCGACCCTATCCACAAAACAGATCCTATCTCTAC",
+    "match_percent": 85
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 28647,
+    "end": 28735,
+    "period": 18,
+    "copies": 4.9,
+    "consensus": "AGATCCTATCTCTACAAC",
+    "match_percent": 70
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 29988,
+    "end": 30061,
+    "period": 18,
+    "copies": 4.1,
+    "consensus": "CTACAAAACAGACCCTAT",
+    "match_percent": 72
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 29994,
+    "end": 30218,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "AACCGACCCTATCCACAAAACAGATCCTATCTCTAC",
+    "match_percent": 86
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 30016,
+    "end": 30074,
+    "period": 18,
+    "copies": 3.3,
+    "consensus": "GATCCTATCTCTACAACC",
+    "match_percent": 73
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 30111,
+    "end": 30167,
+    "period": 18,
+    "copies": 3.2,
+    "consensus": "TATCCACAAAACAGATCC",
+    "match_percent": 69
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 31370,
+    "end": 31453,
+    "period": 18,
+    "copies": 4.7,
+    "consensus": "AACCGATCCTATCTCTAC",
+    "match_percent": 72
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 53827,
+    "end": 53870,
+    "period": 15,
+    "copies": 2.9,
+    "consensus": "CTACCGAAGCTGCAC",
+    "match_percent": 82
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 53847,
+    "end": 53880,
+    "period": 15,
+    "copies": 2.3,
+    "consensus": "GAAGCTGCAACGGCC",
+    "match_percent": 89
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 68400,
+    "end": 68774,
+    "period": 195,
+    "copies": 1.9,
+    "consensus": "TTTTGGACAGCAACATACCCGGATTCAAACAACGATATCTCCTAAAATATAACTCCAAATCAAGCGCATAAGTACTCATTGAAAAGATAAGACAAAGCCCTACATGATTATCACACTGATTACCACTAATTACCCACGAAAAATGCCCAGAAACTCCTAATACTACTGCTGTCCACCCACCTGAAAAATATGTTT",
+    "match_percent": 81
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 75682,
+    "end": 75728,
+    "period": 22,
+    "copies": 2.1,
+    "consensus": "CAGTAGTGACAACCAAAAACTC",
+    "match_percent": 100
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 75841,
+    "end": 76215,
+    "period": 195,
+    "copies": 1.9,
+    "consensus": "TTTTGGACAGCAACATATCCGGATTCAAACAACGATATCTCCTAAAATATAACTCCAAATCAACCGCATAAGTACTCATTGAAAAGATAAGACAAAGCCCTACATGATTATCACACTGATTATCACTAATTACCCACGAAAAATGTCCAGAAACTCCTAATACTACTGCTGTCCACCCACCTGAAAAATCTGTTT",
+    "match_percent": 81
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 89030,
+    "end": 89298,
+    "period": 134,
+    "copies": 2.0,
+    "consensus": "AAAGTGGACTAGCTGTATATGGAGTTGAGGTCAAGCAATTGCTTTTAGTTGGTCAAATATTTATTATTATTAGTAGAGCCAAGTTTTAGTAATAAACCCAGTTATTACCCAGTAGTACCTCCTCAAAAGAGAAA",
+    "match_percent": 100
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 101260,
+    "end": 101439,
+    "period": 18,
+    "copies": 10.0,
+    "consensus": "ATAGGATCTGTTTTGTAG",
+    "match_percent": 67
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 101220,
+    "end": 101429,
+    "period": 36,
+    "copies": 5.9,
+    "consensus": "TAGAGATAGGATCTGTTTTGTGGATAGGGTCGGTTG",
+    "match_percent": 86
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 102602,
+    "end": 102693,
+    "period": 18,
+    "copies": 5.2,
+    "consensus": "GTTTTTGGATATGGTCG",
+    "match_percent": 66
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 102588,
+    "end": 102801,
+    "period": 36,
+    "copies": 6.0,
+    "consensus": "TAGAGATAGGATATGTTTTGTGGATATGGTCGGTTG",
+    "match_percent": 83
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 102753,
+    "end": 102807,
+    "period": 18,
+    "copies": 3.1,
+    "consensus": "GATAGGGTCGGTTTAGTA",
+    "match_percent": 81
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 103958,
+    "end": 104172,
+    "period": 73,
+    "copies": 3.0,
+    "consensus": "TAGAGATAGGATTTGTTTTGTGGATATGGTCGGTTGTAGAGATAGGATCTGTTTTGTGAATAGGATCGGTTG",
+    "match_percent": 85
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 103998,
+    "end": 104178,
+    "period": 18,
+    "copies": 10.0,
+    "consensus": "ATAGGATCTGTTTTGTAG",
+    "match_percent": 64
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 103958,
+    "end": 104172,
+    "period": 36,
+    "copies": 6.0,
+    "consensus": "TAGAGATAGGATCTGTTTTGTGGATAGGGTCGGTTG",
+    "match_percent": 82
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 105326,
+    "end": 105525,
+    "period": 72,
+    "copies": 2.8,
+    "consensus": "TAGAGATAGGATTTGTTTTGTGGATATGGTCGGTTGTAGAGATAGGATCTGTTTTGTGAATAGGATCGATTG",
+    "match_percent": 87
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 105366,
+    "end": 105545,
+    "period": 18,
+    "copies": 10.0,
+    "consensus": "ATAGGATCTGTTTTGTAG",
+    "match_percent": 64
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 105326,
+    "end": 105539,
+    "period": 36,
+    "copies": 6.0,
+    "consensus": "TAGAGATAGGATCTGTTTTGTGGATAGGGTCGGTTG",
+    "match_percent": 84
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 100318,
+    "end": 107819,
+    "period": 1367,
+    "copies": 5.5,
+    "consensus": "TGATAGTAGACGCGGCCCGATCTTCCGTGAGATACGATAATTTGATTGAGTGGAGATCTCGACGTTGATGATCCAAGGCTCCGAGCGAACGGTTCCTCGCAATCACTACACCACGGCTCCGTTGGTTATCACCCGTGACACACGAATGACCTCGCCACGAAGGCTTATCCCTGCAAGCGCAATCAAGAACACAAGCAAGAACAGGAAAGAAACGCAACCAAAATTGTATTGATTACGGGAGGGGGTCTCACAAGCCGATGACGGCGACACTGTTCGATGACAGAATTGATCTAAGCAAAACCCAAACCTAAATGTGGCGGCGGCTGCTGAATAAATAGAGTATTAGGGCGTGCGTAGCCCTGGACTCGCCCCTAATGGGCTCCGACGCGATACACGGCCCAACGGCCCAACAGACGGTGTCGCAGCACCATAACAGAATCTGAACGCTGACTTGTTTCGACGATTCCCGTTGACTCCGGATGAATTTTAGGGTGGAACCAGTTGGGTTGGTTAGATAATCTCGTTATCTTTCCAACCATATCCAGTCCGTCGCAATCGGAGTCCGGATGCATCTTGGGCGTCCATTTTAGTGCAGACTGGTCCTGGAACCCGAGATAAGTCGCAGCCGACTCGGACTTGATCCCCTTCCTGTTGTGGACGCCCTTGCTGCTCCTCATCAACACCTTGGCCTTTCCCAAGTCCTTGCTGGTCCTCTCCAAGGTACCTAATCAAGTTTGGGTCACCCCAGAATGGAGTCAGGAATCTGCTGTAAAAATTTGAGCTCAAACGGAGCACCGAGCGAAAAGTTATGCCCGTTTTATGGAAGGTACCTCAAGTTATGGTTTTCAAAGGCACAAATCGGCAGGAACCGAAGCGACGGCTATGGAGCACAGGGTCAGTCTTAGAGATAGGATTTGTTTTCTGGATATGGTCGGTTTAGATATAGGATCTGTTTTGTGGATATGATCGATTTTAGAGATAGGATATGTTTTGTGGATATTGTCGGTTGTAGAGATAGGATCTATTTTGTGAATAGGATCGGTTGTAGAGATATGATATGTTTTGTGGATAGGGTCGGTTGTAGAGATAGGATCTGTTTTGTAGATAGGGTCGGTTTTGTAGGATGGAAGCGGATGGATACAATCAAACTGAACCAAAACAAATCTAATCCAGCAACCAAACTCAACTAGAACACGAACTCAGAACTGCGGACTCTAAAACTGAATTGTGCAAAGGCTAAGGCGATGGTTTTAGGTCGGAATAAACTGATCGTAATTTTTTTTGGCTTTTTGTGGACTATGGGACGAAACAAAACTAATCTAAAGGTAGAATTATACCTCACGGGCAACCTGGAAATCTGATACCAAT",
+    "match_percent": 95
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 106691,
+    "end": 106908,
+    "period": 36,
+    "copies": 6.1,
+    "consensus": "TTTAGAGATAGGATATGTTTTGTGGATATGGTCGGT",
+    "match_percent": 86
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 106760,
+    "end": 106899,
+    "period": 18,
+    "copies": 7.8,
+    "consensus": "GTTTTAGAGATAGGATAT",
+    "match_percent": 66
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 106858,
+    "end": 106908,
+    "period": 18,
+    "copies": 2.8,
+    "consensus": "GATAGGGTCGGTTTTAGA",
+    "match_percent": 81
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 107846,
+    "end": 107882,
+    "period": 18,
+    "copies": 2.1,
+    "consensus": "AGATAGGATCGGTTTTGT",
+    "match_percent": 89
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 106864,
+    "end": 108788,
+    "period": 969,
+    "copies": 2.0,
+    "consensus": "GTCGGTTGTAGAGATAGGATCTGTTTTATAGATAGGGTCGGTTTTGTAAAATGGAAGCGGATGGATACAATCAAACTGAACCAAAACAAATCTAATCCAGCAACCAAACTCAACTAGAACACGAACTCAGAACTGCAGACTCTAAAACTGAATTGTGCAAAGGCTAAGGCGATGGTTTTAGGTCGGAATAAACAGATCGTAATTTTTTTTGGCTTTTTGTGGACTATGGGACGAAACAAAACTAATCTAAAGGTAGAATTATACCTCACGAGCAACCTGGAAATCTGATACCAATTGATAGTAGACGCAGCCCGATCTTCCGTGAGATACGATAATTTGATTGAGTGGAGATCTCGACGTTGATGATCCAAGGCTCCGAGCGAACGGTTCCTCGCAATCACTACACCACGGCTCCGTTGGTTATCACCCGTAACACACGAATGACCTCGCCACGAAGGCTTATCCCTGCAAGCGCAATCAAGAACACAAGCAAGAACAGGAAAGAAACGCAACCAAAATTGTATTGATTACGGGAGGGGGTCTCAAAAGCCGATGACGACGACACTGTTCGATGACAGAATTGATCTAAGCAAAACCCAAACCTAAATGTGGCGGAGGCTACTGAATAAATAGAGTATTAGGGCGTGCGTAGCCCTGGACTCGCCCCTAATGGGCTCCGACGCGATACACGGCCCAACGGCCCAACAGACGGTGTCGCAGCACCAAAAAAGAATCTGAACGCTGACATGTTTCGACGATTCACGTTGACTCCGGATGAATTTTAGGGTGGAACCAGTTGGGTTGGTTAAATAATCTCGTTATCTTTCCAACCATATCCAGTCCATCGCAATCGAAGTCCGGATGCATCTTGGGCGTCCATTTTAGTGCAGACTGGTCCTGGAACCCGAGATAGAGTCGCAGCCGACTCGGACTTGATCTCCTTCCTGTTGTGGACTTGATCAGTTTTAGA",
+    "match_percent": 96
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 109023,
+    "end": 109247,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "GGTCGGTTTTAGAGATAGGATCTGTTTTGTGGATAT",
+    "match_percent": 85
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 109035,
+    "end": 109251,
+    "period": 18,
+    "copies": 12.1,
+    "consensus": "AGATAGGATCTGTTTTGT",
+    "match_percent": 64
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 110391,
+    "end": 110615,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "GGTCGGTTTTAGAGATAGGATCTGTTTTGTGGATAT",
+    "match_percent": 86
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 110440,
+    "end": 110622,
+    "period": 18,
+    "copies": 10.1,
+    "consensus": "ATAGGATCTGTTTTGTGG",
+    "match_percent": 65
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 107835,
+    "end": 113270,
+    "period": 1368,
+    "copies": 4.0,
+    "consensus": "GTCGGTTGTAGAGATAGGATCTGTTTTGTAGATAGGGTCGGTTTTGTAGGATGGAAGCGGATGGATACAATCAAACTGAACCAAAACAAATCTAATCCAGCAACCAAACTCAACTAGAACACGAACTCAGAACTGCGGACTCTAAAACTGAATTGTGCAAAGGCTAAGGCGATGGTTTTAGGTCGGAATAAACTGATCGTAATTTTTTTGGCTTTTTGTGGACTATGGGACGAAACAAAACTAATCTAAAGGTAGAATTATACCTCACGGGCAACCTAGAAATCTGATACCAATTGATAGTAGACGCGGCCGATCTTCCGTGAGATACGATAATTTGATTGAGTGGAGATCTCGACGTTGATGATCCAAGGCTCCGAGCGAACGGTTCCTCGCAATCACTACACCACGGCTCCGTTGGTTATCACCCGTGACACACGAATGACCTCGCCACGAAGGCTTATCCCTGCAAGCGCAATCAAGAACACAAGCAAGAACAGGAAAGAAACGCAACCAAAATTGTATTGATTACGGGAGGGGGTCTCACAAGCCGATGACGGCGACACTGTTCGATGACAGAATTGATCTAAGCAAAACCCAAACCTAAATGTGGCGGCGGCTGATGAATAAATAGAGTATTAGGGCGTGCGTAGCCCTGGACTCGCCCCTAATGGGCTCCGACGCGATACACGGCCCAACGGCCCAACAGACGGTGTCGCAGCACCAAAACAGAATCTGAACGCTGACTTGTTTCGACGATTCCCGTTGACTCCGGATGAATTTTAGGGTGGAACCAGTTGGGTTGGTTAGATAATCTCGTTATCTTTCCAACCATATCCAGTCCATCGCAATCGAAGTCCGGATGCATCTTGGGCGTCCATTTTAGTGCAGACTGGTCCTGGAACCCGAGATAGAGTCGCAGCCGACTCGGACTTGATCTCCTTCCTGTTGTGGACGCCCTTGCTGCTCCTCCTCAACACCTTGGCCTTTCCCAAGTCCTTGCTGGTCCTCTCCAAGGTACCTAATCAAGTTTGGGTCACCCCAGAATGGAGTCAGGAATCTGCTGTAAAAATTTGAGCTCAAACGGAGCACCGAGCGAAAAGTTATGCCCGTTTTATGGAAGGTACCTCAAGTTATGGTTTTCAAAGGCACAAATCGGCAGGAACCGAAGCGACGGCTATGGAGCACAGGGTCAGTTTTAGAGATAGGATTTGTTTTCTGGATATGGTCGGTTTAGATATAGGATCTGTTTTGTGGATATGGTCGGTTTTAGAGATAGGATATGTTTTGTGGATATTGTCGGTTGTAGAGATAGGATCTATTTTGTGAATAGGATCGGTTGTAGAGATAGGATCTGTTTTGTGGATAGG",
+    "match_percent": 95
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 111757,
+    "end": 111981,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "GGTCGGTTTTAGAGATAGGATCTGTTTTGTGGATAT",
+    "match_percent": 85
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 111876,
+    "end": 111985,
+    "period": 18,
+    "copies": 6.1,
+    "consensus": "AGATAGGATCGGTTTTGT",
+    "match_percent": 72
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 113126,
+    "end": 113263,
+    "period": 36,
+    "copies": 3.9,
+    "consensus": "GGTCGGTTTTAGAGATAGGATATGTTTTGTGGATAT",
+    "match_percent": 88
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 113175,
+    "end": 113231,
+    "period": 18,
+    "copies": 3.2,
+    "consensus": "ATAGGATCTGTTTTGTGG",
+    "match_percent": 69
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 114693,
+    "end": 114833,
+    "period": 56,
+    "copies": 2.5,
+    "consensus": "GTCCGAGCCCTGGGTCGGGCGGAGCGGATTCGCCGTCTTCCGGGGCCTACCCCGT",
+    "match_percent": 92
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 116064,
+    "end": 116270,
+    "period": 77,
+    "copies": 2.7,
+    "consensus": "TCTGAGGCGGCTGTTGAACCCTTCCGAGGGGCCGGCCTTCGAACCTCTGATCAGTAGTAGGCGAGGAGCCCAAGCGC",
+    "match_percent": 85
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 119123,
+    "end": 120438,
+    "period": 200,
+    "copies": 6.5,
+    "consensus": "TTTTCGCGGCCGTGCCCGAACCTCGGTTTTCGGCCCGTGCGCCATGGCGAACCCCTCGTTTTCAGCCCAGACGCAAGGCCGAACAGCCCTGCCGCCCGTCGCCGCGCGCCTCCTCCCGTTTTCCCTCCGTTCCACCATGCCCTTCACTCAAGACATACCTACTAGCTTCGGTGTCTTTCCACACGCTTGGACTTAGCTTA",
+    "match_percent": 85
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 119118,
+    "end": 120438,
+    "period": 401,
+    "copies": 3.3,
+    "consensus": "GCCCATTTTCGCGGCCGTGCCCGAACCTCTGTTTTCGGCCCGTGCGCCATGGCGAACCCCTCGTTTTCGGCCCGAGACGCAAGGCCGAACAGCCATGCCGCCCGTCGCCTTGCGCCTCCTCCCGTTTTCCCTCCGTTCCACCATGCCCTTCACCCAAGACATACATATTACCTTCGGTGTCTTTCCACACGCTTGGACTTAGCTTATTTTCGGGGCCGTGCCCGAACCTCAGTTTTCGGCCCGCGCGCCATGGCGAACCCCTCGTTTTCAGCCCAGACGCAAGGCCGAACAGCCCTGCCGCCCGTCGCCGCGCGCCTCCTCCCGTTTTCCCTCCGTTCCACCTTACCTTCACTCAAGACATGCCTTTAGGTTCGGTGTCTTTCCACACGCTTGGACTTA",
+    "match_percent": 85
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 128232,
+    "end": 128454,
+    "period": 36,
+    "copies": 6.2,
+    "consensus": "GGTCGGTTGTAGAGATAGGATCTGTTTTGTGGATAT",
+    "match_percent": 86
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 128281,
+    "end": 128447,
+    "period": 18,
+    "copies": 9.3,
+    "consensus": "ATAGGATCTGTTTTGTAG",
+    "match_percent": 65
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 128387,
+    "end": 128460,
+    "period": 18,
+    "copies": 4.1,
+    "consensus": "AGATAGGGTCGGTTTTGT",
+    "match_percent": 74
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 129628,
+    "end": 129685,
+    "period": 18,
+    "copies": 3.3,
+    "consensus": "AGATATGGTCGGTTTTAG",
+    "match_percent": 66
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 129598,
+    "end": 129822,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "GGTCGGTTTTAGAGATAGGATCTGTTTTGTGGATAT",
+    "match_percent": 85
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 129647,
+    "end": 129829,
+    "period": 18,
+    "copies": 10.1,
+    "consensus": "ATAGGATCTGTTTTGTGG",
+    "match_percent": 65
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 127564,
+    "end": 131660,
+    "period": 1366,
+    "copies": 3.0,
+    "consensus": "AATTGTATTGTTTACGGGAGGGGGTCTCACAAGCCGATGACGGCGACACTGTTCGATGACAGAATTGATCTAAGCAAAACCCAAACCTAAATGTGGCGGCGGCTGCTGAATAAATAGAGTATTAGGGCGTGCGTAGCCCTGGACTCGCCCCTAATGGGCTCCGACGCGATACACGGCCCAACGACCCAACAGACGGTGTCGCAGCACCAAAACAGAATCTAAACGCTTACTTGTTTCGATGATTCCTGTTGACTCCGGATGAATTTTAGGGTGGAACCAGTTGGGTTGGTTAGATAATCTCGTTATCTTTCCAACCATATCCAGTCCGTCGCAATCGGAGTCCGGATGCATCTTGGGCGTCCATTTTAGTGCAGACTGGTCCTGGAACCCGAGATAGAGTCGCAGCCGACTCGGACTTGATCTCCTTCTTGTTGTGGATGCCCTTGCTGCTCTCCTCAACACCTTGGCCTTTCCCAAGTCCTTGCTGGTCCTCTCCAAGGTAGCTAATCAAGTTTGGGTCACCCCAGAATGGAGACAGGAATCTGCTATAAAAATTTGAGCTCAAACGGAGCACCGAGCGAAAAGTTATGCCCGTTTTATGGAAGGTACCTCAAGTTATGGTTTTCAAAGGCACAAATCGGCAGGAACCGAAGCGACGGCTATGGAGCACAGGGTCAGTTTTAGAGATAGGATTTGTTTTCTGGATATGGTCGGTTTAGATATAGGATCTGTTTTGTGGATATGGTCGGTTTTAGAGATAGGATATGTTTTGTGGATATTGTCGGTTGTAGAGATAGGATCTATTTTGTGAATAGGATCGGTTGTAGAGATAGGATCTGTTTTGTGGATAGGGTCGGTTGTAGAGATAGGATCTGTTTTGTAGATAGGGTCGGTTTTGTAGGATTGAAGCGGATGGATACAATCAAACTGAAACAAAACAAATCTAATCCAGCAACCAAACTCAACTAGAACACGAACTCAGAACTGCGGACTCTAAAACTGAATTGTGCAAAGGCTAAGGCGATGGTTTTAAGTCGGAATAAACTGATCGTAATTTTTTTGGCTTTTTGTGGACTATGGGACGAAACAAAACTAATCTAAAGGTAGAATTATACCTCACGGGCAACCTGGAAATCTGATACCAATTGATAGTAGACGCGGCCCGATCTTCCGTGAGATACGATAATTTGATTGAGTGGAGATCTCGACGTTGATGATCCAAGGCTCCGAGCGAACGGTTCCTCGCAATCACTACACCACGGCTCCATTGGTTATCACCCGTGACACACGAATCACCTCGCCACGAAGGCTTATCCCTGCAAGCGCAATCAAGAACACAAGCAAGAACAGGAAAGAAACACAACCAA",
+    "match_percent": 95
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 130967,
+    "end": 131191,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "GGTCGGTTTTAGAGATAGGATCTGTTTTGTGGATAT",
+    "match_percent": 86
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 131016,
+    "end": 131198,
+    "period": 18,
+    "copies": 10.1,
+    "consensus": "ATAGGATCTGTTTTGTGG",
+    "match_percent": 65
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 132878,
+    "end": 133097,
+    "period": 36,
+    "copies": 6.1,
+    "consensus": "GTTTTAGAGATAGGATCTGTTTTGTGGATATGGTCG",
+    "match_percent": 87
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 132922,
+    "end": 133088,
+    "period": 18,
+    "copies": 9.3,
+    "consensus": "ATAGGATCTGTTTTGTGG",
+    "match_percent": 65
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 133039,
+    "end": 133101,
+    "period": 18,
+    "copies": 3.5,
+    "consensus": "GTTTTGTAGATAGGGACG",
+    "match_percent": 71
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 134240,
+    "end": 134464,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "GGTCAGTTTTAGAGATAGGATCTGTTTTGTGGATAT",
+    "match_percent": 84
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 134289,
+    "end": 134468,
+    "period": 18,
+    "copies": 10.0,
+    "consensus": "ATAGGATCTGTTTTGTAG",
+    "match_percent": 65
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 131778,
+    "end": 141260,
+    "period": 1368,
+    "copies": 6.9,
+    "consensus": "AATCCAGCAACCAAACTCAACTAGAACACGAACTCAGAACTGCGGACTCTAAAACTGAATTGTGCAAAGGCTAAGGCGATGGTTTTAGGTCGGAATAAACTGATCGTAATTTTTTTGGCTTTTTGTGGACTATGGGACGAAACAAAACTAATCTAAAGGTAGAATTATACCTCACGGGCAACCTGGAAATCTGATACCAATTGATAGTAGACGCGGCCCGATCTTCCGTGAGATACGATAATTTGATTGAGTGGAGATCTCGACGTTGATGATCCAAGGCTCCGAGCGAACGGTTCCTCGCAATCACTACACCACGGCTCCGTTGGTTATCACCCGTGACACACGAATGACCTCGCCACGAAGGCTTATCCCTGCAAGCGCAATCAAGAACACAAGCAAGAACAGGAAAGAAACGCAACCAAAATTGTATTGATTACGGGAGGGGGTCTCACAAGCCGATGACGGCGACACTGTTCGATGACAGAATTGATCTAAGCAAAACCCAAACCTAAATGTGGCGGCGGCTGCTGAATAAATAGAGTATTAGGGCGTGCGTAGCCCTGGACTCGCCCCTAATGGGCTCCGACGCGATACACGGCCCAACGGCCCAACAGACGGTGTCGCAGCACCAAAACAGAATCTGAACGCTGAGTTGTTTCGACGATTCCCGTTGACTCCGGATGAATTTTAGGGTGGAACCAGTTGGGTTGGTTAGATAATCTCGTTATCTTTCCAACCATATCCAGTCCGTCGCAATCGGAGTCCGGATGCATCTTGGGCGTCCATTTTAGTGCAGACTGGTCCTGGAACCCGAGATAGAGTCGCAGCCGACTCGGACTTGATCTCCTTCCTGTTGTGGACGCCCTTGCTGCTCCTCCTCAACACCTTGGCCTTTCCCAAGTCCTTGCTGGTCCTCTCCAAGGTACCTAATCAAGTTTGGGTCACCCCAGAATGGAGTCAGGAATCTGCTGTAAAAATTTGAGCTCAAACGGAGCACCGAGCGAAAAGTTATGCCCGTTTTATGGAAGGTACCTCAAGTTATGGTTTTCAAAGGCACAAATCGGCAGGAACCGAAGCGACGGCTATGGAGCACAGGGTCAGTTTTAGAGATAGGATTTGTTTTCTGGATATGGTCGGTTTAGATATAGGATCTGTTTTGTGGATATGGTCGGTTTTAGAGATAGGATATGTTTTGTGGATATTGTCGGTTGTAGAGATAGGATCTATTTTGTGAATAGGATCGGTTGTAGAGATAGGATCTGTTTTGTGGATAGGGTCGGTTGTAGAGATAGGATCTGTTTTGTAGATAGGGTCGGTTTTGTAGGATGGAAGCGGATGGATACAATCAAACTGAACCAAAACAAATCT",
+    "match_percent": 95
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 135617,
+    "end": 135821,
+    "period": 36,
+    "copies": 5.7,
+    "consensus": "TAGAGATAGGATCTGTTTTGTGGATATGGTCGGTTG",
+    "match_percent": 84
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 135657,
+    "end": 135823,
+    "period": 18,
+    "copies": 9.3,
+    "consensus": "ATAGGATCTGTTTTGTGG",
+    "match_percent": 65
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 135609,
+    "end": 135823,
+    "period": 72,
+    "copies": 3.0,
+    "consensus": "GTCAGTTTTAGAGATAGGATATGTTTTGTGGATATGGTCGGTTGTAGAGATAGGATCTGTTTTGTAGATAG",
+    "match_percent": 85
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 136966,
+    "end": 137190,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "GGTCGGTTTTAGAGATAGGATCTGTTTTGTGGATAT",
+    "match_percent": 88
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 137015,
+    "end": 137197,
+    "period": 18,
+    "copies": 10.1,
+    "consensus": "ATAGGATCTGTTTTGTGG",
+    "match_percent": 66
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 138341,
+    "end": 138559,
+    "period": 36,
+    "copies": 6.1,
+    "consensus": "TTTTAGAGATAGGATCTGTTTTGTGGATATGGTCGG",
+    "match_percent": 88
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 138384,
+    "end": 138566,
+    "period": 18,
+    "copies": 10.1,
+    "consensus": "ATAGGATCTGTTTTGTGG",
+    "match_percent": 66
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 139704,
+    "end": 139928,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "GGTCGGTTTTAGAGATAGGATCTGTTTTGTGGATAT",
+    "match_percent": 88
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 139753,
+    "end": 139935,
+    "period": 18,
+    "copies": 10.1,
+    "consensus": "ATAGGATCTGTTTTGTGG",
+    "match_percent": 65
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 141084,
+    "end": 141139,
+    "period": 29,
+    "copies": 1.9,
+    "consensus": "ATAGGATCTATTTTCTGGATATGGTCGAT",
+    "match_percent": 88
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 141113,
+    "end": 141260,
+    "period": 36,
+    "copies": 4.1,
+    "consensus": "ATAGGATCTATTTTGTGGATATGGTCGGTTGTAGAG",
+    "match_percent": 86
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 141173,
+    "end": 141260,
+    "period": 18,
+    "copies": 4.9,
+    "consensus": "TCGGTTGTAGAGATAGGA",
+    "match_percent": 69
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 149185,
+    "end": 149246,
+    "period": 26,
+    "copies": 2.4,
+    "consensus": "AAGATAAGTATAAAAAGAATCAGAGT",
+    "match_percent": 77
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 156939,
+    "end": 156982,
+    "period": 22,
+    "copies": 2.1,
+    "consensus": "CACCGGACAGGTCCGGTGCGC",
+    "match_percent": 91
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 167350,
+    "end": 167404,
+    "period": 22,
+    "copies": 2.5,
+    "consensus": "CGGACCGTCCGACTATACAGTA",
+    "match_percent": 85
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 176582,
+    "end": 176654,
+    "period": 20,
+    "copies": 3.5,
+    "consensus": "ACTGTCCGGTGGCACACCAG",
+    "match_percent": 83
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 189272,
+    "end": 189437,
+    "period": 35,
+    "copies": 5.0,
+    "consensus": "AGCTCCAAAGTCATTCCTAAGGGGATGCAGAGCTT",
+    "match_percent": 66
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 189210,
+    "end": 189589,
+    "period": 97,
+    "copies": 3.9,
+    "consensus": "AGCTCCAAAGTCGTTCCTACGGGGATGCAGAGCTAAAATGCCACCTAAGTAAAAGGTGAAGAAGCTCCAAAGTCATTCCTAAGGGGATGCAGAGCTT",
+    "match_percent": 90
+  },
+  {
+    "accession": "AC213669.6",
+    "start": 189210,
+    "end": 189589,
+    "period": 192,
+    "copies": 2.0,
+    "consensus": "AGCTCCAAAGTCATTCCTACGGGGATGCAAAGCTAAAATGCCACCTAAGTAAAAGGTGAAGAAGCTCCAAAGTCATTCCTAAGGGGATGCAGAGCTTAGCTCCAAAGTCGTTCCTACGGGGATGCAGAGCTAAAATACCACCTAAGTAAAAGGTGAAGAGACTCCAAAGTCGTTCCTAAGGGGATGCAGAGCTT",
+    "match_percent": 89
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 5729,
+    "end": 5784,
+    "period": 19,
+    "copies": 2.9,
+    "consensus": "CACCGGACAGTCCGGTGCA",
+    "match_percent": 100
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 6174,
+    "end": 6230,
+    "period": 22,
+    "copies": 2.6,
+    "consensus": "TGGTGCACCGGACACTGTCCGG",
+    "match_percent": 88
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 14120,
+    "end": 14177,
+    "period": 26,
+    "copies": 2.2,
+    "consensus": "TACTTACCTTACTCTGAATCATTCTA",
+    "match_percent": 81
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 17720,
+    "end": 17944,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "GGTCGGTTTTAGAGATAGGATCTGTTTTGTGGATAT",
+    "match_percent": 87
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 17769,
+    "end": 17951,
+    "period": 18,
+    "copies": 10.1,
+    "consensus": "ATAGGATCTGTTTTGTGG",
+    "match_percent": 65
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 33390,
+    "end": 33949,
+    "period": 89,
+    "copies": 6.4,
+    "consensus": "TACATGACTTAGGGTGATCACTATACCCTACTAACGGAGCAATCGGCTTAAGTCGGAAACGCCTTAAGTCGGTGCGACATGCTCACGCG",
+    "match_percent": 85
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 33748,
+    "end": 33895,
+    "period": 79,
+    "copies": 1.9,
+    "consensus": "CACGACTTAGGATGATCACTATACCCTACTAACGGAGAAATCGGCTTAAGTCACAAACGCCTTAAGTCGTTGTGACATGCT",
+    "match_percent": 89
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 42958,
+    "end": 43067,
+    "period": 12,
+    "copies": 8.8,
+    "consensus": "TTACACTACTAC",
+    "match_percent": 76
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 42982,
+    "end": 43067,
+    "period": 13,
+    "copies": 6.5,
+    "consensus": "ACACTACTAACTA",
+    "match_percent": 77
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 43008,
+    "end": 43049,
+    "period": 16,
+    "copies": 2.6,
+    "consensus": "CTACTACTACTTACAA",
+    "match_percent": 82
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 50324,
+    "end": 50418,
+    "period": 21,
+    "copies": 4.8,
+    "consensus": "GTCCAGCTGCCGCTCGCACGC",
+    "match_percent": 70
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 50359,
+    "end": 50388,
+    "period": 15,
+    "copies": 2.0,
+    "consensus": "CGCACGCGTCCAGCT",
+    "match_percent": 93
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 50469,
+    "end": 50493,
+    "period": 6,
+    "copies": 4.2,
+    "consensus": "TTTGAT",
+    "match_percent": 100
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 56943,
+    "end": 57012,
+    "period": 26,
+    "copies": 2.7,
+    "consensus": "ATCAATTCAAATTCACATTCACAAAC",
+    "match_percent": 82
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 57081,
+    "end": 57147,
+    "period": 22,
+    "copies": 3.0,
+    "consensus": "ACATTCACATAGTTTGAAATCA",
+    "match_percent": 77
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 57998,
+    "end": 58104,
+    "period": 35,
+    "copies": 3.0,
+    "consensus": "GGTCGGTTTTAGAGATAGGATATGTTTTGTGGATAT",
+    "match_percent": 88
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 58047,
+    "end": 58103,
+    "period": 18,
+    "copies": 3.2,
+    "consensus": "ATAGGATCTGTTTTGTGG",
+    "match_percent": 69
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 75259,
+    "end": 75302,
+    "period": 22,
+    "copies": 2.0,
+    "consensus": "AGTTTCCCTAAAAAAGGATTCA",
+    "match_percent": 90
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 76797,
+    "end": 76839,
+    "period": 21,
+    "copies": 2.0,
+    "consensus": "CAGGCGAGAGACAGATCTCGC",
+    "match_percent": 90
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 95381,
+    "end": 95415,
+    "period": 13,
+    "copies": 2.7,
+    "consensus": "ATGAATAGTAACA",
+    "match_percent": 95
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 95493,
+    "end": 95562,
+    "period": 24,
+    "copies": 3.0,
+    "consensus": "TGAATAGTGACTATGAACGAACGA",
+    "match_percent": 91
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 95552,
+    "end": 95600,
+    "period": 24,
+    "copies": 2.0,
+    "consensus": "ATGAACGAACGAACGAACGATCGA",
+    "match_percent": 88
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 95636,
+    "end": 95665,
+    "period": 12,
+    "copies": 2.5,
+    "consensus": "GGACGAACGAAC",
+    "match_percent": 94
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 95662,
+    "end": 95703,
+    "period": 12,
+    "copies": 3.6,
+    "consensus": "ACGATCGGATGA",
+    "match_percent": 80
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 95683,
+    "end": 95726,
+    "period": 20,
+    "copies": 2.2,
+    "consensus": "GAACGATCAGACGAACGAAC",
+    "match_percent": 83
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 95902,
+    "end": 95953,
+    "period": 20,
+    "copies": 2.6,
+    "consensus": "GATTAGTGGGAGGAGGCGAG",
+    "match_percent": 93
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 97119,
+    "end": 97185,
+    "period": 24,
+    "copies": 2.7,
+    "consensus": "AACAAGTAACTTACATCATGTAATTC",
+    "match_percent": 79
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 98299,
+    "end": 98340,
+    "period": 22,
+    "copies": 2.0,
+    "consensus": "CTATTAGGATAAGAAAAAAC",
+    "match_percent": 86
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 103945,
+    "end": 103989,
+    "period": 22,
+    "copies": 2.0,
+    "consensus": "AGCCTAGAGTGAGAAAAGGAAG",
+    "match_percent": 100
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 107803,
+    "end": 107855,
+    "period": 20,
+    "copies": 2.7,
+    "consensus": "CCGCCCGGCCCCGGCGCCA",
+    "match_percent": 74
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 107966,
+    "end": 107994,
+    "period": 11,
+    "copies": 2.6,
+    "consensus": "CCCGCCCGTGC",
+    "match_percent": 100
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 107975,
+    "end": 108019,
+    "period": 16,
+    "copies": 2.8,
+    "consensus": "GCCCCGCCCGTGCCCC",
+    "match_percent": 89
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 116835,
+    "end": 116868,
+    "period": 16,
+    "copies": 2.1,
+    "consensus": "CCTCCCTCTCCTCTCCC",
+    "match_percent": 94
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 116880,
+    "end": 116913,
+    "period": 16,
+    "copies": 2.1,
+    "consensus": "CCCCGCCCCGCCCCAG",
+    "match_percent": 88
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 116918,
+    "end": 117098,
+    "period": 21,
+    "copies": 8.6,
+    "consensus": "CGCCCCCGCCCCGGCCCCGGC",
+    "match_percent": 69
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 116918,
+    "end": 116981,
+    "period": 21,
+    "copies": 3.2,
+    "consensus": "CGCCCCCGCCCGGCCCCGGC",
+    "match_percent": 91
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 116932,
+    "end": 117056,
+    "period": 42,
+    "copies": 2.9,
+    "consensus": "CCCGGCCGCGCCGCCCCGGCCCCGGCACCCTCGTCCCGGCCACG",
+    "match_percent": 76
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 117079,
+    "end": 117118,
+    "period": 15,
+    "copies": 2.6,
+    "consensus": "CCCCGCCCGCGCCTCG",
+    "match_percent": 88
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 117079,
+    "end": 117121,
+    "period": 16,
+    "copies": 2.8,
+    "consensus": "CCCCGCCCGTGCCCG",
+    "match_percent": 89
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 126047,
+    "end": 126109,
+    "period": 26,
+    "copies": 2.4,
+    "consensus": "TAAGGTAAGTATAGAAAGAATCAGAG",
+    "match_percent": 81
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 132783,
+    "end": 132834,
+    "period": 20,
+    "copies": 2.6,
+    "consensus": "GATTAGTGGGAGGAGGCGAG",
+    "match_percent": 93
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 135399,
+    "end": 135717,
+    "period": 57,
+    "copies": 5.6,
+    "consensus": "GAGTCCGAGCCCTGGGGTCGGGCGAAGCGGAGTTCGTCGTCTTCCGGGGCTGAGCCC",
+    "match_percent": 90
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 136957,
+    "end": 137164,
+    "period": 77,
+    "copies": 2.7,
+    "consensus": "TCTGAGGCGGCTGTTGAACCCTTCCGAGGGGCCAGCCTTCGAACCTCTGATCAGTAGTGGGCGCGGAACCCAAGCAC",
+    "match_percent": 83
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 141452,
+    "end": 141560,
+    "period": 21,
+    "copies": 5.2,
+    "consensus": "GAGGGTGCCTCGGGCCGAGCC",
+    "match_percent": 85
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 141452,
+    "end": 141560,
+    "period": 42,
+    "copies": 2.6,
+    "consensus": "GAGGGTGCCTCGGGCCGAGCCGAGGGTACCTCGGACTGAGCC",
+    "match_percent": 88
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 147566,
+    "end": 147997,
+    "period": 57,
+    "copies": 7.6,
+    "consensus": "GAGTCCGAGCCCTGGGGTCGGGCGGAGCGGAGTTCGTCGTCTTCCGGGGCTGAGCCC",
+    "match_percent": 89
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 152365,
+    "end": 152405,
+    "period": 13,
+    "copies": 3.1,
+    "consensus": "TAATGATGAATAG",
+    "match_percent": 89
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 152436,
+    "end": 152535,
+    "period": 16,
+    "copies": 6.6,
+    "consensus": "GATGAATAGTAACGAT",
+    "match_percent": 77
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 152435,
+    "end": 152561,
+    "period": 29,
+    "copies": 4.4,
+    "consensus": "CGATGAATAGTAAAGATGGTGAATAGTAA",
+    "match_percent": 71
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 152483,
+    "end": 152561,
+    "period": 13,
+    "copies": 5.6,
+    "consensus": "TGAATAGTAGTGA",
+    "match_percent": 80
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 152436,
+    "end": 152561,
+    "period": 58,
+    "copies": 2.2,
+    "consensus": "GATGAATAGTAAAGATGATGAATAGTAACGATGACAAATAGGTATGGTGAATAGTAAT",
+    "match_percent": 88
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 152552,
+    "end": 152611,
+    "period": 31,
+    "copies": 2.0,
+    "consensus": "GATGAATAGTCGTATGAACGAACGATGAAC",
+    "match_percent": 90
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 152578,
+    "end": 152630,
+    "period": 24,
+    "copies": 2.2,
+    "consensus": "GAACGATGAATAGGAACTATGAAC",
+    "match_percent": 93
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 152571,
+    "end": 152627,
+    "period": 24,
+    "copies": 2.6,
+    "consensus": "GAACTATGAACGATGAATAGT",
+    "match_percent": 71
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 152620,
+    "end": 152666,
+    "period": 24,
+    "copies": 2.0,
+    "consensus": "ATGAACGAACGAACGAACAATCGA",
+    "match_percent": 82
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 152706,
+    "end": 152786,
+    "period": 4,
+    "copies": 20.5,
+    "consensus": "ACGA",
+    "match_percent": 69
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 152707,
+    "end": 152786,
+    "period": 8,
+    "copies": 10.6,
+    "consensus": "CGAACGAT",
+    "match_percent": 72
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 160479,
+    "end": 160555,
+    "period": 33,
+    "copies": 2.3,
+    "consensus": "TTTCTTGGCGTATATCATCTCTCTCCTGACACA",
+    "match_percent": 77
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 161137,
+    "end": 161186,
+    "period": 26,
+    "copies": 1.9,
+    "consensus": "AAGGTAAGTATAGAAAGAATCAGAGT",
+    "match_percent": 91
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 161141,
+    "end": 161198,
+    "period": 26,
+    "copies": 2.2,
+    "consensus": "TAAGTATAGAAAGAATCAGAATAAGA",
+    "match_percent": 84
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 161837,
+    "end": 161893,
+    "period": 18,
+    "copies": 3.2,
+    "consensus": "TATCTCAAAAACCGACCA",
+    "match_percent": 71
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 161801,
+    "end": 161917,
+    "period": 35,
+    "copies": 3.3,
+    "consensus": "CTATCTCTAAACCGACCATATCCACAAAACAAATC",
+    "match_percent": 86
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 163074,
+    "end": 163170,
+    "period": 18,
+    "copies": 5.4,
+    "consensus": "CCTATCTACAAAACAGAT",
+    "match_percent": 67
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 163070,
+    "end": 163291,
+    "period": 36,
+    "copies": 6.2,
+    "consensus": "CGACCCTATCCACAAAACAGATCCTATCTCTACAAC",
+    "match_percent": 85
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 163183,
+    "end": 163234,
+    "period": 18,
+    "copies": 2.9,
+    "consensus": "ATATCCACAAAACAGACC",
+    "match_percent": 72
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 164431,
+    "end": 164504,
+    "period": 18,
+    "copies": 4.1,
+    "consensus": "CTACAAAACAGACCCTAT",
+    "match_percent": 75
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 164435,
+    "end": 164661,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "AAAACCGACCCTATCCACAAAACAGATCCTATCTCT",
+    "match_percent": 84
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 164437,
+    "end": 164526,
+    "period": 18,
+    "copies": 5.1,
+    "consensus": "AACCGATCCTATCTCAC",
+    "match_percent": 73
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 164578,
+    "end": 164628,
+    "period": 18,
+    "copies": 3.0,
+    "consensus": "TAAAACCGACCATATC",
+    "match_percent": 76
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 165800,
+    "end": 165979,
+    "period": 18,
+    "copies": 10.0,
+    "consensus": "CTACAAAACAGACCCTAT",
+    "match_percent": 66
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 165810,
+    "end": 166030,
+    "period": 36,
+    "copies": 6.2,
+    "consensus": "GACCCTATCCACAAAACAGATCCTATCTCTACAACC",
+    "match_percent": 88
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 161363,
+    "end": 168243,
+    "period": 1369,
+    "copies": 5.0,
+    "consensus": "TCGCTCGGAGCCTTGGATCATCAACGTCGAGATCTCCACTCAATCAAATTATCGTATCTCACGGAAGATCGGGCCGCGTCTACTATCAATTGGTATCAGATTTCCAGGTTGCCCGTGAGGTATAATTCTACCTTTAGATTAGTTTTGTTTCGTCCCATAGTCCACAAAAAGCCAAAAAAAATTACGATCAGTTTATTCCGACCTAAAACCATCGCCTTAGCCTTTGCACAATTCAGTTTTAGAGTCCGTAGTTCTGAGTTCGTGTTCTAGTTGAGTTTGGTTGCTGGATTAGATTTGTTTTGGTTCAGTTTGATTGTATCCATCCGCTTCCATCCTACAAAACCGACCCTATCTACAAAACAGATCCTATCTCTACAACCGACCCTATCCACAAAACAGATCCTATCTCTACAACCGATCCTATTCACAAAATAGATCCTATCTCTACAACCGACAATATCCACAAAACATATCCTATCTCTAAAACCGACCATATCCACAAAACAGATCCTATATCTAAACCGACCATATCCAGAAAACAAATCCTATCTCTAAAACTGACCCTGTGCTCCATAGCCGTCGCTTCGGTTCCTGCCGATTTGTGCCTTTGAAAACCATAACTTGAGGTACCTTCCATAAAACGGGCATAACTTTTCGCTCGGTGCTCCGTTTGAGCTCAAATTTTTACAGCAGATTCCTGACTCCATTCTGGGGTGACCCAAACTTGATTAGGTACCTTGGAGAGGACCAGCAAGGACTTGGGAAAGGCCAAGGTGTTGAGGAGGAGCAGCAAGGGCGTCCACAACAGGAAGGAGATCAAGTCCGAGTCGGCTGCGACTCTATCTCGGGTTCCAGGACCAGTCTGCACTAAAATGGACGCCCAAGATGCATCCGGACTCCGATTGCGACGGACTGGATATGGTTGGAAAGATAACGAGATTATCTAACCAACCCAACTGGTTCCACCCTAAAATTCATCAGGAGTCAACGGGAATCGTCGAAACAACTCAGCGTTCAGATTCTGTTTTGGTGCTGCGACACCGTCTGTTGGGCCGTTGGGCCGTGTATCGCGTCGGAGCCCATTAGGGGCGAGTCCAGGGCTACGCACGCCCTAATACTCTATTTATTCAGCAGCCGCCGCCACATTTAGGTTTTGGTTTTGCTTAGATCAATTCTGTCATCGAACAGTGTCGCCGTCATCGGCTTGTGAGACCCCCTCCCGTAATCAATACAATTTTGGTTGCGTTTCTTTCCTGTTCTTGCTTGTGTTCTTGATTGCGCTTGCAGGGATAAGCCTTCGTGGCGAGGTCATTCGTGTGTCACGGGTGATAACCAACGGAGCCGTGGTGTAGTGATTGCGAGGAACCGT",
+    "match_percent": 94
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 167169,
+    "end": 167242,
+    "period": 18,
+    "copies": 4.1,
+    "consensus": "CTACAAAACAGACCCTAT",
+    "match_percent": 75
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 167175,
+    "end": 167388,
+    "period": 36,
+    "copies": 6.0,
+    "consensus": "AACCGACCATATCCACAAAACAGATCCTATCTCTAC",
+    "match_percent": 86
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 167175,
+    "end": 167264,
+    "period": 18,
+    "copies": 5.1,
+    "consensus": "AACCGATCCTATCTCAC",
+    "match_percent": 74
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 172193,
+    "end": 172395,
+    "period": 64,
+    "copies": 3.2,
+    "consensus": "TACAGCGAAAAATAAACGCTGATTCCGCTGAAAGTAAAAGGCGAAGAAGCTCCTAAGGGAGGCT",
+    "match_percent": 98
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 180354,
+    "end": 180631,
+    "period": 64,
+    "copies": 4.3,
+    "consensus": "CAGCGTTTATTTTTCGCTGTAAGCCTCCCTTAGGAGCTTCTTCGCCTTTTACTTTCAGAGGAAT",
+    "match_percent": 92
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 183447,
+    "end": 183637,
+    "period": 18,
+    "copies": 10.7,
+    "consensus": "CTACAAAACCGATCCTAT",
+    "match_percent": 65
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 183451,
+    "end": 183677,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "AAAACCGACCCTATCCACAAAACAGATCCTATCTCT",
+    "match_percent": 86
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 184815,
+    "end": 184994,
+    "period": 18,
+    "copies": 10.0,
+    "consensus": "CTACAAAACAGATCCTAT",
+    "match_percent": 65
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 184825,
+    "end": 185043,
+    "period": 36,
+    "copies": 6.1,
+    "consensus": "GACCATATCCACAAAACAGATCCTATCTCTACAACC",
+    "match_percent": 87
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 183147,
+    "end": 187615,
+    "period": 1368,
+    "copies": 3.3,
+    "consensus": "TCCACTCAATCAAATTATCGTATCTCACGGAAGATCGGGCCGCGTCTACTATCAATTGGTATCAGATTTCCAGGTTGCCCGTGAGGTATAATTCTACCTTTAGATTAGTTTTGTTTCATCCCATAGTCCACAAAAAGCCAAAAAAATTACGATCAGTTTATTCCGACCTAAAACCATCGCCTTAGCCTTTGCACAATTCAGTTTTAGAGTCCGCAGTTCTGAGTTCGTGTTCTAGTTGAGTTTGGTTGCTGGATTAGATTTGTTTTGGTTCAGTTTGATTGTATCCATCCGCTTCCATCCTACAAAACCGACCCTATCTACAAAACAGATCCTATCTCTACAACCGACCCTATCCACAAAACAGATCCTATCTCTACAACCGATCCTATTCACAAAATAGATCCTATCTCTACAACCGACAATATCCACAAAACATATCCTATCTCTAAAACCGACCATATCCACAAAACAGATCCTATATCTAAACCGACCATATCCAGAAAACAAATCCTATCTCTAAAACTGACCCTGTGCTCCATAGCCGTCGCTTCGGTTCCTGCCGATTTGTGCCTTTGAAAACCATAACTTGAGGTACCTTCCATAAAACGGGCATAACTTTTCGCTCGGTGCTCCGTTTGAGCTCAAATTTTTACAGCAGATTCCTGACTCCATTCTGGGGTGACCCAAACTTGATTAGGTACCTTGGAGAGGACCAACAAGGACTTGGGAAAGGCCAAGGTGTTGAGGAGGAGCAGCAAGGGCGTCCACAACAGGAAGGAGATCAAGTCCGAGTCGGCTGCGACTCTATCTCGGGTTCCAGGACAAGTCTGCACTAAAATGGACGTCCAAGATGCATCCTGACTCCGATTGCGACGGACTGGATATGGTTGGAAAGATAACGAGATTATCTAACCAACCCAACTGGTTCCACCCTAAAATTCATCCGGAGTCAACGGGAATCGTCGAAACAAGTCAGCGTTCAGATTCTGTTTTGGTGCTGCGACACCGTCTGTTGGGCCGTTGGGCCGTGTATCGCGTCGGAGCCCATTAGGGGCGAGTCCAGGGCTACGCACGCCCTAATACTCTATTTATTCAGCAGCCGCCGCCACATTTAGGTTTGGTTTTGCTTAGATCAATTCTGTCATCGAACAGTGTCGCCGTCATCGGCTTGTGAGACCCCCTCCCGTAATCAATACAATTTTGGTTGCGTTTCTTTCCTGTTCTTGCTTGTGTTCTTGATTGCACTTGCAGGGATAAGCCTTCGTGGCGAGGTCATTCGTGTGTCACGGGTGATAACCAACGGAGCCGTGGTGTAGTGATTGCGAGGAACCGTTCGCTCGGAGCCTTGGATCATCAACGTCGAGATC",
+    "match_percent": 95
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 186173,
+    "end": 186352,
+    "period": 18,
+    "copies": 10.0,
+    "consensus": "CTACAAAACAGATCCTAT",
+    "match_percent": 67
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 186185,
+    "end": 186403,
+    "period": 36,
+    "copies": 6.1,
+    "consensus": "CCCTATCCACAAAACAGATCCTATCTCTACAACCGA",
+    "match_percent": 87
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 187542,
+    "end": 187617,
+    "period": 18,
+    "copies": 4.2,
+    "consensus": "CTACAAAACAGACCCTAT",
+    "match_percent": 73
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 188512,
+    "end": 188691,
+    "period": 18,
+    "copies": 10.0,
+    "consensus": "CTACAAAACAGACCCTAT",
+    "match_percent": 66
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 188518,
+    "end": 188742,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "AACCGACCCTATCCACAAAACAGATCCTATCTCTAC",
+    "match_percent": 87
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 189804,
+    "end": 189845,
+    "period": 17,
+    "copies": 2.4,
+    "consensus": "AGTTTGTGTTGCTAGATT",
+    "match_percent": 80
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 189882,
+    "end": 190061,
+    "period": 18,
+    "copies": 10.0,
+    "consensus": "CTACAAAACAGACCCTAT",
+    "match_percent": 65
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 189892,
+    "end": 190110,
+    "period": 36,
+    "copies": 6.1,
+    "consensus": "GACCATATCCACAAAACAGATCCTATCTCTACAACC",
+    "match_percent": 88
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 187745,
+    "end": 193030,
+    "period": 1370,
+    "copies": 3.9,
+    "consensus": "GAGATTATCTAACCAACCCAACTGGTTCCACCCTAAAATTCATCCGGAGTCAACGGGAATCGTCGAAACAAGTCAGCGTTCAGATTCTGTTTTGGTGCTGCGACACCGTCTGTTGGGCCGTTGGGCCGTGTATCGCGTCGGAGCCCATTAGGGGCGAGTCCAGGGCTACGCACGCCCTAATACTCTATTTATTCAGCAGCCGCCGCCACATTTAGGTTTGGGTTTTGCTTAGATCAATTCTGTCATCGAACAGTGTCGCCGTCATCGGCTTGTGAGACCCCCTCCCGTAATCAATACAATTTTGGTTGCGTTTCTTTCCTGTTCTTGCTTGTGTTCTTGATTGCGCTTGCAGGGATAAGCCTTTGTGGCGAGGTCATTCGTGTGTCACGGGTGATAACCAACGGAGCCGTGGTGTAGTGATTGCGAGGAACCGTTCGCTCGGAGCCTTGGATCATCAACGTCGAGATCTCCACTCAATCAAATTATCGTATCTCATGGAAGATCGGGCCGCGTCTACTATCAATTGGTATCAGATTTCCAGGTTGCCCGTGAGGTATAATTCTACCTTTAGATTAGTTTTGTTTCGTCCCATAGTCCACAAAAAGCCAAAAAAAATTACGATCAGTTTATTCCGACCTAAAACCATCGCCTTAGCCTTTGCACAATTCAGTTTTAGAGTCCGCAGTTCTGAGTTCGTGTTCTAGTTGAGTTTGGTTGCTGGATTAGATTTGTTTTGGTTCAGTTTGATTGTATCCATCCGCTTCCATCCTACAAAACCGACCCTATCTACAAAACAGATCCTATCTCTACAACCGACCCTATCCACAAAACAGATCCTATCTCTACAACCGATCCTATTCACAAAATAGATCCTATCTCTACAACCGACAATATCCACAAAACATATCCTATCTCTAAAACCGACCATATCCACAAAACAGATCCTATATCTAAACCGACCATATCCAGAAAACAAATCCTATCTCTAAAACTGACCCTGTGCTCCATAGCCGTCGCTTCGGTTCCTGCCGATTTGTGCCTTTGAAAACCATAACTTGAGGTACCTTCCATAAAACGGGCATAACTTTTCGCTCGGTGCTCCGTTTGAGCTCAAATTTTTACAGCAGATTCCTGACTCCATTCTGGGGTGACCCAAACTTGATTAGGTACCTTGGAGAGGACCAGCAAGGACTTGGGAAAGGCCAAGGTGTTGAGGAGGAGCAGCAAGGGCGTCCACAACAGGAAGGAGATCAAGTCCGAGTCGGATGCGACTCTATCTCGGGTTCCAGGACCAGTCTGCACTAAAATGGACGCCCAAGATGCATCCGGACTCCGATTGCGACGGACTGGATATGGTTGGAAAGATAAC",
+    "match_percent": 95
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 191251,
+    "end": 191324,
+    "period": 18,
+    "copies": 4.1,
+    "consensus": "CTACAAAACAGACCCTAT",
+    "match_percent": 77
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 191257,
+    "end": 191481,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "AACCGACCCTATCCACAAAACAGATCCTATCTCTAC",
+    "match_percent": 87
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 191275,
+    "end": 191367,
+    "period": 18,
+    "copies": 5.2,
+    "consensus": "AACAGATCCTATCTCTAC",
+    "match_percent": 71
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 191374,
+    "end": 191430,
+    "period": 18,
+    "copies": 3.2,
+    "consensus": "TATCCACAAAACATATCC",
+    "match_percent": 67
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 192612,
+    "end": 192674,
+    "period": 18,
+    "copies": 3.5,
+    "consensus": "CTACAAAACCGACCCTAT",
+    "match_percent": 76
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 192618,
+    "end": 192842,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "AACCGACCCTATCCACAAAACAGATCCTATCTCTAC",
+    "match_percent": 86
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 192735,
+    "end": 192791,
+    "period": 18,
+    "copies": 3.2,
+    "consensus": "TATCCACAAAACAGATCC",
+    "match_percent": 69
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 193868,
+    "end": 193959,
+    "period": 18,
+    "copies": 5.1,
+    "consensus": "GATCCTATCTCTACAACC",
+    "match_percent": 68
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 193861,
+    "end": 194068,
+    "period": 36,
+    "copies": 5.8,
+    "consensus": "CAAAACAGATCCTATCTCTACAACCGACCATATCCA",
+    "match_percent": 88
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 193963,
+    "end": 194019,
+    "period": 18,
+    "copies": 3.2,
+    "consensus": "TATCCACAAAACAGATCC",
+    "match_percent": 69
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 194982,
+    "end": 195161,
+    "period": 18,
+    "copies": 10.0,
+    "consensus": "CTACAAAACCGATCCTAT",
+    "match_percent": 67
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 194988,
+    "end": 195212,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "AACCGACCCTATCCACAAAACAGATCCTATCTCTAC",
+    "match_percent": 88
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 196352,
+    "end": 196531,
+    "period": 18,
+    "copies": 10.0,
+    "consensus": "CTACAAAACCGATCCTAT",
+    "match_percent": 67
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 196358,
+    "end": 196582,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "AACCGACCCTATCCACAAAACAGATCCTATCTCTAC",
+    "match_percent": 88
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 201267,
+    "end": 201491,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "AACCGACCCTATCCACAAAACAGATCCTATCTCTAC",
+    "match_percent": 87
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 201258,
+    "end": 201440,
+    "period": 18,
+    "copies": 10.1,
+    "consensus": "ATCCACAAAACAGATCCT",
+    "match_percent": 66
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 202628,
+    "end": 202858,
+    "period": 18,
+    "copies": 12.9,
+    "consensus": "CTACAAAACAGACCCTAT",
+    "match_percent": 63
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 202632,
+    "end": 202856,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "AAAACCGACCATATCCACAAAACAGATCCTATCTCT",
+    "match_percent": 84
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 200846,
+    "end": 220538,
+    "period": 1367,
+    "copies": 14.4,
+    "consensus": "GATAAGCCTTCGTGGCGAGGTCATTCGTGTGTCACGGGTGATAACCAACGGAGCCGTGGTGTAGTGATTGCGAGGAACCGTTCGCTCGGAGCCTTGGATCATCAACGTCGAGATCTCCACTCAATCAAATTATCGTATCTCACGGAAGATCGGGCCGCGTCTACTATCAATTGGTATCAGATTTCCAGGTTGCCCGTGAGGTATAATTCTACCTTTAGATTAGTTTTGTTTCGTCCCATAGTCCACAAAAAGCCAAAAAAATTACGATCAGTTTATTCCGACCTAAAACCATCGCCTTAGCCTTTGCACAATTCAGTTTTAGAGTCCGCAGTTCTGAGTTCGTGTTCTAGTTGAGTTTGGTTGCTGGATTAGATTTGTTTTGGTTCAGTTTGATTGTATCCATCCGCTTCCATCCTACAAAACCGACCCTATCTACAAAACAGATCCTATCTCTACAACCGACCCTATCCACAAAACAGATCCTATCTCTACAACCGATCCTATTCACAAAATAGATCCTATCTCTACAACCGACAATATCCACAAAACATATCCTATCTCTAAAACCGACCATATCCACAAAACAGATCCTATATCTAAACCGACCATATCCAGAAAACAAATCCTATCTCTAAAACTGACCCTGTGCTCCATAGCCGTCGCTTCGGTTCCTGCCGATTTGTGCCTTTGAAAACCATAACTTGAGGTACCTTCCATAAAACGGGCATAACTTTTCGCTCGGTGCTCCGTTTGAGCTCAAATTTTTACAGCAGATTCCTGACTCCATTCTGGGGTGACCCAAACTTGATTAGGTACCTTGGAGAGGACCAGCAAGGACTTGGGAAAGGCCAAGGTGTTGAGGAGGAGCAGCAAGGGCGTCCACAACAGGAAGGAGATCAAGTCCGAGTCGGCTGCGACTCTATCTCGGGTTCCAGGACCAGTCTGCACTAAAATGGACGCCCAAGATGCATCCGGACTCCGATTGCGACGGACTGGATATGGTTGGAAAGATAACGAGATTATCTAACCAACCCAACTGGTTCCACCCTAAAATTCATCCGGAGTCAACGGGAATCGTCGAAACAAGTCAGCGTTCAGATTCTGTTTTGGTGCTGCGACACCGTCTGTTGGGCCGTTGGGCCGTGTATCGCGTCGGAGCCCATTAGGGGCGAGTCCAGGGCTACGCACGCCCTAATACTCTATTTATTCAGCAGCCGCCGCCACATTTAGGTTTGGGTTTTGCTTAGATCAATTCTGTCATCGAACAGTGTCGCCGTCATCGGCTTGTGAGACCCCCTCCCGTAATCAATACAATTTTGGTTGCGTTTCTTTCCTGTTCTTGCTTGTGTTCTTGATTGCGCTTGCAGG",
+    "match_percent": 95
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 203996,
+    "end": 204175,
+    "period": 18,
+    "copies": 10.0,
+    "consensus": "CTACAAAACCGATCCTAT",
+    "match_percent": 65
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 204002,
+    "end": 204226,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "AACCGACCCTATCCACAAAACAGATCCTATCTCTAC",
+    "match_percent": 88
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 205361,
+    "end": 205434,
+    "period": 18,
+    "copies": 4.1,
+    "consensus": "CTACAAAACAGACCCTAT",
+    "match_percent": 72
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 205367,
+    "end": 205591,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "AACCGACCCTATCCACAAAACAGATCCTATCTCTAC",
+    "match_percent": 84
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 205388,
+    "end": 205478,
+    "period": 18,
+    "copies": 5.0,
+    "consensus": "AGATCCTATCTCTACAACC",
+    "match_percent": 70
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 205365,
+    "end": 205584,
+    "period": 72,
+    "copies": 3.1,
+    "consensus": "AAAACCAACCATATCCACAAAATAGATCCTATCTCTACAACCGACCATATCCACAAAACAAATCCTATCTCT",
+    "match_percent": 85
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 206734,
+    "end": 206948,
+    "period": 35,
+    "copies": 6.1,
+    "consensus": "AAACCGACCATATCCACAAAACAGATCCTATCTCT",
+    "match_percent": 82
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 208099,
+    "end": 208265,
+    "period": 18,
+    "copies": 9.3,
+    "consensus": "CCTATCTACAAAACAGAT",
+    "match_percent": 66
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 208092,
+    "end": 208305,
+    "period": 36,
+    "copies": 6.0,
+    "consensus": "AACCGACCATATCCACAAAACAGATCCTATCTCTAC",
+    "match_percent": 85
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 209450,
+    "end": 209522,
+    "period": 18,
+    "copies": 4.1,
+    "consensus": "TACAAAACAGACCCTATC",
+    "match_percent": 75
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 209455,
+    "end": 209679,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "AACCGACCCTATCCACAAAACAGATCCTATCTCTAC",
+    "match_percent": 85
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 209462,
+    "end": 209564,
+    "period": 18,
+    "copies": 5.7,
+    "consensus": "CCTATCTCACAACAGAT",
+    "match_percent": 72
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 210798,
+    "end": 210977,
+    "period": 18,
+    "copies": 10.0,
+    "consensus": "CTACAAAACAGATCCTAT",
+    "match_percent": 67
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 210813,
+    "end": 211017,
+    "period": 36,
+    "copies": 5.7,
+    "consensus": "TATCCACAAAACAGATCCTATCTCTACAACCGACCA",
+    "match_percent": 84
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 210811,
+    "end": 211025,
+    "period": 72,
+    "copies": 3.0,
+    "consensus": "CCTATCTACAAAACAGATCCTATCTCTACAACCGACCATATCCACAAAACAAATCCTATCTCTAAAACTGA",
+    "match_percent": 85
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 212166,
+    "end": 212239,
+    "period": 18,
+    "copies": 4.1,
+    "consensus": "CTACAAAACAGACCCTAT",
+    "match_percent": 75
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 212176,
+    "end": 212396,
+    "period": 36,
+    "copies": 6.2,
+    "consensus": "GACCCTATCCACAAAACAGATCCTATCTCTACAACC",
+    "match_percent": 85
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 212194,
+    "end": 212285,
+    "period": 18,
+    "copies": 5.1,
+    "consensus": "GATCCTATCTCTACAACC",
+    "match_percent": 68
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 213533,
+    "end": 213595,
+    "period": 18,
+    "copies": 3.5,
+    "consensus": "CTACAAAACCGTCCCTAT",
+    "match_percent": 71
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 213539,
+    "end": 213752,
+    "period": 36,
+    "copies": 6.0,
+    "consensus": "AACCGACCATATCCACAAAACAGATCCTATCTCTAC",
+    "match_percent": 88
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 213546,
+    "end": 213712,
+    "period": 18,
+    "copies": 9.3,
+    "consensus": "CCTATCCACAAAACAGAT",
+    "match_percent": 65
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 214901,
+    "end": 214974,
+    "period": 18,
+    "copies": 4.1,
+    "consensus": "CTACAAAACAGACCCTAT",
+    "match_percent": 75
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 214911,
+    "end": 215131,
+    "period": 36,
+    "copies": 6.2,
+    "consensus": "GACCCTATCCACAAAACAGATCCTATCTCTACAACC",
+    "match_percent": 86
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 214929,
+    "end": 215020,
+    "period": 18,
+    "copies": 5.1,
+    "consensus": "GATCCTATCTCTACAACC",
+    "match_percent": 70
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 216267,
+    "end": 216446,
+    "period": 18,
+    "copies": 10.0,
+    "consensus": "CTACAAAACCGATCCTAT",
+    "match_percent": 66
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 216273,
+    "end": 216497,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "AACCGACCCTATCCACAAAACAGATCCTATCTCTAC",
+    "match_percent": 87
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 217636,
+    "end": 217852,
+    "period": 18,
+    "copies": 12.1,
+    "consensus": "CTACAAAACCGATCCTAT",
+    "match_percent": 64
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 217642,
+    "end": 217866,
+    "period": 36,
+    "copies": 6.3,
+    "consensus": "AACCGACCCTATCCACAAAACAGATCCTATCTCTAC",
+    "match_percent": 86
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 219002,
+    "end": 219171,
+    "period": 18,
+    "copies": 9.4,
+    "consensus": "CTACAAAACCGACCCTAT",
+    "match_percent": 66
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 219008,
+    "end": 219181,
+    "period": 36,
+    "copies": 4.8,
+    "consensus": "AACCGACCCTATCCACAAAACAGATCCTATCTCTAC",
+    "match_percent": 89
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 219155,
+    "end": 219210,
+    "period": 29,
+    "copies": 1.9,
+    "consensus": "CGACCATATCCACAAAACAAATCCTATAT",
+    "match_percent": 88
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 220363,
+    "end": 220436,
+    "period": 18,
+    "copies": 4.1,
+    "consensus": "CTACAAAACAGACCCTAT",
+    "match_percent": 75
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 220369,
+    "end": 220538,
+    "period": 36,
+    "copies": 4.7,
+    "consensus": "AACCGACCCTATCCACAAAACAGATCCTATCTCTAC",
+    "match_percent": 89
+  },
+  {
+    "accession": "AC186890.4",
+    "start": 220369,
+    "end": 220458,
+    "period": 18,
+    "copies": 5.1,
+    "consensus": "AACCGATCCTATCTCAC",
+    "match_percent": 74
+  },
+  {
+    "accession": "AY129008.1",
+    "start": 1460,
+    "end": 1519,
+    "period": 20,
+    "copies": 3.1,
+    "consensus": "AAAAAAAAAGAAGAAGAAG",
+    "match_percent": 80
+  },
+  {
+    "accession": "AY129008.1",
+    "start": 1471,
+    "end": 1522,
+    "period": 5,
+    "copies": 10.0,
+    "consensus": "AAGAA",
+    "match_percent": 79
+  }
+]

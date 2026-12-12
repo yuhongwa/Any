@@ -1,0 +1,216 @@
+########################################
+# Program: water
+# Rundate: Fri 11 Dec 2026 21:02:53
+# Commandline: water
+#    -asequence /mnt/d/Awang/Course/ABC/Cen/03_分析/emboss/Zma_CRM4TR_candidate.fa
+#    -bsequence /mnt/d/Awang/Course/ABC/Cen/03_分析/emboss/AY129008.1.fa
+#    -gapopen 10
+#    -gapextend .5
+#    -datafile EDNAFULL
+#    -outfile /mnt/d/Awang/Course/ABC/Cen/03_分析/emboss/Zma_CRM4TR_candidate_water.txt
+#    -auto
+# Align_format: srspair
+# Report_file: /mnt/d/Awang/Course/ABC/Cen/03_分析/emboss/Zma_CRM4TR_candidate_water.txt
+########################################
+
+#=======================================
+#
+# Aligned_sequences: 2
+# 1: Zma_CRM4TR_candidate
+# 2: AY129008.1
+# Matrix: EDNAFULL
+# Gap_penalty: 10.0
+# Extend_penalty: 0.5
+#
+# Length: 2213
+# Identity:     928/2213 (41.9%)
+# Similarity:   928/2213 (41.9%)
+# Gaps:        1040/2213 (47.0%)
+# Score: 1667.5
+# 
+#
+#=======================================
+
+Zma_CRM4TR_ca      9 ATCAAAT-TATCGTATCTCACGGAAGATCGGGCCGCGTCTA---CTATCA     54
+                     |.||||| ||||||...|       |||.||...|.||.||   |||.||
+AY129008.1      5469 AACAAATATATCGTTAGT-------GATGGGTTTGTGTTTAGAGCTAACA   5511
+
+Zma_CRM4TR_ca     55 ATTGGTAT-CAGATTTCCAGGTTGC-CCGT--------------------     82
+                     |  |.||| ||   ||||||.|.|| ||||                    
+AY129008.1      5512 A--GCTATGCA---TTCCAGCTAGCTCCGTTCGTTTGTTGTTGTTACAGG   5556
+
+Zma_CRM4TR_ca     83 ---------GAGGT---ATAATTCTACCTTT--------AGA--------    104
+                              |||||   .||||...||.|||        |||        
+AY129008.1      5557 AAGCACATGGAGGTGGCTTAATGGGACATTTTGGAGCAAAGAAAACGGAG   5606
+
+Zma_CRM4TR_ca    105 ----------TTAGT--TTTGTTTCGTCCCATAG----------------    126
+                               .|.||  |||.|||.|.|||| ||                
+AY129008.1      5607 GACATACTTGCTGGTCATTTCTTTTGGCCCA-AGATGAGAAGAGATGTGG   5655
+
+Zma_CRM4TR_ca    127 -----------------TCCACAAAAAGCCAAAA---AAAATTACGATCA    156
+                                      |.|||.|.|.|||||||   .||.|.|||.|  
+AY129008.1      5656 TGAGATTGGTTGCTCGTTGCACGACATGCCAAAAGGCGAAGTCACGGT--   5703
+
+Zma_CRM4TR_ca    157 GTTTATTCCGACCTAAAACCA------TCGCCTTAGCCTTTGCACAATTC    200
+                                  ||||.|||      |.|..||.||||.|.|      |
+AY129008.1      5704 -------------TAAATCCACACGGTTTGTATTTGCCTCTAC------C   5734
+
+Zma_CRM4TR_ca    201 AGTT-TTAGAG-TCC----GCAG----TTCT---GAGTTCGTGTT-----    232
+                     .||| .|||.| |||    |.||    ||||   ||.||.|||.|     
+AY129008.1      5735 CGTTCCTAGTGCTCCTTGGGAAGATATTTCTATGGATTTTGTGCTGGGAT   5784
+
+Zma_CRM4TR_ca    233 ---------CTAG--------------TTGAGTTTG-----GTTGCTGGA    254
+                              ||||              .||.|||||     ||||.|.||
+AY129008.1      5785 TGCCTAGGACTAGGAAGGGACGTGATAGTGTGTTTGTGGTTGTTGATAGA   5834
+
+Zma_CRM4TR_ca    255 TT-----AGAT---------------------------------------    260
+                     ||     ||||                                       
+AY129008.1      5835 TTTTCTAAGATGGCACATTTCATACCATGTCATAAAACTGACGATGCTAC   5884
+
+Zma_CRM4TR_ca    261 -----TTGTT--TTGGTTCAGTTT-----GATTGTATCCATCCGCTTCCA    298
+                          |||.|  ||.||||  |||     .||||      |.|||||.||
+AY129008.1      5885 TCATATTGCTGATTTGTTC--TTTCGTGAAATTG------TTCGCTTGCA   5926
+
+Zma_CRM4TR_ca    299 T-------CCTACAAAACCGACCCTATCTACAAAACAGATCCT-------    334
+                     |       ||.|||.||.||    |.|||        ||||.|       
+AY129008.1      5927 TGGTGTGCCCAACACAATCG----TTTCT--------GATCGTGATGCTA   5964
+
+Zma_CRM4TR_ca    335 -ATCTCTACAACCGACCCTATCCA--------------------CAAAA-    362
+                      ||.|||           ||..||                    ||||| 
+AY129008.1      5965 AATTTCT-----------TAGTCATTTTTGGAGGACTTTGTGGGCAAAAT   6003
+
+Zma_CRM4TR_ca    363 --------CAGATCCTA-TCTCTACAAC----CGATCCT-------AT--    390
+                             .||.|..|| |.|||||.||    | |||||       ||  
+AY129008.1      6004 TGGGGACTAAGCTTTTATTTTCTACTACATGTC-ATCCTCAAACTGATGG   6052
+
+Zma_CRM4TR_ca    391 TCACAA-----------AATAGATCCTATCTCTAC---------------    414
+                     ||| ||           |||||| .||.|.|||||               
+AY129008.1      6053 TCA-AACTGAAGTTGTGAATAGA-ACTTTGTCTACTATGTTAAGGGCAGT   6100
+
+Zma_CRM4TR_ca    415 ---AACCGACAATATCCACAAAA--------------------CATATCC    441
+                        ||...|.|||||   .||.|                    |||||..
+AY129008.1      6101 TCTAAAGAAGAATAT---TAAGATGTGGGAGGACTGTTTGCCTCATATTG   6147
+
+Zma_CRM4TR_ca    442 TAT---CTCTAAAACCGACCAT---AT----CCACAAA------------    469
+                     .||   || ||.||.|||.|||   ||    |.|||||            
+AY129008.1      6148 AATTTGCT-TATAATCGATCATTGCATTCTACTACAAAGATGTGCCCATT   6196
+
+Zma_CRM4TR_ca    470 ACAGA-------------------------TCCTAT--ATCTAAACC---    489
+                     .||||                         ||||||  ||.|||..|   
+AY129008.1      6197 TCAGATTGTATATGGTTTGTTACCTCGTGCTCCTATTGATTTAATGCCTT   6246
+
+Zma_CRM4TR_ca    490 -GACCATATCCAGAAAA--CAAATCCT-----------------------    513
+                      | ||||.|.|.|||||  .||||..|                       
+AY129008.1      6247 TG-CCATCTTCTGAAAAACTAAATTTTGATGCTACTAGGCGTGCTGAATT   6295
+
+Zma_CRM4TR_ca    514 -ATCTCTAAAACTG------ACCCTGTGCT-------CCATAG-CCGT--    546
+                      ||.| ||||||||      ||    |.||       .||||| .|||  
+AY129008.1      6296 GATGT-TAAAACTGCACGAAAC----TACTAAAGAAAACATAGAGCGTAT   6340
+
+Zma_CRM4TR_ca    547 ---CGCT-----TCGGTT--------------------------------    556
+                        .|||     |..|||                                
+AY129008.1      6341 GAATGCTAGATATAAGTTTGCTAGTGATAAAGGTAGAAAGGAAATAAATT   6390
+
+Zma_CRM4TR_ca    557 -----CCTGCCGATTT-------GTGCCTTTGA-AAACCATAACTTGAGG    593
+                          ||||..|||||       .|||.||||| |||..|      .|||
+AY129008.1      6391 TTGAACCTGGAGATTTAGTTTGGTTGCATTTGAGAAAGGA------AAGG   6434
+
+Zma_CRM4TR_ca    594 TACCTTCC---AT-----AAAACGGGCATAACTTTTCGC------TCGGT    629
+                     |   ||||   ||     |||.|     |||.||.|.||      .||.|
+AY129008.1      6435 T---TTCCTGAATTACGAAAATC-----TAAATTGTTGCCTCGAGCCGAT   6476
+
+Zma_CRM4TR_ca    630 GCTCCGTTT---GAGCT----CAAATT------------TTTACAGC-AG    659
+                     |..||||||   |.|||    .|||||            |.|| .|| ||
+AY129008.1      6477 GGACCGTTTAAAGTGCTAGAGAAAATTAACGACAATGCATATA-GGCTAG   6525
+
+Zma_CRM4TR_ca    660 ATTCCTGACTTCA---TTCTGGGGTGACCCAAACTTGATTAGGTACCTTG    706
+                     ||  |||.||.||   || ||||||.|.||..||.|  |||   ||.|||
+AY129008.1      6526 AT--CTGCCTGCAGACTT-TGGGGTTAGCCCCACAT--TTA---ACATTG   6567
+
+Zma_CRM4TR_ca    707 GAG-----AGGACCAGCAAGGACTTGGGAAAGGCCAAGGTG---TTCAG-    747
+                     .||     |.|.||      .||||||||.|||  |||.||   ||.|| 
+AY129008.1      6568 CAGATTTAAAGCCC------TACTTGGGAGAGG--AAGTTGAGCTTGAGT   6609
+
+Zma_CRM4TR_ca    748 -GAGGA----------GCAGCAAGGG--------------CGTCCACA--    770
+                      |||||          |||..|||||              |.||||||  
+AY129008.1      6610 CGAGGACGACTCAAATGCAAGAAGGGGAGAATGATGAAGACATCCACACT   6659
+
+Zma_CRM4TR_ca    771 --------------------ACAGGAAGGAG-ATCAA------GTCCGA-    792
+                                         |||      || |.|||      ||||.| 
+AY129008.1      6660 ACTGATGCATCTATACCAATACA------AGTACCAATTTCTGGTCCCAT   6703
+
+Zma_CRM4TR_ca    793 --------GTCG-GCTGCG---ACTCTA-----------------TCTCG    813
+                             .||| ||| ||   ||||.|                 |||.|
+AY129008.1      6704 TACTCGCGCTCGTGCT-CGTCAACTCAACCATCAGGTGATTACACTCTTG   6752
+
+Zma_CRM4TR_ca    814 GGTTCCAG-----------------------GACCAGTCTGCACT-----    835
+                     .||||..|                       ||||.|  ||||||     
+AY129008.1      6753 AGTTCATGTCCATCATATTTAGAGCCATGGAGACCCG--TGCACTCTTGT   6800
+
+Zma_CRM4TR_ca    836 ---------------------------------AAAATGGA--CGCCCAA    850
+                                                      |||| |||  .|..||.
+AY129008.1      6801 TTTGCTTAGGAATCAGGGAGAAGACCGAAAGGGAAAA-GGATTTGAACAT   6849
+
+Zma_CRM4TR_ca    851 GATGCATCCGGACT-----------CCGA-TTGCGACGG-----ACTG--    881
+                     |.||.||.||||||           ||.| |||.|||||     ||.|  
+AY129008.1      6850 GCTGGATTCGGACTGCAGAAGAACACCAACTTGTGACGGTCACCACGGTC   6899
+
+Zma_CRM4TR_ca    882 -GATATGG-------TTGGAAAGATAACG------------AGATTATCT    911
+                      |||..||       ||||||.|.|.|.|            ||.||||  
+AY129008.1      6900 AGATGCGGGCTCGGATTGGAATGTTCAAGCACAACATGGAAAGCTTAT--   6947
+
+Zma_CRM4TR_ca    912 AACCAACCCAACTGGTTCCACCCTAAAATTCATCCGG------AGTCA--    953
+                        |||..|.|||  |||       |.||..||||||      |||||  
+AY129008.1      6948 ---CAAGTCTACT--TTC-------ATATGGATCCGGAATTATAGTCATA   6985
+
+Zma_CRM4TR_ca    954 --------------ACGGGAATCAT-----------CGAAACAAGT-CAG    977
+                                   .|.|.||||||           |||.|||..| |.|
+AY129008.1      6986 TCTGTTCTGAGGCCGCCGTAATCATTGTTTTCTTACCGAGACATTTCCTG   7035
+
+Zma_CRM4TR_ca    978 CGTTCAGATTCTG-TTTTGGTGCTGCGACACCGTCTGTTGGGCCGTTGGG   1026
+                     |.||    ||||| ...||||||||||.||||.|.|.||||.||..||||
+AY129008.1      7036 CCTT----TTCTGCCCATGGTGCTGCGTCACCCTATTTTGGCCCAATGGG   7081
+
+Zma_CRM4TR_ca   1027 CCGTGTATCGCGTCGGAGCCCATTAGGGGCGAGTCC-AGGGCTAC-GCAC   1074
+                     .||||||||..||..| |.|||||||||.||..||| ||||.|.| ||||
+AY129008.1      7082 TCGTGTATCAAGTTAG-GTCCATTAGGGACGCATCCTAGGGTTGCAGCAC   7130
+
+Zma_CRM4TR_ca   1075 G-CCCTAATACTC-----------------TATTTATTCAGC----AGCC   1102
+                     | |||.|||||.|                 |.|||||..|.|    ||||
+AY129008.1      7131 GACCCCAATACCCTTGTGGTCGTCCTCCCATGTTTATAAACCCCCTAGCC   7180
+
+Zma_CRM4TR_ca   1103 GCCGCC----ACATTTAGGTTTGGGTTTTGCTTAGATCAATT--------   1140
+                     |||.||    |||       ..||||||||.|||||||||.|        
+AY129008.1      7181 GCCACCAAGAACA-------GCGGGTTTTGTTTAGATCAAGTTTAGCTCT   7223
+
+Zma_CRM4TR_ca   1141 ----------CTGTCATCGAAC-----AGT---GTCGCC---------GT   1163
+                               .|||.|.||..|     |||   |.||||         ||
+AY129008.1      7224 CGCTACTTGCTTGTAAGCGCGCGTGCTAGTTCAGCCGCCCGTCTTCTTGT   7273
+
+Zma_CRM4TR_ca   1164 CATCG----------------------GCTTGTGAGACCCCC-------T   1184
+                     |.|||                      |.||.|||.|||..|       |
+AY129008.1      7274 CTTCGGAACCCCACCATATTGGAGTTTGATTTTGAAACCTACATTTAGAT   7323
+
+Zma_CRM4TR_ca   1185 CCCGTAA-TCAATACAATTTTGGTTGCGTTTCTTTCCTGTTCTTGCTTGT   1233
+                     |..|||| |||.|||        |||   ||| |.|.||||||||||  .
+AY129008.1      7324 CTGGTAATTCAGTAC--------TTG---TTC-TACTTGTTCTTGCT--A   7359
+
+Zma_CRM4TR_ca   1234 GTTCTT-GATTGCGCTTGCAGG--GA-TAAGCCTTCGTGGCGAGGTCATT   1279
+                     |||||| ||||  |||||||||  || |  |||.|.|||||.|||     
+AY129008.1      7360 GTTCTTCGATT--GCTTGCAGGACGAGT--GCCCTAGTGGCCAGG-----   7400
+
+Zma_CRM4TR_ca   1280 CGTGTGTCACG-----------GGTGATAACCAACGGAGCCGTGGTGTAG   1318
+                        ||||||||           .||||.|.|||..||||  ||||||||.
+AY129008.1      7401 ---GTGTCACGCTCCACAAGATCGTGACAGCCATAGGAG--GTGGTGTAT   7445
+
+Zma_CRM4TR_ca   1319 TGATTGCGA---------------GGAA--CCGTTCGCTCGGAGCCTTGG   1351
+                     .|.||||.|               ||||  |.||  ..|||| |||.|| 
+AY129008.1      7446 CGGTTGCTAAGGCGCAGCGTCTTTGGAAGGCTGT--AGTCGG-GCCGTG-   7491
+
+Zma_CRM4TR_ca   1352 ATCATCAACGTCG   1364
+                           |||||||
+AY129008.1      7492 ------AACGTCG   7498
+
+
+#---------------------------------------
+#---------------------------------------

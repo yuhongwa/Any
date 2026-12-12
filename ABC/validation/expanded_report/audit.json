@@ -1,0 +1,174 @@
+{
+  "structural_checks": {
+    "79条": true,
+    "44种": true,
+    "41种": true,
+    "97.5/97": true,
+    "98.1/99": true,
+    "94.8/100": true,
+    "99.3/100": true,
+    "89个位点": true,
+    "151个位点": true,
+    "221个位点": true,
+    "附录E": true,
+    "M1UPI1": true,
+    "Q59LN9": true,
+    "P04585": true,
+    "不能判定植物LTR元件来自哪一种现存病毒": true
+  },
+  "pages": [
+    {
+      "page": 1,
+      "characters": 1496,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-01.png"
+    },
+    {
+      "page": 2,
+      "characters": 1299,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-02.png"
+    },
+    {
+      "page": 3,
+      "characters": 1447,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-03.png"
+    },
+    {
+      "page": 4,
+      "characters": 1368,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-04.png"
+    },
+    {
+      "page": 5,
+      "characters": 466,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-05.png"
+    },
+    {
+      "page": 6,
+      "characters": 387,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-06.png"
+    },
+    {
+      "page": 7,
+      "characters": 332,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-07.png"
+    },
+    {
+      "page": 8,
+      "characters": 741,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-08.png"
+    },
+    {
+      "page": 9,
+      "characters": 1318,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-09.png"
+    },
+    {
+      "page": 10,
+      "characters": 1712,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-10.png"
+    },
+    {
+      "page": 11,
+      "characters": 4819,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-11.png"
+    },
+    {
+      "page": 12,
+      "characters": 293,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-12.png"
+    },
+    {
+      "page": 13,
+      "characters": 2122,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-13.png"
+    },
+    {
+      "page": 14,
+      "characters": 1002,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-14.png"
+    },
+    {
+      "page": 15,
+      "characters": 1029,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-15.png"
+    },
+    {
+      "page": 16,
+      "characters": 2464,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-16.png"
+    },
+    {
+      "page": 17,
+      "characters": 680,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-17.png"
+    },
+    {
+      "page": 18,
+      "characters": 45,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-18.png"
+    },
+    {
+      "page": 19,
+      "characters": 101,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-19.png"
+    },
+    {
+      "page": 20,
+      "characters": 1326,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-20.png"
+    },
+    {
+      "page": 21,
+      "characters": 1433,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-21.png"
+    },
+    {
+      "page": 22,
+      "characters": 110,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-22.png"
+    },
+    {
+      "page": 23,
+      "characters": 108,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-23.png"
+    },
+    {
+      "page": 24,
+      "characters": 93,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-24.png"
+    },
+    {
+      "page": 25,
+      "characters": 804,
+      "outside_page_blocks": [],
+      "render": "work\\expanded_report_render\\page-25.png"
+    }
+  ],
+  "page_count": 25,
+  "outside_page_blocks": 0,
+  "visual_inspection": "See retained QA review note; automatic checks do not assess prose or inferential support."
+}

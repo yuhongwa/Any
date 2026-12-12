@@ -1,0 +1,6 @@
+# Exact versions used to render the delivered revised course report.
+python-docx==1.2.0
+matplotlib==3.11.2
+numpy==2.3.5
+PyMuPDF==1.26.7
+Pillow==13.0.0

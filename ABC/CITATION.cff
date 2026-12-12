@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the original sequence/database publications as well as this reproducible course project."
+type: software
+title: "ABC: reproducible comparative analysis of centromere repeats, LTR RT and CENH3"
+authors:
+  - name: "ABC project contributors"
+version: 0.2.0
+date-released: 2026-12-12
+url: "https://github.com/yuhongwa/Any/tree/master/ABC"
+repository-code: "https://github.com/yuhongwa/Any"
+license: MIT
+abstract: "Course analysis with frozen source sequences, accession provenance, BLAST, alignments and phylogenetic outputs. MIT applies to project-authored code only; reused data retain upstream terms."

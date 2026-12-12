@@ -1,0 +1,8 @@
+{
+  "sequences": 7,
+  "initial_alignment_sites": 323,
+  "retained_sites": 195,
+  "method": "Neighbour joining; p-distance; complete deletion of gaps; 1000 site-resampling replicates",
+  "seed": 20261211,
+  "root": "Unrooted; homologous segment alone does not infer repeat-to-TE or TE-to-repeat direction"
+}

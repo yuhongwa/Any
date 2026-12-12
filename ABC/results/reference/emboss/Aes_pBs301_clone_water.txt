@@ -1,0 +1,168 @@
+########################################
+# Program: water
+# Rundate: Fri 11 Dec 2026 21:02:53
+# Commandline: water
+#    -asequence /mnt/d/Awang/Course/ABC/Cen/03_分析/emboss/Aes_pBs301_clone.fa
+#    -bsequence /mnt/d/Awang/Course/ABC/Cen/03_分析/emboss/AY040832.1.fa
+#    -gapopen 10
+#    -gapextend .5
+#    -datafile EDNAFULL
+#    -outfile /mnt/d/Awang/Course/ABC/Cen/03_分析/emboss/Aes_pBs301_clone_water.txt
+#    -auto
+# Align_format: srspair
+# Report_file: /mnt/d/Awang/Course/ABC/Cen/03_分析/emboss/Aes_pBs301_clone_water.txt
+########################################
+
+#=======================================
+#
+# Aligned_sequences: 2
+# 1: Aes_pBs301_clone
+# 2: AY040832.1
+# Matrix: EDNAFULL
+# Gap_penalty: 10.0
+# Extend_penalty: 0.5
+#
+# Length: 1645
+# Identity:     695/1645 (42.2%)
+# Similarity:   695/1645 (42.2%)
+# Gaps:         727/1645 (44.2%)
+# Score: 1165.0
+# 
+#
+#=======================================
+
+Aes_pBs301_cl      4 CAAAAAGAGAGAA----------------------------GAAGCCATC     25
+                     |||||| |.|.||                            |||.|.|||
+AY040832.1       353 CAAAAA-AAAAAATATATATTAGGCTTAGATCATCATATCCGAACCAATC    401
+
+Aes_pBs301_cl     26 T-AGC-------TAATAACTAT---GGACCTG--TCGTGGAAT------T     56
+                     | |||       ||||  ||.|   |.|..||  |.||.||||      |
+AY040832.1       402 TGAGCCTTTGCATAAT--CTTTTCAGTAGTTGCTTAGTTGAATTTGCGGT    449
+
+Aes_pBs301_cl     57 AACA----CGT---GAGAT----GTCATAGTGT-----------------     78
+                     .|||    |||   |||.|    |||.||||||                 
+AY040832.1       450 TACATCGTCGTGTCGAGTTGCTGGTCTTAGTGTCTAGTTTTTTAGAGTTT    499
+
+Aes_pBs301_cl     79 -GAGGACT-----TAG-TCGTGAGGC---CAACACATCTATGTGGTAGCT    118
+                      |||..||     ||| |.||.|.||   ||.|.||||      |||.||
+AY040832.1       500 CGAGTTCTGTTCATAGTTTGTCACGCCGTCACCGCATC------GTATCT    543
+
+Aes_pBs301_cl    119 TGAGAGGGGTTGAGCGGAATCGAGAAACACAACACAAGTACG--AGGATT    166
+                                      .|||     |.|.|.|||.|..|||  |..|||
+AY040832.1       544 -----------------CATC-----ATATACCACCACCACGCCACCATT    571
+
+Aes_pBs301_cl    167 -------------TATGACA----------------------GCTTTGGG    181
+                                  |||..||                      |||    |
+AY040832.1       572 ATCCTTGCTGCCATATACCATCACCACGCCACCATTATCCTTGCT----G    617
+
+Aes_pBs301_cl    182 CC-----CCGGGAAACATCATCCGGTAATAGCC-CTAC------ATGCTG    219
+                     ||     ||    |.||.|||      |||.|| .|||      |..|||
+AY040832.1       618 CCATATACC----ACCACCAT------ATATCCATTACCATCCTAGTCTG    657
+
+Aes_pBs301_cl    220 TTTGTGGCTAGGTCTCATT-----ATC------ATCACGA----------    248
+                     |||..|..||||| |.|||     |||      ||..|||          
+AY040832.1       658 TTTCGGTTTAGGT-TAATTTCGAGATCTATTTGATTTCGATTCCGCGTTT    706
+
+Aes_pBs301_cl    249 ------GTGAGTC--GCCGTAAACCGGCTCTCC-----------------    273
+                           .||||||  ||     ||  |||.|||                 
+AY040832.1       707 CCTTACCTGAGTCTGGC-----AC--GCTTTCCAGAGCGCTTTTTAGGCC    749
+
+Aes_pBs301_cl    274 ------TCTAG--------TTGTGTCTAGCCCTAGAGATT------GTTT    303
+                           ||.||        ||.|.|.|..|||||..|.||      ||||
+AY040832.1       750 AAAATTTCGAGGGGTGAAATTTTTTTTTTCCCTATCGTTTTGTTAGGTTT    799
+
+Aes_pBs301_cl    304 CTT-----GTTGCTT--GTCCCTC--------------------------    320
+                     .||     |||  ||  |.|||||                          
+AY040832.1       800 TTTAAAGAGTT--TTGAGACCCTCGCCATCATAGTGATTTTTTCACATTT    847
+
+Aes_pBs301_cl    321 -TTTGG-----GGAGCCCTGCCCC--------------------------    338
+                      |||||     |.|||||.||.||                          
+AY040832.1       848 TTTTGGCCGCCGCAGCCCCGCACCGCTACAAAAAAAAAAAAAAGTGTCCA    897
+
+Aes_pBs301_cl    339 ------------------TCCTTATATAAGTTGAAGGGGCGGGTTACATG    370
+                                       ||||..|.|.|||....|||..|.|||     
+AY040832.1       898 CAAAAAATTTCGTCCCTATCCTGTTTTTAGTCCTTGGGAAGAGTT-----    942
+
+Aes_pBs301_cl    371 TAGAGTCCATCTCG----------GACT---------------------A    389
+                     |.||| ||| ||||          ||.|                     |
+AY040832.1       943 TTGAG-CCA-CTCGCCATTATAGTGATTTCCTGAAAAAAAAAAAAAAAAA    990
+
+Aes_pBs301_cl    390 AGACTTAAA-----------CTATT----------------------TTG    406
+                     |||...|||           ||.||                      .||
+AY040832.1       991 AGAAGAAAAAATCAGAGTGGCTCTTCCCTTGATTAGTACGTGTCGTCGTG   1040
+
+Aes_pBs301_cl    407 ACTTCCTT----TCCTGGGCT----TCT-TAACGTCTGCCGGTTTAACAT    447
+                     |||||.||    |.||.||||    ||| ||  ||   |||.|.||.|.|
+AY040832.1      1041 ACTTCGTTGGTGTTCTAGGCTCGCGTCTCTA--GT---CCGATCTAGCCT   1085
+
+Aes_pBs301_cl    448 TGTTTG------TCGGTTTACCGTC------TGTCTTAGCCATCTGTCTT    485
+                     .|   |      .|||  |||||||      .|||||    .||..|.||
+AY040832.1      1086 AG---GACCAGCACGG--TACCGTCGTTGAGCGTCTT----TTCAATTTT   1126
+
+Aes_pBs301_cl    486 GACTCTCTG------TCTTAACTGTCC------GCCGGTTTACC-----A    518
+                     |..||||||      |..||.|||.||      ||     ||||     |
+AY040832.1      1127 GCATCTCTGAACTGATTATAGCTGACCCTTCTTGC-----TACCATATTA   1171
+
+Aes_pBs301_cl    519 TCCGCCGGTTTACCAAGTCCA---------AGC-CG---GTTT-ACAATT    554
+                     |..|||   ||.|||..||||         |.| ||   |||| |||   
+AY040832.1      1172 TAAGCC---TTCCCAGCTCCACATACATCTACCTCGTGTGTTTGACA---   1215
+
+Aes_pBs301_cl    555 CCAGCCGGGTCATACCGCGGGGTATATCC---------------------    583
+                     |||.|.||  || |.|||    |||||||                     
+AY040832.1      1216 CCACCTGG--CA-ATCGC----TATATCCAACCTTCGAGAGTTTTGACTA   1258
+
+Aes_pBs301_cl    584 ---------CCGACATTAGCCCCCAGTT---------TAATTTG-----A    610
+                              ||||   |.|||.||.|.|         .||||||     |
+AY040832.1      1259 CACCGGTTGCCGA---TCGCCACCTGCTGCTGGGTAAGAATTTGTAAGAA   1305
+
+Aes_pBs301_cl    611 ATTTATCCATTTTAAACTCGAAGAACAGTTT----ATACATCTCCACGGG    656
+                     |||.|  .||||   .||.|    ||||.||    |.|||.|.||||   
+AY040832.1      1306 ATTGA--GATTT---GCTTG----ACAGATTTGTGACACACCACCAC---   1343
+
+Aes_pBs301_cl    657 CGTCGCAC--CCATGAAG--TGTTGG---AGAGCTCGC--GGTCCCTCCG    697
+                          |||  ||..|.||  |||.||   |.|..|.||  .||.|||   
+AY040832.1      1344 -----CACTTCCTAGTAGTCTGTAGGGTCATATTTTGCTGTGTTCCT---   1385
+
+Aes_pBs301_cl    698 GATTG--------AATTCC-----CACAGGCGGAGG---------GGGCG    725
+                      ||||        .||.||     ||||.|..||||         |||.|
+AY040832.1      1386 -ATTGCTGCTAACCATGCCAGGATCACACGACGAGGAGATCGACTGGGAG   1434
+
+Aes_pBs301_cl    726 A-----------------CGT---------TTGCAAGGCAGAAGGCGTCG    749
+                     |                 |.|         ||.||  |||.|.|..||| 
+AY040832.1      1435 AACCTGACCAACCAGGAGCTTTATGATAAATTTCA--GCAAATGATGTC-   1481
+
+Aes_pBs301_cl    750 AATCAGCATGACCTGCG----CCACTACAACC-------AG---ATTGAT    785
+                       ||||||.|..|.|.|    |.|  ||||||       ||   ||.||.
+AY040832.1      1482 --TCAGCAGGTACAGGGTTTCCTA--ACAACCTTTGGAGAGGCCATGGAA   1527
+
+Aes_pBs301_cl    786 CA-CTGGCC----TTGAGAAGACGTTCGAAACAAAGCTCGATAACAGATT    830
+                     .| ||||.|    |.|||.|||..|||||.||.|||.|..||..||..||
+AY040832.1      1528 AAGCTGGACGGTATGGAGCAGAAATTCGACACCAAGATGAATGCCAAGTT   1577
+
+Aes_pBs301_cl    831 TAATGAACTGCTTGCGCGTCTTCCACCACCGGTTGCACCTGCCGCACCTC    880
+                     .|||||..|||||||..|..|.||||||||.|.|..|.||.|.|..||.|
+AY040832.1      1578 CAATGAGGTGCTTGCCAGATTACCACCACCAGCTATAGCTTCTGTTCCCC   1627
+
+Aes_pBs301_cl    881 TGCAACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAA    930
+                     ||||||.||||||||..|.||.||....||                    
+AY040832.1      1628 TGCAACCACAACAACGGCGACGACCGGGAC--------------------   1657
+
+Aes_pBs301_cl    931 TGACTACCTCCACATCGCGAAACAACCCTCCACCGAGCGAGCC--GTGTT    978
+                      |..|.||||    |||           .||| ||.|| ||||  .|.||
+AY040832.1      1658 -GCGTGCCTC----TCG-----------GCCA-CGTGC-AGCCTTTTATT   1689
+
+Aes_pBs301_cl    979 CCTCTTCAACCTGGCCAAACTGT------------TGGTGCTGCTGTTGA   1016
+                     ..||||.|.|||   |.||||||            |||||||||||.||.
+AY040832.1      1690 GGTCTTGATCCT---CCAACTGTCGCTGCTGGTGCTGGTGCTGCTGCTGC   1736
+
+Aes_pBs301_cl   1017 TAATTCTGTGGCTCCTGCTGCTGA------------TGGGGAGGAGGATG   1054
+                     |..|.|||..|||.||||||||||            ||.|.||.|.||||
+AY040832.1      1737 TGCTGCTGCTGCTGCTGCTGCTGAGGTTTCTCCGGCTGAGCAGCATGATG   1786
+
+Aes_pBs301_cl   1055 ATTATG----------CG--GGAGATTACGAGGATGAGGTTGATC   1087
+                     ||||||          ||  ||.||||||||.|.|||||..||.|
+AY040832.1      1787 ATTATGATGATGATTACGATGGTGATTACGATGCTGAGGGAGAGC   1831
+
+
+#---------------------------------------
+#---------------------------------------

@@ -1,0 +1,62 @@
+[
+  {
+    "figure": "图1_核酸同源与重复结构.pdf",
+    "check": "audit_pdf_text.py",
+    "exit_code": 0
+  },
+  {
+    "figure": "图1_核酸同源与重复结构.pdf",
+    "check": "audit_figure_collisions.py",
+    "exit_code": 0
+  },
+  {
+    "figure": "图2_RT最大似然树.pdf",
+    "check": "audit_pdf_text.py",
+    "exit_code": 0
+  },
+  {
+    "figure": "图2_RT最大似然树.pdf",
+    "check": "audit_figure_collisions.py",
+    "exit_code": 0
+  },
+  {
+    "figure": "图3_CENH3跨真核系统树.pdf",
+    "check": "audit_pdf_text.py",
+    "exit_code": 0
+  },
+  {
+    "figure": "图3_CENH3跨真核系统树.pdf",
+    "check": "audit_figure_collisions.py",
+    "exit_code": 0
+  },
+  {
+    "figure": "图4_植物CENH3复制与分化.pdf",
+    "check": "audit_pdf_text.py",
+    "exit_code": 0
+  },
+  {
+    "figure": "图4_植物CENH3复制与分化.pdf",
+    "check": "audit_figure_collisions.py",
+    "exit_code": 0
+  },
+  {
+    "figure": "图S1_全部66条组蛋白树.pdf",
+    "check": "audit_pdf_text.py",
+    "exit_code": 0
+  },
+  {
+    "figure": "图S1_全部66条组蛋白树.pdf",
+    "check": "audit_figure_collisions.py",
+    "exit_code": 0
+  },
+  {
+    "figure": "图S2_比对修剪依据.pdf",
+    "check": "audit_pdf_text.py",
+    "exit_code": 0
+  },
+  {
+    "figure": "图S2_比对修剪依据.pdf",
+    "check": "audit_figure_collisions.py",
+    "exit_code": 0
+  }
+]

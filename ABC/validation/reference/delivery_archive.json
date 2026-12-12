@@ -1,0 +1,15 @@
+{
+  "archive": "课程分析_报告代码与真实结果.zip",
+  "bytes": 66359788,
+  "files": 405,
+  "sha256": "4305f6f8b9de3a36fa25d37a23d40f83327cdaf4ce759a1cf66007b1606b9785",
+  "zip_crc_verified": true,
+  "includes_full_public_reference_databases": true,
+  "excluded": [
+    "rebuildable BLAST indexes",
+    "duplicate combined nucleotide library",
+    "byte-range download cache",
+    "browser profile/cookies",
+    "large per-page rendering previews"
+  ]
+}

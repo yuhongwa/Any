@@ -1,0 +1,64 @@
+########################################
+# Program: water
+# Rundate: Fri 11 Dec 2026 21:02:53
+# Commandline: water
+#    -asequence /mnt/d/Awang/Course/ABC/Cen/03_分析/emboss/Aes_pBs301_repeat.fa
+#    -bsequence /mnt/d/Awang/Course/ABC/Cen/03_分析/emboss/AY040832.1.fa
+#    -gapopen 10
+#    -gapextend .5
+#    -datafile EDNAFULL
+#    -outfile /mnt/d/Awang/Course/ABC/Cen/03_分析/emboss/Aes_pBs301_repeat_water.txt
+#    -auto
+# Align_format: srspair
+# Report_file: /mnt/d/Awang/Course/ABC/Cen/03_分析/emboss/Aes_pBs301_repeat_water.txt
+########################################
+
+#=======================================
+#
+# Aligned_sequences: 2
+# 1: Aes_pBs301_repeat
+# 2: AY040832.1
+# Matrix: EDNAFULL
+# Gap_penalty: 10.0
+# Extend_penalty: 0.5
+#
+# Length: 342
+# Identity:     188/342 (55.0%)
+# Similarity:   188/342 (55.0%)
+# Gaps:          83/342 (24.3%)
+# Score: 500.5
+# 
+#
+#=======================================
+
+Aes_pBs301_re      6 CTGGCC----TTGAGAAGACGTTCGAAACAAAGCTCGATAACAGATTTAA     51
+                     ||||.|    |.|||.|||..|||||.||.|||.|..||..||..||.||
+AY040832.1      1531 CTGGACGGTATGGAGCAGAAATTCGACACCAAGATGAATGCCAAGTTCAA   1580
+
+Aes_pBs301_re     52 TGAACTGCTTGCGCGTCTTCCACCACCGGTTGCACCTGCCGCACCTCTGC    101
+                     |||..|||||||..|..|.||||||||.|.|..|.||.|.|..||.||||
+AY040832.1      1581 TGAGGTGCTTGCCAGATTACCACCACCAGCTATAGCTTCTGTTCCCCTGC   1630
+
+Aes_pBs301_re    102 AACAACAACAACAACAACAACAACAACAACAACAACAACAACAACAATGA    151
+                     |||.||||||||..|.||.||....||                     |.
+AY040832.1      1631 AACCACAACAACGGCGACGACCGGGAC---------------------GC   1659
+
+Aes_pBs301_re    152 CTACCTCCACATCGCGAAACAACCCTCCACCGAGCGAGCC--GTGTTCCT    199
+                     .|.||||    |||           .||| ||.|| ||||  .|.||..|
+AY040832.1      1660 GTGCCTC----TCG-----------GCCA-CGTGC-AGCCTTTTATTGGT   1692
+
+Aes_pBs301_re    200 CTTCAACCTGGCCAAACTGT------------TGGTGCTGCTGTTGATAA    237
+                     |||.|.|||   |.||||||            |||||||||||.||.|..
+AY040832.1      1693 CTTGATCCT---CCAACTGTCGCTGCTGGTGCTGGTGCTGCTGCTGCTGC   1739
+
+Aes_pBs301_re    238 TTCTGTGGCTCCTGCTGCTGA------------TGGGGAGGAGGATGATT    275
+                     |.|||..|||.||||||||||            ||.|.||.|.|||||||
+AY040832.1      1740 TGCTGCTGCTGCTGCTGCTGAGGTTTCTCCGGCTGAGCAGCATGATGATT   1789
+
+Aes_pBs301_re    276 ATG----------CG--GGAGATTACGAGGATGAGGTTGATC    305
+                     |||          ||  ||.||||||||.|.|||||..||.|
+AY040832.1      1790 ATGATGATGATTACGATGGTGATTACGATGCTGAGGGAGAGC   1831
+
+
+#---------------------------------------
+#---------------------------------------

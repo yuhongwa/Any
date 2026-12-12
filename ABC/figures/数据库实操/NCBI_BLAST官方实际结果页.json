@@ -1,0 +1,46 @@
+[
+  {
+    "name": "28_NCBI_BLAST真实结果概览",
+    "url": "https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Get&RID=HRZ5BZJV014",
+    "title": "NCBI Blast:dbj|AB088402.1|",
+    "utc": "2026-12-11T13:42:27.663Z",
+    "annotations": [
+      {
+        "x": 313.3125,
+        "y": 322,
+        "width": 228.953125,
+        "height": 25,
+        "label": "① 真实RID（URLAPI提交）"
+      },
+      {
+        "x": 233.5,
+        "y": 461.1875,
+        "width": 127.671875,
+        "height": 20,
+        "label": "② 实际查询记录"
+      }
+    ]
+  },
+  {
+    "name": "29_NCBI_BLAST真实命中表",
+    "url": "https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Get&RID=HRZ5BZJV014",
+    "title": "NCBI Blast:dbj|AB088402.1|",
+    "utc": "2026-12-11T13:42:27.854Z",
+    "annotations": [
+      {
+        "x": 117.5,
+        "y": 824.125,
+        "width": 432.421875,
+        "height": 29,
+        "label": "① 数据库实际命中"
+      },
+      {
+        "x": 930.78125,
+        "y": 622.109375,
+        "width": 187.640625,
+        "height": 25.5,
+        "label": "② 查看统计显著性"
+      }
+    ]
+  }
+]

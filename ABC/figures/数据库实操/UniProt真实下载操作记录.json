@@ -1,0 +1,60 @@
+[
+  {
+    "name": "26_UniProt审核与物种信息",
+    "url": "https://www.uniprot.org/uniprotkb/P49450/entry",
+    "title": "CENPA - Histone H3-like centromeric protein A - Homo sapiens (Human) | UniProtKB",
+    "utc": "2026-12-11T13:39:41.757Z",
+    "annotations": [
+      {
+        "x": 282.953125,
+        "y": 77,
+        "width": 506.421875,
+        "height": 43,
+        "label": "① 登录号"
+      },
+      {
+        "x": 426.953125,
+        "y": 210.15625,
+        "width": 410.515625,
+        "height": 28.78125,
+        "label": "② 人工审核状态"
+      },
+      {
+        "x": 440.140625,
+        "y": 252.53125,
+        "width": 178.6875,
+        "height": 17,
+        "label": "③ 物种"
+      },
+      {
+        "x": 372.6875,
+        "y": 303.75,
+        "width": 93.1875,
+        "height": 25.046875,
+        "label": "④ 下载"
+      }
+    ]
+  },
+  {
+    "name": "27_UniProt选择FASTA下载",
+    "url": "https://www.uniprot.org/uniprotkb/P49450/entry",
+    "title": "CENPA - Histone H3-like centromeric protein A - Homo sapiens (Human) | UniProtKB",
+    "utc": "2026-12-11T13:39:42.016Z",
+    "annotations": [
+      {
+        "x": -907.46875,
+        "y": 167.375,
+        "width": 848,
+        "height": 39,
+        "label": "① 选择FASTA (canonical)"
+      },
+      {
+        "x": 372.6875,
+        "y": 303.75,
+        "width": 93.1875,
+        "height": 25.046875,
+        "label": "② 下载蛋白序列"
+      }
+    ]
+  }
+]

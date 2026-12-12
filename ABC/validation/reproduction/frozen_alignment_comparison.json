@@ -1,0 +1,75 @@
+{
+  "status": "CORE_REPRODUCED_WITH_RECORDED_VARIATION",
+  "strict_summary_match": false,
+  "blast_tables": [
+    {
+      "file": "FINAL_blastn_dust_yes.tsv",
+      "identical": true
+    },
+    {
+      "file": "FINAL_blastn_dust_no.tsv",
+      "identical": true
+    },
+    {
+      "file": "FINAL_blastx_seg_yes.tsv",
+      "identical": true
+    },
+    {
+      "file": "FINAL_blastx_seg_no.tsv",
+      "identical": true
+    }
+  ],
+  "archived_matrices_identical": {
+    "histones": true,
+    "RT": true,
+    "plant_CENH3": true
+  },
+  "primary_splits": [
+    {
+      "module": "histones",
+      "split": "all_CENH3_split",
+      "stable_within_2_percentage_points": true
+    },
+    {
+      "module": "RT",
+      "split": "CRM_split",
+      "stable_within_2_percentage_points": true
+    }
+  ],
+  "differences": [
+    {
+      "field": "main_summary/histones/Animal_CENH3_split/support",
+      "reference": [
+        90.3,
+        63.0
+      ],
+      "rerun": [
+        90.3,
+        55.0
+      ]
+    },
+    {
+      "field": "main_summary/histones/all_CENH3_split/support",
+      "reference": [
+        93.3,
+        98.0
+      ],
+      "rerun": [
+        93.3,
+        97.0
+      ]
+    },
+    {
+      "field": "main_summary/histones/all_H3_split/support",
+      "reference": [
+        93.3,
+        98.0
+      ],
+      "rerun": [
+        93.3,
+        97.0
+      ]
+    }
+  ],
+  "note": "Full differences retained. MAFFT iterative threads and IQ-TREE bootstrap parallelism may vary; weak deep branches are not stable evidence. This is not a claim of byte-identical phylogenetic results."
+}

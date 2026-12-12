@@ -1,0 +1,348 @@
+{
+ "REXdb_ID34": {
+  "length": 6123,
+  "LTR": {
+   "offset": 5164,
+   "LTR5": [
+    170,
+    780
+   ],
+   "LTR3": [
+    5334,
+    5944
+   ],
+   "anchors": 580
+  },
+  "ORF": {
+   "start": 891,
+   "end": 5189,
+   "frame": 2,
+   "aa": 1432
+  },
+  "domains": {
+   "Ty1-GAG": [
+    1110,
+    1406
+   ],
+   "Ty1-INT": [
+    2286,
+    2855
+   ],
+   "Ty1-PROT": [
+    1890,
+    2084
+   ],
+   "Ty1-RH": [
+    4728,
+    5108
+   ],
+   "Ty1-RT": [
+    3684,
+    4451
+   ]
+  }
+ },
+ "REXdb_ID11380": {
+  "length": 7600,
+  "LTR": {
+   "offset": 6740,
+   "LTR5": [
+    34,
+    833
+   ],
+   "LTR3": [
+    6774,
+    7573
+   ],
+   "anchors": 443
+  },
+  "ORF": {
+   "start": 2322,
+   "end": 4988,
+   "frame": 2,
+   "aa": 888
+  },
+  "domains": {
+   "Ty3-CHDCR": [
+    6679,
+    6780
+   ],
+   "Ty3-GAG": [
+    2544,
+    2918
+   ],
+   "Ty3-RH": [
+    5012,
+    5356
+   ],
+   "Ty3-INT": [
+    5668,
+    6591
+   ],
+   "Ty3-PROT": [
+    3555,
+    3779
+   ],
+   "Ty3-RT": [
+    4302,
+    4736
+   ]
+  }
+ },
+ "REXdb_ID12015": {
+  "length": 7875,
+  "LTR": {
+   "offset": 6945,
+   "LTR5": [
+    6,
+    916
+   ],
+   "LTR3": [
+    6951,
+    7861
+   ],
+   "anchors": 714
+  },
+  "ORF": {
+   "start": 2140,
+   "end": 7254,
+   "frame": 0,
+   "aa": 1704
+  },
+  "domains": {
+   "Ty3-CHDCR": [
+    6883,
+    7044
+   ],
+   "Ty3-GAG": [
+    2683,
+    3057
+   ],
+   "Ty3-RH": [
+    5221,
+    5655
+   ],
+   "Ty3-INT": [
+    5872,
+    6795
+   ],
+   "Ty3-PROT": [
+    3703,
+    3927
+   ],
+   "Ty3-RT": [
+    4510,
+    5028
+   ]
+  }
+ },
+ "wheat_hits_on_CRW": [
+  [
+   "Aes_pBs301_clone",
+   2284,
+   2548,
+   80.479,
+   292,
+   "4.09e-74"
+  ],
+  [
+   "Aes_pBs301_repeat",
+   2284,
+   2548,
+   80.479,
+   292,
+   "1.07e-74"
+  ],
+  [
+   "Wheat_AB088402",
+   2284,
+   2544,
+   80.208,
+   288,
+   "1.57e-72"
+  ],
+  [
+   "Wheat_AB099945",
+   2284,
+   2536,
+   81.569,
+   255,
+   "4.98e-65"
+  ],
+  [
+   "Wheat_AB099946",
+   2284,
+   2536,
+   83.658,
+   257,
+   "4.53e-72"
+  ],
+  [
+   "Wheat_AB099947",
+   2284,
+   2536,
+   73.826,
+   298,
+   "1.04e-55"
+  ],
+  [
+   "Wheat_AB099948",
+   2284,
+   2536,
+   71.815,
+   259,
+   "4.20e-40"
+  ],
+  [
+   "Wheat_AB099949",
+   2284,
+   2536,
+   85.057,
+   261,
+   "1.76e-77"
+  ]
+ ],
+ "pBs301_position": {
+  "hit": [
+   2284,
+   2548
+  ],
+  "ORF": [
+   2140,
+   7254
+  ],
+  "inside_ORF": true,
+  "codon_offset_from_ATG": 49,
+  "REXdb_GAG_domain": [
+   2683,
+   3057
+  ],
+  "nt_upstream_of_GAG_domain": 134,
+  "frame_matches_ORF": 0
+ },
+ "pBs301_translated_vs_Gag": {
+  "frame": 1,
+  "score": 323,
+  "x_start": 1,
+  "y_start": 45,
+  "length": 100,
+  "identical": 68,
+  "stops_in_query_segment": 1,
+  "shuffled_max_score_100": 46,
+  "shuffled_mean_score_100": 31.3
+ },
+ "wheat_clones_translated_vs_Gag": {
+  "Wheat_AB088402": {
+   "length_nt": 301,
+   "frame": 1,
+   "score": 323,
+   "identical": 68,
+   "aln_len": 100,
+   "gag_aa_start": 45,
+   "gag_aa_end": 135,
+   "stops": 1
+  },
+  "Wheat_AB099945": {
+   "length_nt": 245,
+   "frame": 1,
+   "score": 133,
+   "identical": 32,
+   "aln_len": 47,
+   "gag_aa_start": 86,
+   "gag_aa_end": 132,
+   "stops": 0
+  },
+  "Wheat_AB099946": {
+   "length_nt": 253,
+   "frame": 2,
+   "score": 145,
+   "identical": 34,
+   "aln_len": 47,
+   "gag_aa_start": 48,
+   "gag_aa_end": 92,
+   "stops": 1
+  },
+  "Wheat_AB099947": {
+   "length_nt": 297,
+   "frame": 2,
+   "score": 277,
+   "identical": 64,
+   "aln_len": 98,
+   "gag_aa_start": 48,
+   "gag_aa_end": 132,
+   "stops": 1
+  },
+  "Wheat_AB099948": {
+   "length_nt": 223,
+   "frame": 2,
+   "score": 168,
+   "identical": 40,
+   "aln_len": 52,
+   "gag_aa_start": 48,
+   "gag_aa_end": 97,
+   "stops": 0
+  },
+  "Wheat_AB099949": {
+   "length_nt": 263,
+   "frame": 1,
+   "score": 152,
+   "identical": 32,
+   "aln_len": 43,
+   "gag_aa_start": 90,
+   "gag_aa_end": 132,
+   "stops": 0
+  }
+ },
+ "CRW_gag_domain_start_aa": 182,
+ "CRM4TR_candidate_on_ID11380": [
+  [
+   1,
+   308,
+   802,
+   1106,
+   80.317,
+   "1.07e-63"
+  ],
+  [
+   691,
+   1369,
+   6882,
+   7541,
+   75.364,
+   "5.89e-124"
+  ],
+  [
+   736,
+   1369,
+   169,
+   801,
+   76.791,
+   "1.69e-124"
+  ]
+ ],
+ "CRM4TR_candidate_unmatched_span": [
+  309,
+  557,
+  249
+ ],
+ "CEN180_on_Ale": {
+  "hits": [
+   [
+    3,
+    158
+   ],
+   [
+    5945,
+    6108
+   ]
+  ],
+  "LTR5": [
+   170,
+   780
+  ],
+  "LTR3": [
+   5334,
+   5944
+  ]
+ }
+}

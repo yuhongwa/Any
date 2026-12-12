@@ -1,0 +1,53 @@
+[
+  {
+    "name": "14_REXdb真实文件列表",
+    "url": "https://github.com/repeatexplorer/rexdb",
+    "title": "GitHub - repeatexplorer/rexdb · GitHub",
+    "utc": "2026-12-11T14:07:31.491Z",
+    "annotations": [
+      {
+        "x": 155,
+        "y": 660.5,
+        "width": 140.828125,
+        "height": 19,
+        "label": "① 蛋白结构域库"
+      },
+      {
+        "x": 155,
+        "y": 619.5,
+        "width": 189.390625,
+        "height": 19,
+        "label": "② 谱系分类表"
+      },
+      {
+        "x": 155,
+        "y": 701.5,
+        "width": 203.984375,
+        "height": 19,
+        "label": "③ 关联核酸库"
+      },
+      {
+        "x": 155,
+        "y": 783.5,
+        "width": 298.484375,
+        "height": 19,
+        "label": "④ 物种及来源表"
+      }
+    ]
+  },
+  {
+    "name": "27_UniProt选择FASTA下载",
+    "url": "https://www.uniprot.org/uniprotkb/P49450/entry",
+    "title": "CENPA - Histone H3-like centromeric protein A - Homo sapiens (Human) | UniProtKB",
+    "utc": "2026-12-11T14:07:42.276Z",
+    "annotations": [
+      {
+        "x": 16,
+        "y": 167.375,
+        "width": 848,
+        "height": 39,
+        "label": "① 将Text改为FASTA (canonical)"
+      }
+    ]
+  }
+]

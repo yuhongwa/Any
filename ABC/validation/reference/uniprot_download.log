@@ -1,0 +1,34 @@
+SELECT [
+  { id: '', name: '', options: [ [Object], [Object], [Object] ] },
+  { id: '', name: '', options: [ [Object] ] },
+  { id: '', name: '', options: [ [Object], [Object], [Object] ] },
+  { id: '', name: '', options: [ [Object], [Object], [Object] ] },
+  {
+    id: 'dataset-select',
+    name: '',
+    options: [
+      [Object], [Object],
+      [Object], [Object],
+      [Object], [Object],
+      [Object], [Object],
+      [Object], [Object],
+      [Object], [Object],
+      [Object], [Object],
+      [Object]
+    ]
+  },
+  {
+    id: 'file-format-select',
+    name: '',
+    options: [
+      [Object], [Object],
+      [Object], [Object],
+      [Object], [Object],
+      [Object]
+    ]
+  }
+]
+download page.waitForEvent: Timeout 20000ms exceeded while waiting for event "download"
+=========================== logs ===========================
+waiting for event "download"
+============================================================

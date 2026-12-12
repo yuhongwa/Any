@@ -1,0 +1,53 @@
+[
+  {
+    "name": "22_BLAST数据库检索界面",
+    "url": "https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE=Nucleotides",
+    "title": "Nucleotide BLAST: Search nucleotide databases using a nucleotide query",
+    "utc": "2026-12-11T13:35:47.340Z",
+    "annotations": [
+      {
+        "x": 34,
+        "y": 380.125,
+        "width": 460,
+        "height": 70,
+        "label": "① 输入登录号或FASTA序列"
+      },
+      {
+        "x": 34,
+        "y": 780.578125,
+        "width": 177.03125,
+        "height": 23.515625,
+        "label": "② 选择数据库与物种范围"
+      }
+    ]
+  },
+  {
+    "name": "23_BLAST参数与运行入口",
+    "url": "https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE=Nucleotides",
+    "title": "Nucleotide BLAST: Search nucleotide databases using a nucleotide query",
+    "utc": "2026-12-11T13:35:48.023Z",
+    "annotations": [
+      {
+        "x": 37.5,
+        "y": 543.25,
+        "width": 106.671875,
+        "height": 31.5,
+        "label": "③ 提交检索"
+      },
+      {
+        "x": 34,
+        "y": 389.65625,
+        "width": 172.359375,
+        "height": 23.515625,
+        "label": "② 选择BLASTN搜索策略"
+      }
+    ]
+  },
+  {
+    "name": "24_BLAST实际提交记录",
+    "url": "https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE=Nucleotides",
+    "title": "Nucleotide BLAST: Search nucleotide databases using a nucleotide query",
+    "utc": "2026-12-11T13:35:54.182Z",
+    "annotations": []
+  }
+]

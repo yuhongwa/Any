@@ -1,0 +1,61 @@
+[
+  {
+    "name": "08_NCBI记录与下载入口",
+    "url": "https://www.ncbi.nlm.nih.gov/protein/NP_563627.1",
+    "title": "Histone superfamily protein [Arabidopsis thaliana] - Protein - NCBI",
+    "utc": "2026-12-11T13:11:18.154Z",
+    "annotations": [
+      {
+        "x": 136,
+        "y": 247.59375,
+        "width": 863.09375,
+        "height": 28.5,
+        "label": "① 核对物种与蛋白描述"
+      },
+      {
+        "x": 254.34375,
+        "y": 304.140625,
+        "width": 40.21875,
+        "height": 15,
+        "label": "③ 切换FASTA格式"
+      }
+    ]
+  },
+  {
+    "name": "09_NCBI真实FASTA序列",
+    "url": "https://www.ncbi.nlm.nih.gov/protein/NP_563627.1?report=fasta",
+    "title": "Histone superfamily protein [Arabidopsis thaliana] - Protein - NCBI",
+    "utc": "2026-12-11T13:11:22.036Z",
+    "annotations": [
+      {
+        "x": 136,
+        "y": 488.984375,
+        "width": 650,
+        "height": 84.53125,
+        "label": "① 标题行与178 aa蛋白序列"
+      },
+      {
+        "x": 931.0625,
+        "y": 367.265625,
+        "width": 62.4375,
+        "height": 15,
+        "label": "② 导出文件入口"
+      }
+    ]
+  },
+  {
+    "name": "10_NCBI小麦原始克隆",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/AB088401.1",
+    "title": "Aegilops speltoides DNA, centromeric repeat, clone:307-5, subclone:pBS - Nucleotide - NCBI",
+    "utc": "2026-12-11T13:11:28.207Z",
+    "annotations": [
+      {
+        "x": 136,
+        "y": 287.1875,
+        "width": 150,
+        "height": 37.78125,
+        "label": "① 原始克隆，不等于单个卫星单体"
+      }
+    ]
+  }
+]

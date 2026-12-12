@@ -1,0 +1,113 @@
+{
+  "requested": [
+    [
+      "Zea mays",
+      "NP_001105520.1"
+    ],
+    [
+      "Oryza sativa",
+      "NP_001407555.1"
+    ],
+    [
+      "Arabidopsis thaliana",
+      "NP_563627.1"
+    ],
+    [
+      "Solanum tuberosum",
+      "XP_006339687.1"
+    ],
+    [
+      "Homo sapiens",
+      "NP_001800.1"
+    ],
+    [
+      "Drosophila melanogaster",
+      "NP_523730.2"
+    ],
+    [
+      "Schizosaccharomyces pombe",
+      "NP_596473.1"
+    ],
+    [
+      "Saccharomyces cerevisiae",
+      "NP_012875.2"
+    ]
+  ],
+  "retrieved": [
+    {
+      "accession": "NP_001105520.1",
+      "organism": "Zea mays",
+      "protein_definition": "centromeric histone H3 [Zea mays]",
+      "length_aa": 157,
+      "sequence_sha256": "590574d09d2a1ec100d735e07832a64cd7c9e3ce8e5a2760423e7599e83fc483",
+      "source_url": "https://www.ncbi.nlm.nih.gov/protein/NP_001105520.1",
+      "status": "NCBI_RECORD_AND_SEQUENCE_RETRIEVED_NOT_YET_ALIGNED"
+    },
+    {
+      "accession": "NP_001407555.1",
+      "organism": "Oryza sativa Japonica Group",
+      "protein_definition": "histone H3-1 isoform 1 [Oryza sativa Japonica Group]",
+      "length_aa": 164,
+      "sequence_sha256": "7880bc52d6b67c3385c21961afa57242e7c8ea30fef8f6d7fc8f25f5612b13af",
+      "source_url": "https://www.ncbi.nlm.nih.gov/protein/NP_001407555.1",
+      "status": "NCBI_RECORD_AND_SEQUENCE_RETRIEVED_NOT_YET_ALIGNED"
+    },
+    {
+      "accession": "NP_563627.1",
+      "organism": "Arabidopsis thaliana",
+      "protein_definition": "Histone superfamily protein [Arabidopsis thaliana]",
+      "length_aa": 178,
+      "sequence_sha256": "e97fbe0c5f08d8c26c4d5fc9025f75d4dd15427612b6197b77a4ba8852fcfcb4",
+      "source_url": "https://www.ncbi.nlm.nih.gov/protein/NP_563627.1",
+      "status": "NCBI_RECORD_AND_SEQUENCE_RETRIEVED_NOT_YET_ALIGNED"
+    },
+    {
+      "accession": "XP_006339687.1",
+      "organism": "Solanum tuberosum",
+      "protein_definition": "histone H3-like centromeric protein HTR12 [Solanum tuberosum]",
+      "length_aa": 147,
+      "sequence_sha256": "93e50c5adea46c42381550bd4ebcb63c5aed7f238555c2142076775051e508d5",
+      "source_url": "https://www.ncbi.nlm.nih.gov/protein/XP_006339687.1",
+      "status": "NCBI_RECORD_AND_SEQUENCE_RETRIEVED_NOT_YET_ALIGNED"
+    },
+    {
+      "accession": "NP_001800.1",
+      "organism": "Homo sapiens",
+      "protein_definition": "histone H3-like centromeric protein A isoform a [Homo sapiens]",
+      "length_aa": 140,
+      "sequence_sha256": "b86fabbc68dae1ab0c5c25d3f4c249ec4fa88cde9f408565f7d1f180ba8471c2",
+      "source_url": "https://www.ncbi.nlm.nih.gov/protein/NP_001800.1",
+      "status": "NCBI_RECORD_AND_SEQUENCE_RETRIEVED_NOT_YET_ALIGNED"
+    },
+    {
+      "accession": "NP_523730.2",
+      "organism": "Drosophila melanogaster",
+      "protein_definition": "centromere identifier [Drosophila melanogaster]",
+      "length_aa": 225,
+      "sequence_sha256": "ce4eae4e1c50856362bf93bf234ed2a7b4e199ec9f5da3f858cc319a71b221b3",
+      "source_url": "https://www.ncbi.nlm.nih.gov/protein/NP_523730.2",
+      "status": "NCBI_RECORD_AND_SEQUENCE_RETRIEVED_NOT_YET_ALIGNED"
+    },
+    {
+      "accession": "NP_596473.1",
+      "organism": "Schizosaccharomyces pombe",
+      "protein_definition": "centromere-specific histone H3 CENP-A [Schizosaccharomyces pombe]",
+      "length_aa": 120,
+      "sequence_sha256": "7bbef6af10f00a6d44b6990fba89736e2a885a23d8fb754cb3bc238af20f253f",
+      "source_url": "https://www.ncbi.nlm.nih.gov/protein/NP_596473.1",
+      "status": "NCBI_RECORD_AND_SEQUENCE_RETRIEVED_NOT_YET_ALIGNED"
+    },
+    {
+      "accession": "NP_012875.2",
+      "organism": "Saccharomyces cerevisiae S288C",
+      "protein_definition": "centromeric DNA-binding histone H3-like protein CSE4 [Saccharomyces cerevisiae S288C]",
+      "length_aa": 229,
+      "sequence_sha256": "be2540a86cb34de052ff16a9f547aeff64520bca005d2cf8d9d10a6d08489bc7",
+      "source_url": "https://www.ncbi.nlm.nih.gov/protein/NP_012875.2",
+      "status": "NCBI_RECORD_AND_SEQUENCE_RETRIEVED_NOT_YET_ALIGNED"
+    }
+  ],
+  "search_or_tree_analysis_performed": false,
+  "download_client_date": "2026-12-11",
+  "retrieval_method": "NCBI E-utilities efetch; original XML preserved"
+}

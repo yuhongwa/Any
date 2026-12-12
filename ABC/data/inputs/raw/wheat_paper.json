@@ -1,0 +1,1 @@
+{"header":{"type":"esearch","version":"0.3"},"esearchresult":{"count":"0","retmax":"0","retstart":"0","idlist":[],"translationset":[],"querytranslation":"\"Cheng\"[Author] AND \"Murata\"[Author] AND 2003[Publication Date]","warninglist":{"phrasesignored":[],"quotedphrasesnotfound":["\"Cheng\"[Author]","\"Murata\"[Author]"],"outputmessages":["No items found."]}}}

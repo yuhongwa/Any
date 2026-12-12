@@ -1,0 +1,15 @@
+﻿query	length	kind	blastn_subjects_dust_on	blastn_subjects_dust_off	best_subject	pident	hsp_length	query_start	query_end	subject_start	subject_end	evalue	query_coverage	blastx_subjects_seg_on
+Ath_CEN180_AS1	178	satellite	1	1	REXdb_ID34	78.182	165	7	170	5945	6108	2.33e-29	0.9213483146067416	0
+Osa_CentO_clone	639	satellite_clone	0	0										0
+Zma_CentC	156	satellite	0	0										0
+Aes_pBs301_clone	1087	repeat_with_flank	2	25	REXdb_ID12015	80.479	292	796	1087	2284	2548	4.09e-74	0.2686292548298068	0
+Aes_pBs301_repeat	305	repeat_with_flank	1	36	REXdb_ID12015	80.479	292	14	305	2284	2548	1.07e-74	0.9573770491803278	0
+Zma_CRM4TR_candidate	1369	TRF_consensus	109	109	REXdb_ID11380	76.791	642	736	1369	169	801	1.69e-124	0.4631117604090577	0
+Wheat_AB088402	301	literature_repeat_clone	1	36	REXdb_ID12015	80.208	288	14	301	2284	2544	1.57e-72	0.9568106312292359	0
+Wheat_AB099945	245	literature_repeat_clone	1	1	REXdb_ID12015	81.569	255	9	245	2284	2536	4.98e-65	0.9673469387755103	0
+Wheat_AB099946	253	literature_repeat_clone	1	1	REXdb_ID12015	83.658	257	9	253	2284	2536	4.53e-72	0.9683794466403162	0
+Wheat_AB099947	297	literature_repeat_clone	14	45	REXdb_ID12015	73.826	298	9	297	2284	2536	1.04e-55	0.9730639730639731	0
+Wheat_AB099948	223	literature_repeat_clone	1	1	REXdb_ID12015	71.815	259	9	223	2284	2536	4.20e-40	0.9641255605381166	0
+Wheat_AB099949	263	literature_repeat_clone	1	1	REXdb_ID12015	85.057	261	9	263	2284	2536	1.76e-77	0.9695817490494296	0
+Osa_CentO_TRF_consensus	157	TRF_consensus	0	0										0
+Technical_cereba_RT_300nt	300	TECHNICAL_POSITIVE_CONTROL	929	929	AY040832.1	100.0	300	1	300	3814	4113	2.47e-152	1.0	5000

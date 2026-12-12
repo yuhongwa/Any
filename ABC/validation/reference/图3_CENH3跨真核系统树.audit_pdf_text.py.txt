@@ -1,0 +1,8 @@
+Nature Figure PDF Text Audit
+pdf: D:\Awang\Course\ABC\Cen\04_科研图\图3_CENH3跨真核系统树.pdf
+minimum required: 5 pt
+minimum found: 7 pt
+text runs: 45
+below minimum: 0
+verdict: PASS
+note: Tf scanning does not replace final-size visual inspection or account for every PDF transform

@@ -1,0 +1,87 @@
+[
+  {
+    "file": "01_数据\\all_RT.faa",
+    "bytes": 9168,
+    "sha256": "44f6cc808abf73ac45ddd60d06970476f20ec8a413ae7033c3b641c7c6616d0c"
+  },
+  {
+    "file": "01_数据\\CENH3_8物种_起始序列.fasta",
+    "bytes": 1667,
+    "sha256": "2e28883cfb05443da605823a53f99ca4bcd42b7801421a7f5733c4c264321061"
+  },
+  {
+    "file": "01_数据\\CENH3_blast_queries.faa",
+    "bytes": 342,
+    "sha256": "08919ebd95787fc939c5a4fceb0469655fdf3bdba4025ee74ee8299b4e223c36"
+  },
+  {
+    "file": "01_数据\\cross_pol_and_gag.faa",
+    "bytes": 14703,
+    "sha256": "b47c399e45804e4ae69128019d2a6bebb1e71133d54bb16e33afd26c148e0be8"
+  },
+  {
+    "file": "01_数据\\histones.faa",
+    "bytes": 10876,
+    "sha256": "7cc4464d803dc6afd209feb2c398d39c4ea93cca5553c9af9b1ac27cab595e8e"
+  },
+  {
+    "file": "01_数据\\histones_15species.faa",
+    "bytes": 5151,
+    "sha256": "3c6ffe879b9f67c0b164752bc981229e701dfd38793b3a8e305655f322cf5d6d"
+  },
+  {
+    "file": "01_数据\\plant_RT.faa",
+    "bytes": 8333,
+    "sha256": "5d1ebf46dbedc487d927e7912a29250ec55c13d071965b4a90b0c961965ce660"
+  },
+  {
+    "file": "01_数据\\REXdb_LTR_RT.faa",
+    "bytes": 3338414,
+    "sha256": "a9dea0c3ed55871272d1bfed540c4ea19fe2c6059d0510d1e0a5bb071acdd1e3"
+  },
+  {
+    "file": "01_数据\\Viridiplantae_v4.0.fasta",
+    "bytes": 15535593,
+    "sha256": "7092949ae957a8c8959c5bc4e5e1b1cadddc2d0b3b6042999fc4154f4a946450"
+  },
+  {
+    "file": "01_数据\\Viridiplantae_v4.0_ALL_DNA.fasta",
+    "bytes": 134166009,
+    "sha256": "5e605b14df5a7e6de27a4139b7c5604b6f0a2cfa6f17e16584bfeb0042ae62d4"
+  },
+  {
+    "file": "01_数据\\玉米DNA_来源序列_尚未提取单体.fasta",
+    "bytes": 432429,
+    "sha256": "c6893c2c0520f850e19a8e0dec7dcfd92df454022b3312ebd0a163b5f8969212"
+  },
+  {
+    "file": "01_数据\\58种蛋白分析抽样总表.tsv",
+    "bytes": 5065,
+    "sha256": "e6723b9685150d458f96c34fdce1e34fcd3f78c88afb09a7c9566770c079564b"
+  },
+  {
+    "file": "01_数据\\物种与序列清单.tsv",
+    "bytes": 8226,
+    "sha256": "9612653c3d045f4413b3320f265a643078dd04a00a42bd1cad2392447715c16e"
+  },
+  {
+    "file": "05_报告\\pku26gXr3_实测版.docx",
+    "bytes": 1055943,
+    "sha256": "8692e8e9e344e67d2c50d858f975c65a8e3ce2fef4286fff363572c0d6f5d7fe"
+  },
+  {
+    "file": "05_报告\\pku26gXr3_实测版.pdf",
+    "bytes": 756916,
+    "sha256": "1e8dbbf403b1e0bc26644bb9731032bc48236fb74706534897c682fd6fc6d2ab"
+  },
+  {
+    "file": "05_报告\\数据库实操与复现说明.docx",
+    "bytes": 1247317,
+    "sha256": "d3a9bae42e191b81f59933120ad9590d576b0c514ba91efc06cf54760910cdea"
+  },
+  {
+    "file": "05_报告\\数据库实操与复现说明.pdf",
+    "bytes": 1042543,
+    "sha256": "2f6579ddaff9f7292cef8a2c85169ae18c9ae0860f8f9ec7a2e4c9d80acb05d5"
+  }
+]

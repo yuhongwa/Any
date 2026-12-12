@@ -1,0 +1,447 @@
+<?xml version="1.0" encoding="UTF-8"  ?>
+<!DOCTYPE GBSet PUBLIC "-//NCBI//NCBI GBSeq/EN" "https://www.ncbi.nlm.nih.gov/dtd/NCBI_GBSeq.dtd">
+<GBSet>
+  <GBSeq>
+
+    <GBSeq_locus>X93609</GBSeq_locus>
+    <GBSeq_length>339</GBSeq_length>
+    <GBSeq_strandedness>double</GBSeq_strandedness>
+    <GBSeq_moltype>DNA</GBSeq_moltype>
+    <GBSeq_topology>linear</GBSeq_topology>
+    <GBSeq_division>PLN</GBSeq_division>
+    <GBSeq_update-date>09-SEP-2004</GBSeq_update-date>
+    <GBSeq_create-date>01-DEC-1995</GBSeq_create-date>
+    <GBSeq_definition>A.thaliana centromeric repeat region (clone 11B7RE)</GBSeq_definition>
+    <GBSeq_primary-accession>X93609</GBSeq_primary-accession>
+    <GBSeq_accession-version>X93609.1</GBSeq_accession-version>
+    <GBSeq_other-seqids>
+      <GBSeqid>emb|X93609.1|</GBSeqid>
+      <GBSeqid>gi|1100799</GBSeqid>
+    </GBSeq_other-seqids>
+    <GBSeq_keywords>
+      <GBKeyword>repeat region</GBKeyword>
+    </GBSeq_keywords>
+    <GBSeq_source>Arabidopsis thaliana (thale cress)</GBSeq_source>
+    <GBSeq_organism>Arabidopsis thaliana</GBSeq_organism>
+    <GBSeq_taxonomy>Eukaryota; Viridiplantae; Streptophyta; Embryophyta; Tracheophyta; Spermatophyta; Magnoliopsida; eudicotyledons; Gunneridae; Pentapetalae; rosids; malvids; Brassicales; Brassicaceae; Camelineae; Arabidopsis</GBSeq_taxonomy>
+    <GBSeq_references>
+      <GBReference>
+        <GBReference_reference>1</GBReference_reference>
+        <GBReference_position>1..339</GBReference_position>
+        <GBReference_authors>
+          <GBAuthor>Thompson,H.L.</GBAuthor>
+          <GBAuthor>Schmidt,R.</GBAuthor>
+          <GBAuthor>Dean,C.</GBAuthor>
+        </GBReference_authors>
+        <GBReference_title>Analysis of the occurrence and nature of repeated DNA in an 850 kb region of Arabidopsis thaliana chromosome 4</GBReference_title>
+        <GBReference_journal>Plant Mol. Biol. 32 (3), 553-557 (1996)</GBReference_journal>
+        <GBReference_xref>
+          <GBXref>
+            <GBXref_dbname>doi</GBXref_dbname>
+            <GBXref_id>10.1007/BF00019109</GBXref_id>
+          </GBXref>
+        </GBReference_xref>
+        <GBReference_pubmed>8980506</GBReference_pubmed>
+      </GBReference>
+      <GBReference>
+        <GBReference_reference>2</GBReference_reference>
+        <GBReference_position>1..339</GBReference_position>
+        <GBReference_authors>
+          <GBAuthor>Thompson Louise,H.</GBAuthor>
+        </GBReference_authors>
+        <GBReference_title>Direct Submission</GBReference_title>
+        <GBReference_journal>Submitted (16-NOV-1995) H. Thompson Louise, John Innes Centre, BBSRC, Molecular genetics, Colney Lane, Norwich., NR4 7UH, UK</GBReference_journal>
+      </GBReference>
+    </GBSeq_references>
+    <GBSeq_feature-table>
+      <GBFeature>
+        <GBFeature_key>source</GBFeature_key>
+        <GBFeature_location>1..339</GBFeature_location>
+        <GBFeature_intervals>
+          <GBInterval>
+            <GBInterval_from>1</GBInterval_from>
+            <GBInterval_to>339</GBInterval_to>
+            <GBInterval_accession>X93609.1</GBInterval_accession>
+          </GBInterval>
+        </GBFeature_intervals>
+        <GBFeature_quals>
+          <GBQualifier>
+            <GBQualifier_name>organism</GBQualifier_name>
+            <GBQualifier_value>Arabidopsis thaliana</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>mol_type</GBQualifier_name>
+            <GBQualifier_value>genomic DNA</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>db_xref</GBQualifier_name>
+            <GBQualifier_value>taxon:3702</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>map</GBQualifier_name>
+            <GBQualifier_value>centromere</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>clone</GBQualifier_name>
+            <GBQualifier_value>11B7RE</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>clone_lib</GBQualifier_name>
+            <GBQualifier_value>YAC EG11B7</GBQualifier_value>
+          </GBQualifier>
+        </GBFeature_quals>
+      </GBFeature>
+      <GBFeature>
+        <GBFeature_key>repeat_region</GBFeature_key>
+        <GBFeature_location>1..339</GBFeature_location>
+        <GBFeature_intervals>
+          <GBInterval>
+            <GBInterval_from>1</GBInterval_from>
+            <GBInterval_to>339</GBInterval_to>
+            <GBInterval_accession>X93609.1</GBInterval_accession>
+          </GBInterval>
+        </GBFeature_intervals>
+        <GBFeature_quals>
+          <GBQualifier>
+            <GBQualifier_name>note</GBQualifier_name>
+            <GBQualifier_value>180 bp repeat</GBQualifier_value>
+          </GBQualifier>
+        </GBFeature_quals>
+      </GBFeature>
+    </GBSeq_feature-table>
+    <GBSeq_sequence>atccagtaagggaggactatttgttccgaggaggaacttggtgtagacttgggtgtgaaggaacgtggggatctagtggcgatatcataaacaccgtagccttcaccgaggaaatagatggaattagggttagtcccgggaatgagcttttgggagagcacaaccggatcatcttgaggaagcaccggaccggcataagctgaagacgcctcttgctgcaatgaactggccccataaatcctgcctttcttcttaggagcaacctgtcagaaactcacaaccaaacccagcaaacataatcaaagcaaattcgaaacacatagacataatgcaaaactt</GBSeq_sequence>
+  </GBSeq>
+
+  <GBSeq>
+
+    <GBSeq_locus>X04321</GBSeq_locus>
+    <GBSeq_length>179</GBSeq_length>
+    <GBSeq_strandedness>double</GBSeq_strandedness>
+    <GBSeq_moltype>DNA</GBSeq_moltype>
+    <GBSeq_topology>linear</GBSeq_topology>
+    <GBSeq_division>PLN</GBSeq_division>
+    <GBSeq_update-date>26-JAN-1990</GBSeq_update-date>
+    <GBSeq_create-date>09-MAR-1987</GBSeq_create-date>
+    <GBSeq_definition>Arabidopsis thaliana repetitive DNA AS2 (180 bp unit)</GBSeq_definition>
+    <GBSeq_primary-accession>X04321</GBSeq_primary-accession>
+    <GBSeq_accession-version>X04321.1</GBSeq_accession-version>
+    <GBSeq_other-seqids>
+      <GBSeqid>emb|X04321.1|</GBSeqid>
+      <GBSeqid>gi|16480</GBSeqid>
+    </GBSeq_other-seqids>
+    <GBSeq_keywords>
+      <GBKeyword>repetitive sequence</GBKeyword>
+    </GBSeq_keywords>
+    <GBSeq_source>Arabidopsis thaliana (thale cress)</GBSeq_source>
+    <GBSeq_organism>Arabidopsis thaliana</GBSeq_organism>
+    <GBSeq_taxonomy>Eukaryota; Viridiplantae; Streptophyta; Embryophyta; Tracheophyta; Spermatophyta; Magnoliopsida; eudicotyledons; Gunneridae; Pentapetalae; rosids; malvids; Brassicales; Brassicaceae; Camelineae; Arabidopsis</GBSeq_taxonomy>
+    <GBSeq_references>
+      <GBReference>
+        <GBReference_reference>1</GBReference_reference>
+        <GBReference_position>1..179</GBReference_position>
+        <GBReference_authors>
+          <GBAuthor>Martinez-Zapater,J.M.</GBAuthor>
+          <GBAuthor>Estelle,M.A.</GBAuthor>
+          <GBAuthor>Somerville,C.C.</GBAuthor>
+        </GBReference_authors>
+        <GBReference_title>A highly repeated DNA sequence in Arabidopsis thaliana</GBReference_title>
+        <GBReference_journal>Mol. Gen. Genet. 204, 417-423 (1986)</GBReference_journal>
+      </GBReference>
+    </GBSeq_references>
+    <GBSeq_feature-table>
+      <GBFeature>
+        <GBFeature_key>source</GBFeature_key>
+        <GBFeature_location>1..179</GBFeature_location>
+        <GBFeature_intervals>
+          <GBInterval>
+            <GBInterval_from>1</GBInterval_from>
+            <GBInterval_to>179</GBInterval_to>
+            <GBInterval_accession>X04321.1</GBInterval_accession>
+          </GBInterval>
+        </GBFeature_intervals>
+        <GBFeature_quals>
+          <GBQualifier>
+            <GBQualifier_name>organism</GBQualifier_name>
+            <GBQualifier_value>Arabidopsis thaliana</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>mol_type</GBQualifier_name>
+            <GBQualifier_value>genomic DNA</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>db_xref</GBQualifier_name>
+            <GBQualifier_value>taxon:3702</GBQualifier_value>
+          </GBQualifier>
+        </GBFeature_quals>
+      </GBFeature>
+      <GBFeature>
+        <GBFeature_key>misc_feature</GBFeature_key>
+        <GBFeature_location>1..179</GBFeature_location>
+        <GBFeature_intervals>
+          <GBInterval>
+            <GBInterval_from>1</GBInterval_from>
+            <GBInterval_to>179</GBInterval_to>
+            <GBInterval_accession>X04321.1</GBInterval_accession>
+          </GBInterval>
+        </GBFeature_intervals>
+        <GBFeature_quals>
+          <GBQualifier>
+            <GBQualifier_name>note</GBQualifier_name>
+            <GBQualifier_value>repetitive sequence</GBQualifier_value>
+          </GBQualifier>
+        </GBFeature_quals>
+      </GBFeature>
+    </GBSeq_feature-table>
+    <GBSeq_sequence>aaccttcttcttgcttctcaaagctttcatggtgtagccaaagtccatatgagtctttggttttgtgtcttttaaaaaggttacaattcttaagcgtttaagatccggttgcggtttaagttcttatactcaatcatagcacatgagatcaagtcatattcgactccaaaacactaacc</GBSeq_sequence>
+  </GBSeq>
+
+  <GBSeq>
+
+    <GBSeq_locus>X04320</GBSeq_locus>
+    <GBSeq_length>178</GBSeq_length>
+    <GBSeq_strandedness>double</GBSeq_strandedness>
+    <GBSeq_moltype>DNA</GBSeq_moltype>
+    <GBSeq_topology>linear</GBSeq_topology>
+    <GBSeq_division>PLN</GBSeq_division>
+    <GBSeq_update-date>26-JAN-1990</GBSeq_update-date>
+    <GBSeq_create-date>09-MAR-1987</GBSeq_create-date>
+    <GBSeq_definition>Arabidopsis thaliana repetitive DNA AS1 (180 bp unit)</GBSeq_definition>
+    <GBSeq_primary-accession>X04320</GBSeq_primary-accession>
+    <GBSeq_accession-version>X04320.1</GBSeq_accession-version>
+    <GBSeq_other-seqids>
+      <GBSeqid>emb|X04320.1|</GBSeqid>
+      <GBSeqid>gi|16479</GBSeqid>
+    </GBSeq_other-seqids>
+    <GBSeq_keywords>
+      <GBKeyword>repetitive sequence</GBKeyword>
+    </GBSeq_keywords>
+    <GBSeq_source>Arabidopsis thaliana (thale cress)</GBSeq_source>
+    <GBSeq_organism>Arabidopsis thaliana</GBSeq_organism>
+    <GBSeq_taxonomy>Eukaryota; Viridiplantae; Streptophyta; Embryophyta; Tracheophyta; Spermatophyta; Magnoliopsida; eudicotyledons; Gunneridae; Pentapetalae; rosids; malvids; Brassicales; Brassicaceae; Camelineae; Arabidopsis</GBSeq_taxonomy>
+    <GBSeq_references>
+      <GBReference>
+        <GBReference_reference>1</GBReference_reference>
+        <GBReference_position>1..178</GBReference_position>
+        <GBReference_authors>
+          <GBAuthor>Martinez-Zapater,J.M.</GBAuthor>
+          <GBAuthor>Estelle,M.A.</GBAuthor>
+          <GBAuthor>Somerville,C.C.</GBAuthor>
+        </GBReference_authors>
+        <GBReference_title>A highly repeated DNA sequence in Arabidopsis thaliana</GBReference_title>
+        <GBReference_journal>Mol. Gen. Genet. 204, 417-423 (1986)</GBReference_journal>
+      </GBReference>
+    </GBSeq_references>
+    <GBSeq_feature-table>
+      <GBFeature>
+        <GBFeature_key>source</GBFeature_key>
+        <GBFeature_location>1..178</GBFeature_location>
+        <GBFeature_intervals>
+          <GBInterval>
+            <GBInterval_from>1</GBInterval_from>
+            <GBInterval_to>178</GBInterval_to>
+            <GBInterval_accession>X04320.1</GBInterval_accession>
+          </GBInterval>
+        </GBFeature_intervals>
+        <GBFeature_quals>
+          <GBQualifier>
+            <GBQualifier_name>organism</GBQualifier_name>
+            <GBQualifier_value>Arabidopsis thaliana</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>mol_type</GBQualifier_name>
+            <GBQualifier_value>genomic DNA</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>db_xref</GBQualifier_name>
+            <GBQualifier_value>taxon:3702</GBQualifier_value>
+          </GBQualifier>
+        </GBFeature_quals>
+      </GBFeature>
+      <GBFeature>
+        <GBFeature_key>misc_feature</GBFeature_key>
+        <GBFeature_location>1..178</GBFeature_location>
+        <GBFeature_intervals>
+          <GBInterval>
+            <GBInterval_from>1</GBInterval_from>
+            <GBInterval_to>178</GBInterval_to>
+            <GBInterval_accession>X04320.1</GBInterval_accession>
+          </GBInterval>
+        </GBFeature_intervals>
+        <GBFeature_quals>
+          <GBQualifier>
+            <GBQualifier_name>note</GBQualifier_name>
+            <GBQualifier_value>repetitive sequence</GBQualifier_value>
+          </GBQualifier>
+        </GBFeature_quals>
+      </GBFeature>
+    </GBSeq_feature-table>
+    <GBSeq_sequence>aagcttcttcttgcttcttaaacctttgatggtttagccaaagtccatatgagtctttatctttgtatcttctaacaaggaaacactacttaggcttttaggctatggttgcggtttaagttcttatactcaatcatacacatgacatcaagtcatattcgactccaaaacactaacc</GBSeq_sequence>
+  </GBSeq>
+
+  <GBSeq>
+
+    <GBSeq_locus>X04323</GBSeq_locus>
+    <GBSeq_length>180</GBSeq_length>
+    <GBSeq_strandedness>double</GBSeq_strandedness>
+    <GBSeq_moltype>DNA</GBSeq_moltype>
+    <GBSeq_topology>linear</GBSeq_topology>
+    <GBSeq_division>PLN</GBSeq_division>
+    <GBSeq_update-date>26-JAN-1990</GBSeq_update-date>
+    <GBSeq_create-date>09-MAR-1987</GBSeq_create-date>
+    <GBSeq_definition>Arabidopsis thaliana repetitive DNA AL1b (180 bp unit)</GBSeq_definition>
+    <GBSeq_primary-accession>X04323</GBSeq_primary-accession>
+    <GBSeq_accession-version>X04323.1</GBSeq_accession-version>
+    <GBSeq_other-seqids>
+      <GBSeqid>emb|X04323.1|</GBSeqid>
+      <GBSeqid>gi|16478</GBSeqid>
+    </GBSeq_other-seqids>
+    <GBSeq_keywords>
+      <GBKeyword>repetitive sequence</GBKeyword>
+    </GBSeq_keywords>
+    <GBSeq_source>Arabidopsis thaliana (thale cress)</GBSeq_source>
+    <GBSeq_organism>Arabidopsis thaliana</GBSeq_organism>
+    <GBSeq_taxonomy>Eukaryota; Viridiplantae; Streptophyta; Embryophyta; Tracheophyta; Spermatophyta; Magnoliopsida; eudicotyledons; Gunneridae; Pentapetalae; rosids; malvids; Brassicales; Brassicaceae; Camelineae; Arabidopsis</GBSeq_taxonomy>
+    <GBSeq_references>
+      <GBReference>
+        <GBReference_reference>1</GBReference_reference>
+        <GBReference_position>1..180</GBReference_position>
+        <GBReference_authors>
+          <GBAuthor>Martinez-Zapater,J.M.</GBAuthor>
+          <GBAuthor>Estelle,M.A.</GBAuthor>
+          <GBAuthor>Somerville,C.C.</GBAuthor>
+        </GBReference_authors>
+        <GBReference_title>A highly repeated DNA sequence in Arabidopsis thaliana</GBReference_title>
+        <GBReference_journal>Mol. Gen. Genet. 204, 417-423 (1986)</GBReference_journal>
+      </GBReference>
+    </GBSeq_references>
+    <GBSeq_feature-table>
+      <GBFeature>
+        <GBFeature_key>source</GBFeature_key>
+        <GBFeature_location>1..180</GBFeature_location>
+        <GBFeature_intervals>
+          <GBInterval>
+            <GBInterval_from>1</GBInterval_from>
+            <GBInterval_to>180</GBInterval_to>
+            <GBInterval_accession>X04323.1</GBInterval_accession>
+          </GBInterval>
+        </GBFeature_intervals>
+        <GBFeature_quals>
+          <GBQualifier>
+            <GBQualifier_name>organism</GBQualifier_name>
+            <GBQualifier_value>Arabidopsis thaliana</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>mol_type</GBQualifier_name>
+            <GBQualifier_value>genomic DNA</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>db_xref</GBQualifier_name>
+            <GBQualifier_value>taxon:3702</GBQualifier_value>
+          </GBQualifier>
+        </GBFeature_quals>
+      </GBFeature>
+      <GBFeature>
+        <GBFeature_key>misc_feature</GBFeature_key>
+        <GBFeature_location>1..180</GBFeature_location>
+        <GBFeature_intervals>
+          <GBInterval>
+            <GBInterval_from>1</GBInterval_from>
+            <GBInterval_to>180</GBInterval_to>
+            <GBInterval_accession>X04323.1</GBInterval_accession>
+          </GBInterval>
+        </GBFeature_intervals>
+        <GBFeature_quals>
+          <GBQualifier>
+            <GBQualifier_name>note</GBQualifier_name>
+            <GBQualifier_value>repetitive sequence</GBQualifier_value>
+          </GBQualifier>
+        </GBFeature_quals>
+      </GBFeature>
+    </GBSeq_feature-table>
+    <GBSeq_sequence>atacgttcttcttgcttctcaaagcgttcatggtgtacccaaagcccatatgagtctttggctttgtgtcttctaacaaggaaacttaacttaggcttttaagatccggttgcggtttaagttcttatactcaatcatatcacatgcgatcaagtcatattcgactccaaaacactaacc</GBSeq_sequence>
+  </GBSeq>
+
+  <GBSeq>
+
+    <GBSeq_locus>X04322</GBSeq_locus>
+    <GBSeq_length>178</GBSeq_length>
+    <GBSeq_strandedness>double</GBSeq_strandedness>
+    <GBSeq_moltype>DNA</GBSeq_moltype>
+    <GBSeq_topology>linear</GBSeq_topology>
+    <GBSeq_division>PLN</GBSeq_division>
+    <GBSeq_update-date>26-JAN-1990</GBSeq_update-date>
+    <GBSeq_create-date>09-MAR-1987</GBSeq_create-date>
+    <GBSeq_definition>Arabidopsis thaliana repetitive DNA AL1a (180 bp unit)</GBSeq_definition>
+    <GBSeq_primary-accession>X04322</GBSeq_primary-accession>
+    <GBSeq_accession-version>X04322.1</GBSeq_accession-version>
+    <GBSeq_other-seqids>
+      <GBSeqid>emb|X04322.1|</GBSeqid>
+      <GBSeqid>gi|16477</GBSeqid>
+    </GBSeq_other-seqids>
+    <GBSeq_keywords>
+      <GBKeyword>repetitive sequence</GBKeyword>
+    </GBSeq_keywords>
+    <GBSeq_source>Arabidopsis thaliana (thale cress)</GBSeq_source>
+    <GBSeq_organism>Arabidopsis thaliana</GBSeq_organism>
+    <GBSeq_taxonomy>Eukaryota; Viridiplantae; Streptophyta; Embryophyta; Tracheophyta; Spermatophyta; Magnoliopsida; eudicotyledons; Gunneridae; Pentapetalae; rosids; malvids; Brassicales; Brassicaceae; Camelineae; Arabidopsis</GBSeq_taxonomy>
+    <GBSeq_references>
+      <GBReference>
+        <GBReference_reference>1</GBReference_reference>
+        <GBReference_position>1..178</GBReference_position>
+        <GBReference_authors>
+          <GBAuthor>Martinez-Zapater,J.M.</GBAuthor>
+          <GBAuthor>Estelle,M.A.</GBAuthor>
+          <GBAuthor>Somerville,C.C.</GBAuthor>
+        </GBReference_authors>
+        <GBReference_title>A highly repeated DNA sequence in Arabidopsis thaliana</GBReference_title>
+        <GBReference_journal>Mol. Gen. Genet. 204, 417-423 (1986)</GBReference_journal>
+      </GBReference>
+    </GBSeq_references>
+    <GBSeq_feature-table>
+      <GBFeature>
+        <GBFeature_key>source</GBFeature_key>
+        <GBFeature_location>1..178</GBFeature_location>
+        <GBFeature_intervals>
+          <GBInterval>
+            <GBInterval_from>1</GBInterval_from>
+            <GBInterval_to>178</GBInterval_to>
+            <GBInterval_accession>X04322.1</GBInterval_accession>
+          </GBInterval>
+        </GBFeature_intervals>
+        <GBFeature_quals>
+          <GBQualifier>
+            <GBQualifier_name>organism</GBQualifier_name>
+            <GBQualifier_value>Arabidopsis thaliana</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>mol_type</GBQualifier_name>
+            <GBQualifier_value>genomic DNA</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>db_xref</GBQualifier_name>
+            <GBQualifier_value>taxon:3702</GBQualifier_value>
+          </GBQualifier>
+        </GBFeature_quals>
+      </GBFeature>
+      <GBFeature>
+        <GBFeature_key>misc_feature</GBFeature_key>
+        <GBFeature_location>1..178</GBFeature_location>
+        <GBFeature_intervals>
+          <GBInterval>
+            <GBInterval_from>1</GBInterval_from>
+            <GBInterval_to>178</GBInterval_to>
+            <GBInterval_accession>X04322.1</GBInterval_accession>
+          </GBInterval>
+        </GBFeature_intervals>
+        <GBFeature_quals>
+          <GBQualifier>
+            <GBQualifier_name>note</GBQualifier_name>
+            <GBQualifier_value>repetitive sequence</GBQualifier_value>
+          </GBQualifier>
+        </GBFeature_quals>
+      </GBFeature>
+    </GBSeq_feature-table>
+    <GBSeq_sequence>aaccttcttcttgcttctcaaagctttcatggtgtagccaaagtccatatgagtctttggctttgtgtcttctaacaaggaaacactacttaggcttttaagatcgggttgcggtttaagttcttatactcaatcatacacatgacaacaagtcatatttgactccaaaacactaacc</GBSeq_sequence>
+  </GBSeq>
+
+</GBSet>

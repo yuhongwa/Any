@@ -1,0 +1,1030 @@
+《实用生物信息技术》课程论文 
+— 1 — 
+《实用生物信息技术》课程论文 
+植物着丝粒重复DNA 的来源线索与CENH3 演化 
+——基于序列搜索、比对与系统发生分析 
+姓名：________ 学号：________ 分组：pku26gX  2026 年12 月 
+摘要：植物着丝粒常由卫星重复和反转录转座子共同组成，但这些序列之间是否
+存在来源关系，需要具体到同源片段和结构位置加以检验。本研究以已发表的小麦族
+和玉米重复序列为线索，结合拟南芥、水稻和玉米的代表性卫星，开展数据库相似性
+搜索、局部比对及重复结构分析；另以45 条逆转录酶结构域和36 个物种的66 条组
+蛋白序列进行系统发生比较。301 nt 的pBs301 查询与CRW 元件获得288 bp 显著匹
+配，一致度80.21%；玉米BAC 中的候选阵列呈约1.37 kb 串联周期，并与CRM 记录
+部分相似。13 个生物学核酸查询均未命中本次阈值内的REXdb 保守蛋白域，因而无
+法由此确定编码区来源。蛋白树可恢复部分LTR 谱系及CENH3 与非着丝粒H3 的分
+离，却未稳定解决真核类群间的深层关系。结果支持部分着丝粒相关重复与LTR 元
+件存在可检验的序列关联，同时表明重复DNA 来源、基因谱系和功能着丝粒形成是
+需要分别论证的问题。 
+关键词：植物着丝粒；卫星DNA；LTR 反转录转座子；CENH3；系统发生分析 
+一、研究背景与问题 
+着丝粒是染色体与纺锤体建立连接的位置，其正常工作关系到遗传物质能否在细
+胞分裂时准确分配。许多植物的着丝粒包含大规模卫星阵列，也夹杂特定反转录转座
+子；这些区域看似相近，具体的重复序列却常随物种而改变。拟南芥完整着丝粒的研
+究进一步显示，即使在同一基因组中，不同染色体也可具有各自富集的卫星变体[1]。
+这种功能相近而序列多变的现象，使着丝粒成为研究重复DNA 演化的合适对象。 
+我的研究方向是植物着丝粒的起源与演化。这里的“起源”至少包含两个不同问题：
+重复阵列中的DNA 片段从哪里来，以及这些片段何时、如何成为功能着丝粒的一部
+分。着丝粒组蛋白CENH3 在植物中参与特定核小体的形成，其定位为认识功能着丝
+粒提供了依据[2]。因此，检出一段重复DNA、发现它与转座子相似，以及证明它参
+与着丝粒功能，所需证据并不相同。 
+
+
+《实用生物信息技术》课程论文 
+— 2 — 
+反转录转座子可能为新的串联重复提供序列材料，已有具体实例支持这一想法。
+Cheng 和Murata 从小麦近缘种Aegilops speltoides 分离了含微卫星的301 bp 片段，并
+结合杂交定位和序列分析研究其与Ty3/gypsy 元件的关系[3]；Sharma 等则在玉米中描
+述了来自CRM 元件LTR 及非翻译区（UTR）的串联重复[4]。这些研究提示，应把转
+座子看作具有不同结构区段的序列来源，而不能预先把候选来源限定为gag 或pol 编
+码区。另一方面，水稻中重复DNA 的细胞学定位，以及大麦中不同CENH3 变体的
+定位差异，也说明序列信息需要与染色质层面的证据配合解释[5–6]。 
+本次课程实践从这些已发表材料出发，检验三个相互衔接的问题：植物代表性重
+复能否在LTR 参考记录中检出可靠匹配，匹配位于元件的什么位置，以及保守蛋白
+序列能提供哪些谱系信息。重复DNA 比较主要用于追踪局部来源线索；逆转录酶
+（reverse transcriptase，RT）和CENH3 比较则用于观察元件与组蛋白的序列关系。不
+同物种的卫星不一定具有可比对的共同祖先，因此没有把它们强行合并建树。跨真核
+比较保留在有可识别同源区域的蛋白层面，作为植物材料的参照。 
+
+
+《实用生物信息技术》课程论文 
+— 3 — 
+二、材料与方法 
+2.1 研究设计与物种抽样 
+分析分为重复DNA、LTR 元件RT 和组蛋白三个部分。重复DNA 选择有公开登
+录号的代表性卫星，并加入小麦族及玉米的文献案例；前者提供不同材料间的比较，
+后者用于检验已知序列关系能否在当前数据库中重新识别。RT 按REXdb 既有谱系抽
+样，以便比较CRM 与其他LTR 元件。组蛋白同时纳入CENH3 和同种非着丝粒H3，
+观察保守折叠域是否仍能区分这两类变体。三个部分的序列数分别统计，不将相关克
+隆或同一片段的不同表示形式视为独立物种。 
+组蛋白数据集包含36 种生物、66 条蛋白，其中38 条为CENH3，28 条为H3 对
+照。植物占25 种，包括覆盖10 个目的23 种被子植物，以及小立碗藓和莱茵衣藻；
+另含7 种动物、2 种真菌和2 种囊泡类生物。大麦与野生黑麦分别保留α、β 两个
+CENH3 副本。H3 对照包括H3.1、H3.2、H3.3 等变体，用作非着丝粒组蛋白参照；8
+种植物在限定检索中未获得合格同种对照，其缺失保留在清单中。 
+RT 抽样从REXdb v4.0 中选择长度160–330 aa、无模糊残基且可追溯宿主的结构
+域。固定随机种子20261211，在每个谱系内优先保留不同宿主：CRM、Tekay、
+Reina 和Galadriel 各6 条，Athila、Retand、Ale 和SIRE 各4 条，共40 条植物RT。另
+以植物RT 对真菌及鱼类元件的注释蛋白进行BLASTP 检索，保留覆盖查询至少75%
+的最佳对应片段，得到5 条跨宿主参照。最终45 条RT 来自28 个宿主物种。此抽样
+用于比较序列关系，未按树的结果反向挑选材料。 
+分析对象 
+实际输入 
+比较目的 
+植物重复DNA 
+5 组材料、13 个生物学查询；另设1 个
+技术阳性 
+核对序列匹配、结构位置和串联周期 
+LTR 元件RT 
+45 条结构域，来自28 个宿主 
+比较CRM 及其他谱系的RT 关系 
+跨真核组蛋白 
+36 种生物；38 条CENH3、28 条H3 
+比较CENH3 与非着丝粒H3 的保守区域 
+植物CENH3 
+25 种植物的27 条序列 
+观察较近缘范围及α、β 副本关系 
+表1 研究设计与实际数据规模。组蛋白与RT 宿主合并后为58 种（异名去重），不表示58 种均具备全部分析材
+料。重复DNA 的13 个查询含完整克隆、局部片段及共识等相关对象，不能据此计算独立样本的检出率。 
+
+
+《实用生物信息技术》课程论文 
+— 4 — 
+2.2 数据来源、序列核验与重复单位提取 
+CENH3 和H3 来自NCBI Protein/RefSeq、UniProt 及文献中的登录号；植物扩展
+抽样参考Kuo 等的补充序列表[7]。下载时保留登录号及版本、物种、序列长度、注
+释和原始响应。以人CENP-A 为例，UniProt P49450 与RefSeq NP_001800.1 的140 aa
+序列完全一致，可作为跨库核验。条目采用reviewed 还是未审核注释另行保留，数据
+库名称本身不作为功能验证。附录A列出组蛋白登录号，完整宿主和来源表随代码保
+存。 
+核酸材料包括拟南芥AS1/CEN180 （X04320.1 ，178 nt ）、玉米CentC
+（AF078922.1，156 nt）、水稻CentO 克隆（AF058902.1，639 nt）、小麦族pBs301
+及5 个相关克隆。小麦AB088402.1 的301 nt 序列完整对应AB088401.1 的783–1083
+位；后者全长1087 nt，并另注释783–1087 位为305 nt 的repeat_region。三种对象分
+别保存。原研究描述的主要串联部分约250 bp[3]，因此301 nt 只表示本次查询长度，
+不能直接视为整个家族的重复周期。 
+对包含多个单元的克隆，以Tandem Repeats Finder（TRF）识别串联结构[8]，参
+数为2、7、7、80、10、50、2000。水稻克隆检出155 bp 周期，其带插缺的共识长
+157 nt，两项数值分别记录。玉米选用文献[4]所涉BAC AC213669.6，在周期1.25–
+1.50 kb 且至少3 拷贝的阵列中取坐标最靠前者，得到1369 nt 候选共识；再提取原记
+录17,246–22,245 位无N 的5 kb 片段用于自比对。该BAC 为未完成草图，分析限定
+在已测定连续片段内，不跨越缺口拼接。 
+2.3 数据库搜索、局部比对与结构位置核对 
+正式BLASTN 背景库由REXdb v4.0 的18,126 条关联核酸记录与28 条补充元件
+记录组成，共18,154 条、132,016,141 bp。BLASTX 使用完整REXdb v4.0 蛋白结构域
+文件，共83,096 条记录；它覆盖多类保守域，不等于完整gag/pol 蛋白的逐残基集合。
+核酸记录、结构域、谱系和宿主通过REXdb ID 关联[9]。下载的核酸文件与Git LFS
+公开SHA256 一致，避免把大文件指针误作序列。 
+BLAST+ 2.12.0 的blastn 任务设置word size 为7、E 值阈值为10⁻⁵，分别开启和关
+闭DUST 低复杂度过滤；BLASTX 阈值为10⁻³，分别开启和关闭SEG，两类搜索均最
+多保留5000 个目标记录[10]。主表报告DUST 开启时的最佳高分片段对（high-scoring 
+segment pair，HSP），并保留查询与目标坐标、一致度及E 值。低复杂度开关用于观
+
+
+《实用生物信息技术》课程论文 
+— 5 — 
+察命中是否依赖重复组成；目标记录数不是独立基因座数。另从cereba 的已注释RT
+区提取300 nt 作为技术阳性，仅检验搜索流程能否识别已知保守域。 
+对小麦重复与CRW 的局部关系，使用EMBOSS Water，替换矩阵为EDNAFULL，
+缺口开放罚分10、延伸罚分0.5[11]。原始dotmatcher 采用窗口10、阈值23；正文点
+阵图按10-mer 精确匹配重绘。为判断核酸匹配的位置，将同一REXdb ID 的GAG、
+RT、RH 及INT 等蛋白域以TBLASTN 回定位到核酸记录。图中只显示实际获得的保
+守域，不把它们延伸成未经核对的完整CDS 或LTR 边界。组蛋白BLASTP 则限于本
+次66 条蛋白的参照库，用于检查相似性范围。 
+2.4 多序列比对与系统发生推断 
+蛋白序列以MAFFT 7.505 的L-INS-i 策略（--localpair --maxiterate 1000）比对，
+再用trimAl 1.5.1 的automated1 修剪[12–13]。CENH3 的N 端尾部变异较大，跨真核比
+对先按人H3.1（P68431）45–135 位锚定组蛋白折叠域（histone-fold domain，HFD），
+最终保留90 列；RT 比对保留274 列。植物CENH3 从未比对序列单独重新比对和修
+剪，保留111 列，以减少远缘尾部差异对植物内部比较的影响。比对信息量和修剪情
+况见附录C。 
+最大似然树由IQ-TREE 2.4.0 构建[14]，ModelFinder 按贝叶斯信息准则（BIC）
+选择替换模型[15]，分别运行1000 次超快速自助法（UFBoot）与1000 次SH-aLRT 分
+支检验，并启用-bnni ，随机种子为20261211[16] 。图中仅对SH-aLRT≥80 且
+UFBoot≥95 的分支作黑点标记；无黑点不等于零支持。主组蛋白分析保留全部物种标
+签，另将完全相同的HFD 合并，检查主要分离关系是否依赖重复序列。 
+展示RT树时以8 条Ty1/copia作参照，组蛋白树在CENH3与H3 的分离边定根，
+植物CENH3 树以莱茵衣藻作参照；这些选择用于阅读拓扑，不用于判断祖先状态或
+年代。核酸建树另限于6 个小麦族重复克隆及1 个CRW 同源区段，采用p 距离邻接
+法、完整删除缺口和1000 次位点重采样，作为短重复内部关系的补充检验。数据库
+实操、命令入口和完整统计见附录B、C。 
+
+
+《实用生物信息技术》课程论文 
+— 6 — 
+三、结果 
+3.1 小麦族重复与CRW 存在稳定的核酸匹配 
+在DUST 开启的正式检索中，301 nt 的pBs301 查询与CRW_ID59
+（REXdb_ID12015，宿主Triticum monococcum）获得显著匹配：最佳HSP 为288 bp，
+一致度80.21%，E=1.57×10⁻⁷²，覆盖查询14–301 位。5 个相关小麦族克隆也以同一
+CRW 记录为最佳目标，主要匹配落在目标2.28–2.55 kb 附近。这种区段上的一致性支
+持它们与CRW 记录具有真实序列关联，而非仅由一个极短相同词段连接（表2，图
+1a、b）。 
+查询对象 
+最佳目标 
+HSP 长度／一致度 
+E 值 
+pBs301，301 nt 
+CRW_ID59 / ID12015 
+288 bp / 80.21% 
+1.57×10⁻⁷² 
+CEN180，178 nt 
+Ale / ID34 
+165 bp / 78.18% 
+2.33×10⁻²⁹ 
+CRM4TR 候选，1369 nt 
+CRM / ID11380 
+642 bp / 76.79% 
+1.69×10⁻¹²⁴ 
+CentO 共识，157 nt 
+无阈值内命中 
+— 
+— 
+CentC，156 nt 
+无阈值内命中 
+— 
+— 
+表2 代表性查询的最佳BLASTN HSP（DUST 开启）。ID 为REXdb ID 简写。HSP 长度包含比对中的缺口列，
+不表示整条查询或元件的全长一致度。完整克隆、305 nt 注释片段、其他小麦族克隆及过滤开关结果见附录C 表
+C1。 
+小麦的305 nt 注释片段得到292 bp、80.48%的HSP。关闭DUST 后，该查询的目
+标记录从1 条增加到36 条，而主要CRW 匹配在开启过滤时仍保留。Water 对这一片
+段与CRW的独立局部比对得到311列、77.8%一致度。两种算法选择的局部范围和缺
+口处理不同，因此这组数值用于相互检查，不与301 nt 查询的结果合并。它们共同支
+持局部同源片段的存在，但不足以仅凭相似度确定重复扩增的方向。 
+
+
+《实用生物信息技术》课程论文 
+— 7 — 
+ 
+图1 重复序列的核酸匹配与串联结构。a，实际BLASTN 匹配（红色）及TBLASTN 回定位的保守蛋白域（灰蓝
+色）；完整CDS、LTR 及侧翼边界尚未标定。b，301 nt pBs301 与CRW 局部区段的10-mer 精确匹配点阵。c，
+AC213669.6 第17,246–22,245 位原生5 kb 序列的自身点阵，平行条带反映约1.37 kb 的串联周期。 
+另外两类阳性匹配需要分别解释。CEN180 命中Arabidopsis lyrata 的Ale 记录，
+但相似片段位于记录两端，尚不能排除共同重复或侧翼序列的影响。玉米1369 nt 候
+选的最佳目标为Panicum hallii 的CRM 记录，642 bp HSP 对应查询736–1369 位，仅
+覆盖查询的46.3%；因此它支持部分序列关联，不能替代与原文CRM4B 全长共识的
+比较。候选BAC 自点阵清楚显示串联结构（图1c），而CentO 克隆及共识、CentC
+在本次库和阈值下均未获得命中。 
+所有13 个生物学查询在两种SEG 设置下均未检出阈值内的BLASTX 命中；技术
+阳性则匹配RT 域，氨基酸一致度99%、E=1.44×10⁻⁷⁰。对CRW_ID59 的结构域回定
+位中，GAG 保守域位于2683–3057 位，小麦重复的主要核酸匹配位于其上游。由于
+REXdb 保存的是保守域而非完整编码区，这一阴性结果只表示未发现保守蛋白域证
+据，仍不足以判定该区段位于gag/pol 之外。 
+
+
+《实用生物信息技术》课程论文 
+— 8 — 
+3.2 RT 树恢复了CRM 等部分既有谱系 
+45 条RT 比对保留274 列，其中219 列为简约信息位点，缺口比例为30.97%；最
+优模型为LG+G4。6 条CRM 形成支持度为99.9/100（SH-aLRT/UFBoot）的分支。它
+们来自不同宿主，包括拟南芥、谷子、雷蒙德氏棉和火炬松，表明该RT 谱系在本次
+抽样中跨越了多个植物类群。Tekay、Reina 也达到预设联合阈值；Galadriel 的支持度
+为96.8/84，未达到同一标准（图2）。 
+ 
+图2 45 条RT 结构域的最大似然树。修剪后274 个位点，LG+G4 模型，8 条Ty1/copia 作参照。黑点表示SH-
+aLRT≥80 且UFBoot≥95；其他分支的完整数值保存在原始树文件。标签同时列出元件谱系和宿主，真菌及鱼类元
+件用于跨宿主比较。 
+
+
+《实用生物信息技术》课程论文 
+— 9 — 
+3.3 CENH3 与非着丝粒H3 可区分，深层拓扑仍不稳定 
+跨真核组蛋白比对经HFD锚定和修剪后保留90列，其中68 列为简约信息位点。
+在LG+G4 模型下，38 条CENH3 与28 条非着丝粒H3 形成分离，支持度为93.3/98
+（图3）。将完全相同的HFD 合并后，数据集由66 条减少至53 条，主要分离的支持
+度保持不变，说明该结果不只依赖若干物种间完全相同的H3 序列。 
+ 
+图3 CENH3 与非着丝粒H3 的跨真核比较。展示树折叠28 条H3，完整66 末端树见附录C 图C1。树基于90 个
+HFD 位点；根置于两类变体的分离边，仅用于展示。黑点阈值同图2，分支支持度按原始无根树的二分支重新映
+射。 
+CENH3 内部的深层关系则不稳定：植物、真菌及囊泡类代表没有各自全部形成
+单一分支，动物分支的UFBoot 为63。90 列HFD 的模型拟合参数达130，且含多条
+近零内部枝（表C2），限制了深层拓扑的解释。局部BLASTP 中，人CENP-A 还可
+命中H3，说明共有折叠域的相似性不足以确认着丝粒功能。 
+
+
+《实用生物信息技术》课程论文 
+— 10 — 
+3.4 植物CENH3 副本关系不等同于物种配对 
+植物子集的27条CENH3重新比对后保留111列，ModelFinder选择Q.insect+I+G4。
+该名称表示所选经验替换矩阵，不涉及样本物种的重新鉴定。大麦α、β 没有组成只
+含两者的姐妹分支；大麦和野生黑麦的β副本相聚，支持度为89.8/83，尚未达到联合
+高支持阈值（图4）。 
+ 
+图4 25 种植物的27 条CENH3 最大似然树。采用独立比对和修剪后的111 个位点，Q.insect+I+G4 模型，莱茵衣
+藻作参照根。大麦及野生黑麦的α、β 标签按原始序列标识保留；黑点阈值同图2。 
+这种拓扑与不同旁系同源副本在物种分化前后经历复制和保留的解释相容，但现
+有短序列及支持度不足以确定具体复制节点。Sanei 等通过实验表明大麦α、β 两类蛋
+白均可定位于着丝粒[6]；这一功能背景有助于理解为什么要同时保留两个副本。当
+前树比较的是副本间的序列关系，既不能由分支位置替代蛋白定位实验，也不能把副
+本树直接当作宿主物种树。 
+
+
+《实用生物信息技术》课程论文 
+— 11 — 
+四、讨论与结论 
+4.1 从序列相似走向来源判断，还缺少什么 
+本次分析对小麦族重复与CRW 的关系提供了明确的核酸层面支持，也在玉米
+BAC 中识别了符合文献尺度的串联阵列。它们与早期研究的主要方向相符：反转录
+转座子可以为某些串联重复提供序列材料[3–4]。不过，本次选材本来就包含已知案
+例，这一结果应理解为对公开数据的重新检验，而不是对所有植物卫星来源比例的估
+计。CentO 和CentC 未命中也只限定于当前参考库，不能据此断言它们在演化上与转
+座子无关。 
+对“来源于编码区”的判断尤其需要谨慎。BLASTX 在这里检索的是REXdb 保守
+域，而gag/pol 中可能还包含不在域库中的低保守区域；短重复的移码、缺失和序列
+分化也会影响蛋白层面的匹配。因此，BLASTX阴性不否定核酸同源，也不能自动证
+明非编码来源。当前最有判别力的下一步，是回到相同CRW 记录的原始基因组背景，
+核对完整LTR、开放阅读框及gag/pol 边界，再结合相邻重复单元的连接点比较。这
+样才能区分编码区片段、LTR/UTR 片段，以及仅随元件记录收录的共同侧翼重复。 
+玉米案例还提醒我们把“形成重复阵列”与“获得着丝粒功能”分开。Sharma 等报道
+的CRM4TR 来自LTR/UTR，位于周着丝粒区，距当时界定的功能着丝粒约1.8 Mb[4]。
+本次BAC 中的串联结构因此可以作为序列来源研究材料，却不是现成功能着丝粒的
+阳性标签。若后续要研究着丝粒形成，应在同一材料、同一组装中配对CENH3 富集
+数据，检验重复阵列与实际染色质占据的关系。 
+4.2 元件树、组蛋白树和着丝粒演化各说明什么 
+DNA 和蛋白分析提供了不同尺度的信息。短核酸匹配有利于找到可能共享来源
+的片段；RT 的保守位点适合比较较广范围的元件谱系；CENH3 的HFD 则保留了与
+非着丝粒H3 可区分的信号。RT 的分组部分重现了用于抽样的REXdb 分类，不构成
+对元件着丝粒定位的独立验证。这三类信息可以相互参照，但未组成一套共同的宿主
+系统树，也未直接检验重复DNA 与CENH3 的协同演化。 
+较高的分支支持度也不意味着所有演化问题都已解决。支持度反映当前取样、比
+对和模型下某个分支的可重复程度，不会补足90 个HFD 位点所缺少的信息。植物和
+远缘真核代表未稳定聚类，以及模型参数与位点数之间的不平衡，限制了深层解释。
+
+
+《实用生物信息技术》课程论文 
+— 12 — 
+类似地，6 个小麦族重复与CRW 片段的邻接分析仅保留一个56.3%支持的内部支，
+其余关系未解决（附录C）；短重复可以支持局部关联，却不足以独立判定祖先方向。 
+如果要进一步讨论起源事件，应针对具体家族增加近缘物种和保守侧翼，先判别
+直系与旁系同源，再与多个独立核基因得到的宿主物种树比较。只有在这些信息相互
+约束后，复制、丢失和重复扩增的先后顺序才更有可能得到区分。跨真核比较在本次
+实践中的作用，是检验哪些同源区域仍可比较，而非追求一张覆盖全部真核着丝粒的
+统一起源树。 
+4.3 结论与课程实践认识 
+本研究在公开序列中重新识别了小麦族重复与CRW 的显著核酸关联，并观察到
+玉米候选的串联结构；RT 及组蛋白分析分别恢复了部分元件谱系和CENH3/H3 分离。
+这些结果支持将LTR 元件作为部分着丝粒相关重复的候选序列来源，但尚未独立确
+定具体编码边界、演化方向或功能着丝粒形成过程。 
+这次实践中，最影响结论的往往是分析对象的界定：克隆长度不等于重复周期，
+数据库记录不等于完整元件，组蛋白相似也不等于功能相同。序列搜索用于提出并筛
+查关联，比对用于查看关联由哪些位点和结构支持，系统树再用于检验同源序列之间
+的关系。把这三步连起来，才能看清一个解释由哪些结果支撑，以及仍需补充哪些数
+据；这也是后续继续研究植物着丝粒起源时可以直接沿用的工作方式。 
+
+
+《实用生物信息技术》课程论文 
+— 13 — 
+参考文献 
+[1] Naish M, Alonge M, Wlodzimierz P, et al. The genetic and epigenetic landscape of the Arabidopsis centromeres[J]. 
+Science, 2021, 374(6569): eabi7489. DOI:10.1126/science.abi7489. 
+[2] Talbert PB, Masuelli RW, Tyagi AP, et al. Centromeric localization and adaptive evolution of an Arabidopsis histone 
+H3 variant[J]. The Plant Cell, 2002, 14:1053–1066. DOI:10.1105/tpc.010425. 
+[3] Cheng ZJ, Murata M. A centromeric tandem repeat family originating from a part of Ty3/gypsy-retroelement in wheat 
+and its relatives[J]. Genetics, 2003, 164:665–672. DOI:10.1093/genetics/164.2.665. 
+[4] Sharma A, Wolfgruber TK, Presting GG. Tandem repeats derived from centromeric retrotransposons[J]. BMC Genomics, 
+2013, 14:142. DOI:10.1186/1471-2164-14-142. 
+[5] Cheng Z, Dong F, Langdon T, et al. Functional rice centromeres are marked by a satellite repeat and a centromere-
+specific retrotransposon[J]. The Plant Cell, 2002, 14:1691–1704. DOI:10.1105/tpc.003079. 
+[6] Sanei M, Pickering R, Kumke K, et al. Loss of centromeric histone H3 (CENH3) from centromeres precedes uniparental 
+chromosome elimination in interspecific barley hybrids[J]. PNAS, 2011, 108:E498–E505. DOI:10.1073/pnas.1103190108. 
+[7] Kuo YT, Ishii T, Fuchs J, et al. The evolutionary dynamics of repetitive DNA and its impact on the genome diversification 
+in the genus Sorghum[J]. Frontiers in Plant Science, 2021, 12:729734. DOI:10.3389/fpls.2021.729734. 
+[8] Benson G. Tandem repeats finder: a program to analyze DNA sequences[J]. Nucleic Acids Research, 1999, 27:573–580. 
+DOI:10.1093/nar/27.2.573. 
+[9] Neumann P, Novák P, Hoštáková N, et al. Systematic survey of plant LTR-retrotransposons elucidates phylogenetic 
+relationships of their polyprotein domains and provides a reference for element classification[J]. Mobile DNA, 2019, 10:1. 
+DOI:10.1186/s13100-018-0144-1. 
+[10] Altschul SF, Madden TL, Schäffer AA, et al. Gapped BLAST and PSI-BLAST: a new generation of protein database 
+search programs[J]. Nucleic Acids Research, 1997, 25:3389–3402. DOI:10.1093/nar/25.17.3389. 
+[11] Rice P, Longden I, Bleasby A. EMBOSS: the European Molecular Biology Open Software Suite[J]. Trends in Genetics, 
+2000, 16:276–277. DOI:10.1016/S0168-9525(00)02024-2. 
+[12] Katoh K, Standley DM. MAFFT multiple sequence alignment software version 7: improvements in performance and 
+usability[J]. Molecular Biology and Evolution, 2013, 30:772–780. DOI:10.1093/molbev/mst010. 
+[13] Capella-Gutiérrez S, Silla-Martínez JM, Gabaldón T. trimAl: a tool for automated alignment trimming in large-scale 
+phylogenetic analyses[J]. Bioinformatics, 2009, 25:1972–1973. DOI:10.1093/bioinformatics/btp348. 
+[14] Minh BQ, Schmidt HA, Chernomor O, et al. IQ-TREE 2: new models and efficient methods for phylogenetic inference 
+in the genomic era[J]. Molecular Biology and Evolution, 2020, 37:1530–1534. DOI:10.1093/molbev/msaa015. 
+[15] Kalyaanamoorthy S, Minh BQ, Wong TKF, et al. ModelFinder: fast model selection for accurate phylogenetic 
+estimates[J]. Nature Methods, 2017, 14:587–589. DOI:10.1038/nmeth.4285. 
+[16] Hoang DT, Chernomor O, von Haeseler A, et al. UFBoot2: improving the ultrafast bootstrap approximation[J]. 
+Molecular Biology and Evolution, 2018, 35:518–522. DOI:10.1093/molbev/msx281. 
+
+
+《实用生物信息技术》课程论文 
+— 14 — 
+附录A 组蛋白物种与序列登录号 
+本表列出36 个组蛋白抽样物种及实际使用的序列。“—”表示未取得符合本次筛选条件的同种H3 对照；不
+代表该物种没有H3。H3 对照包含H3.1、H3.2 和H3.3 等非着丝粒变体。CENH3 名称依据数据库注释和文
+献，功能证据强度随条目而异。被子植物列出APG 目名；其余物种列出所属类群。 
+代号 
+物种 
+CENH3 
+H3 对照 
+目／类群 
+Ace 
+Allium cepa 
+BAL45432.1 
+— 
+Asparagales 
+Aco 
+Ananas comosus 
+XP_020113817.1 
+A0A199UYP4 
+Poales 
+Ath 
+Arabidopsis thaliana 
+NP_563627.1 
+P59169 
+Brassicales 
+Asa 
+Avena sativa 
+BAQ19382.1 
+— 
+Poales 
+Bra 
+Brassica rapa 
+NP_001288957.1 
+A0A397YSL9 
+Brassicales 
+Cam 
+Cenchrus americanus 
+BAP26970.1 
+— 
+Poales 
+Cre 
+Chlamydomonas reinhardtii 
+A8J8Q1 
+P50564 
+非被子植物 
+Csa 
+Cucumis sativus 
+XP_011659153.1 
+A0A0A0KX00 
+Cucurbitales 
+Cmo 
+Cucurbita moschata 
+XP_022959605.1 
+A0A6J1ETI9 
+Cucurbitales 
+Dpu 
+Daucus pusillus 
+AID21730.1 
+— 
+Apiales 
+Egu 
+Elaeis guineensis 
+XP_010931498.1 
+A0A6I9QX79 
+Arecales 
+Hvu 
+Hordeum vulgare 
+G1APU2 
+G1APU3 
+KAE8814771.1 
+Poales 
+Mac 
+Musa acuminata 
+AKI32604.1 
+— 
+Zingiberales 
+Osa 
+Oryza sativa 
+NP_001407555.1 
+Q0JCT1 
+Poales 
+Peq 
+Phalaenopsis equestris 
+XP_020572267.1 
+— 
+Asparagales 
+Pda 
+Phoenix dactylifera 
+XP_008792454.1 
+A0A8B7BNJ8 
+Arecales 
+Ppa 
+Physcomitrium patens 
+XP_024369047.1 
+A9RDR6 
+非被子植物 
+Ppe 
+Prunus persica 
+XP_007219168.2 
+A0A251NSN5 
+Rosales 
+Sof 
+Saccharum officinarum 
+ANC33050.1 
+— 
+Poales 
+Ssy 
+Secale sylvestre 
+AUN88454.1 
+AUN88469.1 
+— 
+Poales 
+Stu 
+Solanum tuberosum 
+XP_006339687.1 
+A0A513RB38 
+Solanales 
+Sbi 
+Sorghum bicolor 
+XP_002441290.1 
+A0A1B6QLV9 
+Poales 
+Tae 
+Triticum aestivum 
+AEH95350.1 
+P68428 
+Poales 
+Vvi 
+Vitis vinifera 
+XP_010661899.1 
+Q71H73 
+Vitales 
+Zma 
+Zea mays 
+NP_001105520.1 
+P69246 
+Poales 
+Cel 
+Caenorhabditis elegans 
+NP_499128.1 
+P08898 
+动物 
+Dre 
+Danio rerio 
+Q803H4 
+Q4QRF4 
+动物 
+Dme 
+Drosophila melanogaster 
+NP_523730.2 
+C0HL66 
+动物 
+Gga 
+Gallus gallus 
+Q6XXM1 
+P84229 
+动物 
+Hsa 
+Homo sapiens 
+NP_001800.1 
+P68431 
+动物 
+Mmu 
+Mus musculus 
+NP_031707.1 
+P02301 
+动物 
+Xtr 
+Xenopus tropicalis 
+Q28I31 
+Q28D37 
+动物 
+Sce 
+Saccharomyces cerevisiae 
+NP_012875.2 
+P61830 
+真菌 
+Spo 
+Schizosaccharomyces pombe 
+NP_596473.1 
+P09988 
+真菌 
+Pfa 
+Plasmodium falciparum 
+XP_001350068.1 
+C6KSV0 
+囊泡类 
+Tth 
+Tetrahymena thermophila 
+XP_001011273.1 
+P41353 
+囊泡类 
+序列收集及原始计算日期：2026-12-11。全部58 个蛋白分析宿主的清单、RT 标识和原始物种名见01_数据
+/58 种蛋白分析抽样总表.tsv。 
+
+
+《实用生物信息技术》课程论文 
+— 15 — 
+附录B 数据库检索与分析复现 
+序列核验、数据库操作与本地分析入口 
+本附录记录正文所用数据的查找、核验和分析方法。截图来自实际访问的数据库页面，红框
+及编号为后加标注，未标注原图另存。批量序列通过官方接口下载；网页截图用于说明同一
+记录的核验入口。正式统计采用固定的本地数据库，额外的NCBI 网页检索另行报告。 
+B.1 到哪个数据库找什么 
+数据库 
+本次用途 
+需要核对的信息 
+NCBI Protein / 
+RefSeq 
+CENH3、H3 和文献指定蛋
+白 
+按登录号下载GenPept/XML 与FASTA ；核对物种、
+gene/CDS 及版本。标题泛称histone 时不能仅靠标题判定
+CENH3。 
+NCBI Nucleotide / 
+GenBank 
+卫星克隆、BAC、完整TE
+与核酸注释 
+保存原始GenBank/XML。核对单体与克隆是否相同，读取
+repeat_region、CDS 和序列坐标。 
+UniProtKB 
+审核状态、蛋白名称、基因
+别名、同种H3 对照 
+优先reviewed；未审核条目保留状态。FASTA canonical 与
+含异构体集合不同，不能不区分地混用。 
+REXdb 
+/ 
+RepeatExplorer 
+植物LTR 蛋白域、核酸记
+录、谱系与宿主来源 
+本次v4.0；4 个文件须用REXdb ID 关联。DNA 是Git LFS
+大文件，不能把134 字节指针当作FASTA。 
+GyDB 
+跨宿主LTR 元件名称与
+GenBank 号 
+用元件页定位MAGGY、Skippy、MGLR3、MarY1 等参
+照，再从GenBank 下载实际序列。 
+文献补充材料 
+CENH3 登录号、实验背景
+与已知重复实例 
+Kuo 2021 补表支持植物抽样；Cheng 2003 和Sharma 2013 限
+定阳性案例的材料与证据边界。 
+NCBI BLAST 网
+页 / URLAPI 
+公开数据库检索及结果解释 
+本次额外演示301 nt pBs301 查询；服务器实际使用
+core_nt。它与本地REXdb 检索是两套不同搜索范围。 
+NCBI Protein 
+NCBI Nucleotide 
+UniProtKB 
+REXdb 官方说明 
+REXdb 实际文件目录 
+GyDB 元件目录 
+NCBI BLAST URLAPI 参数 
+
+
+《实用生物信息技术》课程论文 
+— 16 — 
+B.2 物种代表性与排除记录 
+组蛋白与RT 分别覆盖36 和28 个宿主物种，按种级名称和异名合并后共58 种；这一并集不
+等于58 种均有CENH3。组蛋白抽样中，23 种被子植物覆盖十字花目、禾本目、茄目、棕榈
+目、姜目、天门冬目、伞形目、蔷薇目、葡萄目和葫芦目。RT 抽样另含裸子植物及石松类，
+扩展了元件比较的宿主范围。 
+本次采用文献和数据库可追溯的代表性抽样，未对真核生物或被子植物各目作均匀取样，也
+未穷尽每种生物的CENH3 副本。莱茵衣藻只纳入可直接核对的CENH3.1；未取得可靠对应
+序列的CENH3.2 未入树。Pyret 和Gmr1 已取得核酸记录，但未通过注释蛋白或RT 域覆盖筛
+选，因此不在45 条RT 建树序列中。 
+范围 
+代表材料 
+本次比较目的 
+禾本科及凤梨科 
+水稻、玉米、大麦、野生黑麦、小麦、高粱、珍珠
+粟、燕麦、甘蔗、菠萝等 
+比较近缘CENH3 与禾本科重复来
+源案例 
+其他被子植物 
+拟南芥、白菜、马铃薯、油棕、海枣、香蕉、洋
+葱、蝴蝶兰、桃、葡萄、黄瓜、南瓜等 
+扩大不同目与单、真双子叶代表
+性 
+非被子植物 
+小立碗藓、莱茵衣藻；RT 另含火炬松、地中海柏、
+江南卷柏 
+提供藻类、苔藓、石松及裸子植
+物参照 
+动物 
+人、小鼠、果蝇、秀丽线虫、斑马鱼、鸡、西部爪
+蟾；RT 另含河豚 
+比较CENH3 及跨宿主LTR 元件 
+真菌及囊泡类 
+酿酒酵母、裂殖酵母、稻瘟菌相关参照、尖孢镰刀
+菌、松茸、疟原虫、四膜虫 
+扩大真核谱系参照，识别深分支
+限制 
+完整抽样文件：01_数据/58 种蛋白分析抽样总表.tsv；01_数据/物种与序列清单.tsv。缺失H3 详见06_核验
+/expanded_missing_controls.json。物种名称原文保留，Brassica campestris合并到Brassica rapa的依据为USDA 
+GRIN 条目7636。 
+
+
+《实用生物信息技术》课程论文 
+— 17 — 
+B.3 NCBI：先确认记录，再下载序列 
+打开NP_563627.1，先核对Arabidopsis thaliana、RefSeq 版本及HTR12/AT1G01370 别名，再
+点击FASTA。这里的蛋白标题是Histone superfamily protein，不能据这一泛称误删已知
+CENH3。 
+本页对应的官方入口 
+ 
+实操截图。红框及编号为后加标注；Word中仅裁去部分外围空白，完整截图及未标注原图保存在04_科研图/数据
+库实操。 
+
+
+《实用生物信息技术》课程论文 
+— 18 — 
+B.4 NCBI：FASTA 中的长度与标识 
+FASTA 首行以“>”开头，后面是178 aa 序列。核酸与蛋白必须分开保存；保存时保留版本号。
+可通过Send to 导出，也可使用官方E-utilities 接口取得同一记录。 
+本页对应的官方入口 
+ 
+实操截图。红框及编号为后加标注；Word中仅裁去部分外围空白，完整截图及未标注原图保存在04_科研图/数据
+库实操。 
+
+
+《实用生物信息技术》课程论文 
+— 19 — 
+B.5 NCBI：克隆不等于单个卫星单体 
+AB088401.1 保存1087 nt 克隆序列，AB088402.1 保存其中的301 nt 片段，完整对应前者783–
+1083 位。GenBank 另将783–1087 位标为305 nt 的repeat_region；三种对象分别保存。301 nt
+是查询片段长度，不能直接解释为阵列中每个重复单位的长度；原研究描述的主要串联部分
+约250 bp。 
+本页对应的官方入口 
+ 
+实操截图。红框及编号为后加标注；Word中仅裁去部分外围空白，完整截图及未标注原图保存在04_科研图/数据
+库实操。 
+
+
+《实用生物信息技术》课程论文 
+— 20 — 
+B.6 UniProt：审核状态与同一蛋白的交叉核验 
+检索P49450，核对CENPA、Homo sapiens 及reviewed (Swiss-Prot)。与本次使用的RefSeq 
+NP_001800.1 比较，两者140 aa 序列完全一致。reviewed 是数据库审核状态，不等同于本次
+重新做了实验。 
+本页对应的官方入口 
+ 
+实操截图。红框及编号为后加标注；Word中仅裁去部分外围空白，完整截图及未标注原图保存在04_科研图/数据
+库实操。 
+
+
+《实用生物信息技术》课程论文 
+— 21 — 
+B.7 UniProt：选择正确的下载格式 
+在Download 中把格式改为FASTA (canonical)，导出条目的代表蛋白序列；若研究目标涉及
+特定异构体，应另核对其标识。本机浏览器下载事件未完成，因此实际通过下方官方FASTA
+接口取得P49450，并与RefSeq 序列交叉核验。 
+本页对应的官方入口 
+ 
+实操截图。红框及编号为后加标注；Word中仅裁去部分外围空白，完整截图及未标注原图保存在04_科研图/数据
+库实操。 
+
+
+《实用生物信息技术》课程论文 
+— 22 — 
+B.8 REXdb：四个文件如何对应 
+蛋白域FASTA 用于BLASTX 及RT 抽样；classification 给出谱系；ALL_DNA 是关联核酸记
+录；info-species-source_taxid 给出宿主、来源及TaxID。四者通过REXdb_ID 连接，不能只下
+载一个文件就解释元件来源。 
+本页对应的官方入口 
+ 
+实操截图。红框及编号为后加标注；Word中仅裁去部分外围空白，完整截图及未标注原图保存在04_科研图/数据
+库实操。 
+
+
+《实用生物信息技术》课程论文 
+— 23 — 
+B.9 REXdb：识别Git LFS 指针 
+本次核酸文件真实大小134,166,009 字节。若只下载到134 字节、内容以version https://git-
+lfs.github.com/spec/v1
+开头，拿到的是指针。真实文件的
+SHA256
+为
+5e605b14df5a7e6de27a4139b7c5604b6f0a2cfa6f17e16584bfeb0042ae62d4；本次核验一致。 
+本页对应的官方入口 
+ 
+实操截图。红框及编号为后加标注；Word中仅裁去部分外围空白，完整截图及未标注原图保存在04_科研图/数据
+库实操。 
+
+
+《实用生物信息技术》课程论文 
+— 24 — 
+B.10 BLAST：真实的数据库查询填写 
+在Nucleotide BLAST 中输入AB088402.1，也可粘贴FASTA。注意选择的是数据库搜索还是
+双序列比较。本次主要统计来自固定本地库；网页额外演示与本地统计分别保留。 
+本页对应的官方入口 
+ 
+实操截图。红框及编号为后加标注；Word中仅裁去部分外围空白，完整截图及未标注原图保存在04_科研图/数据
+库实操。 
+
+
+《实用生物信息技术》课程论文 
+— 25 — 
+B.11 BLAST：参数与检索范围 
+数据库、物种限制和blastn/megablast 策略都会影响结果。本次网页演示最终通过官方
+URLAPI 提交，查询为AB088402.1、PROGRAM=blastn、HITLIST_SIZE=10；请求参数原文
+另存。不能把网页默认数据库和本地18,154 条记录的库视为相同范围。 
+本页对应的官方入口 
+ 
+实操截图。红框及编号为后加标注；Word中仅裁去部分外围空白，完整截图及未标注原图保存在04_科研图/数据
+库实操。 
+
+
+《实用生物信息技术》课程论文 
+— 26 — 
+B.12 BLAST：读取真实的官方结果 
+本次额外网页检索的RID 为HRZ5BZJV014，服务器返回数据库core_nt，保留10 个目标记
+录。AB088402 自身为301/301 位点一致；AB088401 的对应区段为783–1083 位。这些结果用
+于核对片段身份和坐标，未作为独立的LTR 来源证据。RID 会过期，原始XML2 响应及解析
+结果已离线保存；本表不并入正文的本地库统计。 
+本页对应的官方入口 
+ 
+实操截图。红框及编号为后加标注；Word中仅裁去部分外围空白，完整截图及未标注原图保存在04_科研图/数据
+库实操。 
+目标登录号 
+一致位点／列数 
+一致度 
+查询范围 
+E 值 
+AB088402 
+301/301 
+100.00% 
+1–301 
+2.66e-153 
+AB088401 
+301/301 
+100.00% 
+1–301 
+2.66e-153 
+AB099947 
+269/300 
+89.67% 
+6–293 
+2.05e-110 
+MK790179 
+252/288 
+87.50% 
+6–293 
+3.47e-101 
+MK790178 
+268/329 
+81.46% 
+6–292 
+1.14e-94 
+HF541873 
+245/301 
+81.40% 
+1–301 
+6.71e-85 
+FN564437 
+247/304 
+81.25% 
+1–301 
+8.18e-84 
+HF541872 
+243/301 
+80.73% 
+1–301 
+7.66e-78 
+HF541870 
+237/295 
+80.34% 
+7–301 
+1.38e-74 
+FN564428 
+155/168 
+92.26% 
+134–301 
+3.48e-63 
+官方XML2 响应的10 个目标记录，每个目标列出首个HSP；仅为额外网页演示，不并入本地REXdb 统计。 
+
+
+《实用生物信息技术》课程论文 
+— 27 — 
+B.13 本地分析如何复现 
+原始分析在本机WSL Ubuntu 中以CPU 运行。主要软件为BLAST+ 2.12.0、MAFFT 7.505、
+trimAl 1.5.1、IQ-TREE 2.4.0、TRF 4.10.0-rc.2 及EMBOSS。序列、脚本、命令记录和结果分
+目录保存；03_分析/logs/commands.jsonl记录实际命令、耗时、退出码及标准错误。复现时应
+使用相同输入和数据库版本，再核对附录C 的关键数值。 
+阶段 
+实际入口 
+主要产物 
+收集 
+01_collect.py
+；
+02_prepare.py
+；
+03_expand_species.py 
+原始XML/JSON/FASTA、蛋白及宿主清单 
+核酸库 
+06_expand_dna.py
+；
+必
+要
+时
+06b_resume_dna.py 
+真实LFS 文件及哈希核验 
+初检／最终
+检索 
+04_analyze.py search；12_full_search.py 
+BLASTN/X/P 原始TSV、正负及复杂度对照 
+建树 
+04_analyze.py 
+trees
+；
+13_domains_and_satellite_tree.py
+；
+16_HFD_sensitivity.py 
+MAFFT、trimAl、3 组主ML 树、1 组敏感性
+ML 树、NJ 重采样树 
+图与文字 
+09_summarize.py
+；
+10_figures.py
+；
+15_satellite_figure.py ；19_build_reports.py ；
+30_revise_course_paper.py 
+统计表、PDF/SVG/PNG、课程报告与本手册 
+B.13.1 复现命令示例 
+wsl -d Ubuntu -- bash -lc "/home/think/miniconda3/envs/bioenv/bin/python /mnt/d/Awang/Course/ABC/Cen/02_代码
+/04_analyze.py search" 
+wsl -d Ubuntu -- bash -lc "/home/think/miniconda3/envs/bioenv/bin/python /mnt/d/Awang/Course/ABC/Cen/02_代码
+/12_full_search.py" 
+wsl -d Ubuntu -- bash -lc "/home/think/miniconda3/envs/bioenv/bin/python /mnt/d/Awang/Course/ABC/Cen/02_代码
+/04_analyze.py trees" 
+下列search 命令重现初检；正文最终核酸结果还须运行12_full_search.py，输出以FINAL_blastn 和FINAL_blastx
+开头。trees 命令生成三组主最大似然分析；HFD 去重敏感性分析与核酸邻接树分别由16_HFD_sensitivity.py 和
+13_domains_and_satellite_tree.py 生成。 
+核对时先检查数据库记录数、输入序列数和比对列数，再比对HSP 坐标及树的支持度。13 个
+生物学查询未检出阈值内的BLASTX 命中，技术阳性可命中RT 保守域。保留物种标签的66
+条主分析与53 条HFD 去重分析分开保存；它们回答的是同一分离关系是否依赖完全重复序
+列，而非重新估计物种数。 
+ 
+
+
+《实用生物信息技术》课程论文 
+— 28 — 
+附录C 完整检索结果与补充系统发生分析 
+表C1 列出13 个生物学查询和1 个单列的技术阳性。目标数按记录ID 去重，不
+按生物学独立来源计数；同一材料的不同查询形式保留各自结果。主结论采用DUST
+开启的检索，关闭过滤的结果用于查看低复杂度的影响。 
+查询 
+目标数 开／关 
+最佳目标 
+HSP 列数／一致度 
+E 值 
+CEN180，178 nt 
+1/1 
+ID34 
+165 / 78.18% 
+2.33e-29 
+CentO 克隆，639 nt 
+0/0 
+— 
+— 
+— 
+CentC，156 nt 
+0/0 
+— 
+— 
+— 
+pBs301 克隆，1087 nt 
+2/25 
+ID12015 
+292 / 80.48% 
+4.09e-74 
+pBs301 注释区，305 nt 
+1/36 
+ID12015 
+292 / 80.48% 
+1.07e-74 
+CRM4TR 候选，1369 nt 
+109/109 
+ID11380 
+642 / 76.79% 
+1.69e-124 
+AB088402，301 nt 
+1/36 
+ID12015 
+288 / 80.21% 
+1.57e-72 
+AB099945，245 nt 
+1/1 
+ID12015 
+255 / 81.57% 
+4.98e-65 
+AB099946，253 nt 
+1/1 
+ID12015 
+257 / 83.66% 
+4.53e-72 
+AB099947，297 nt 
+14/45 
+ID12015 
+298 / 73.83% 
+1.04e-55 
+AB099948，223 nt 
+1/1 
+ID12015 
+259 / 71.81% 
+4.20e-40 
+AB099949，263 nt 
+1/1 
+ID12015 
+261 / 85.06% 
+1.76e-77 
+CentO 共识，157 nt 
+0/0 
+— 
+— 
+— 
+技术RT 阳性，300 nt 
+929/929 
+AY040832.1 
+300 / 100.00% 
+2.47e-152 
+表C1 正式BLASTN 完整摘要。开／关指DUST；技术阳性只检查流程。13 个生物学查询的BLASTX 在SEG 开
+启及关闭时均无阈值内命中。技术阳性BLASTX 达到5000 目标保留上限，故不解释其目标总数。 
+C.1 局部比对与模型诊断 
+305 nt 注释区与CRW 的Water 比对为311 列，242/311 位点一致（77.8%），
+39/311列为缺口（12.5%），得分1051.5；相应BLASTN最佳HSP为292列、80.479%。
+HSP 列数与Water 列数采用不同局部范围和罚分，不能互换。 
+分析 
+序列／保留列 
+模型或距离 
+主要诊断 
+跨真核组蛋白 
+66 / 90 aa 
+LG+G4 
+68 个简约信息位点；参数130；16 条近零内部枝 
+HFD 精确去重 
+53 / 90 aa 
+LG+G4（固定） 
+保留38 个CENH3 代表；CENH3/H3 支持93.3/98 
+跨宿主RT 
+45 / 274 aa 
+LG+G4 
+219 个简约信息位点；缺口30.97% 
+植物CENH3 
+27 / 111 aa 
+Q.insect+I+G4 
+68 个简约信息位点；缺口1.94% 
+小麦族重复及CRW 
+7 / 195 nt 
+p 距离，邻接法 
+初始323列；完整删除缺口；仅一个56.3%内部支
+持支 
+表C2 比对及树推断的关键诊断。四组最大似然分析均保存1000 条UFBoot 重采样树；核酸邻接树采用1000 次
+位点重采样，不与UFBoot 支持混用。 
+
+
+《实用生物信息技术》课程论文 
+— 29 — 
+C.2 未折叠的组蛋白树 
+ 
+图C1 完整66 末端组蛋白最大似然树。与正文图3 使用同一推断结果，仅取消H3 折叠，便于核对全部标签。
+CENH3 与H3 的分离不等于真核物种树，分支长度以每位点替换数计。 
+
+
+《实用生物信息技术》课程论文 
+— 30 — 
+C.3 比对列的保留与变异情况 
+ 
+图C2 全长组蛋白比对的缺口比例与氨基酸信息熵。阴影对应人H3.1 第45–135 位锚定的原始比对第266–369 列；
+该区间再经trimAl 筛为90 列，图中未逐列标记最终保留集合。曲线说明HFD 锚定的依据，不表示自动筛列后即
+可解决深层系统发生关系。 
+图1—4 及图C1—C2 均依据本项目保存的序列、比对和树文件绘制；PDF、SVG
+与300 dpi PNG 位于04_科研图。截图原图另置于该目录的数据库实操子目录。正文
+使用数值与03_分析中的FINAL 检索、analysis_summary.json 及树输出逐项对应，旧
+版文档和分析记录保留。 

@@ -1,0 +1,386 @@
+[
+  {
+    "representative": "Zma_CENH3",
+    "members": [
+      "Zma_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Osa_CENH3",
+    "members": [
+      "Osa_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Ath_CENH3",
+    "members": [
+      "Ath_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Stu_CENH3",
+    "members": [
+      "Stu_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Hsa_CENH3",
+    "members": [
+      "Hsa_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Dme_CENH3",
+    "members": [
+      "Dme_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Spo_CENH3",
+    "members": [
+      "Spo_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Sce_CENH3",
+    "members": [
+      "Sce_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Mmu_CENH3",
+    "members": [
+      "Mmu_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Cel_CENH3",
+    "members": [
+      "Cel_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Pfa_CENH3",
+    "members": [
+      "Pfa_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Tth_CENH3",
+    "members": [
+      "Tth_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Ppa_CENH3",
+    "members": [
+      "Ppa_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Hvu_CENH3a",
+    "members": [
+      "Hvu_CENH3a"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Hvu_CENH3b",
+    "members": [
+      "Hvu_CENH3b"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Cre_CENH3a",
+    "members": [
+      "Cre_CENH3a"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Aco_H3",
+    "members": [
+      "Ath_H3",
+      "Osa_H3",
+      "Ppa_H3",
+      "Aco_H3",
+      "Bra_H3",
+      "Ppe_H3",
+      "Vvi_H3"
+    ],
+    "kind": "H3"
+  },
+  {
+    "representative": "Cmo_H3",
+    "members": [
+      "Zma_H3",
+      "Stu_H3",
+      "Egu_H3",
+      "Csa_H3",
+      "Cmo_H3"
+    ],
+    "kind": "H3"
+  },
+  {
+    "representative": "Cre_H3",
+    "members": [
+      "Cre_H3"
+    ],
+    "kind": "H3"
+  },
+  {
+    "representative": "Hsa_H3",
+    "members": [
+      "Hsa_H3"
+    ],
+    "kind": "H3"
+  },
+  {
+    "representative": "Dme_H3",
+    "members": [
+      "Mmu_H3",
+      "Dme_H3"
+    ],
+    "kind": "H3"
+  },
+  {
+    "representative": "Cel_H3",
+    "members": [
+      "Cel_H3"
+    ],
+    "kind": "H3"
+  },
+  {
+    "representative": "Sce_H3",
+    "members": [
+      "Sce_H3"
+    ],
+    "kind": "H3"
+  },
+  {
+    "representative": "Spo_H3",
+    "members": [
+      "Spo_H3"
+    ],
+    "kind": "H3"
+  },
+  {
+    "representative": "Pfa_H3",
+    "members": [
+      "Pfa_H3"
+    ],
+    "kind": "H3"
+  },
+  {
+    "representative": "Tth_H3",
+    "members": [
+      "Tth_H3"
+    ],
+    "kind": "H3"
+  },
+  {
+    "representative": "Hvu_H3",
+    "members": [
+      "Hvu_H3"
+    ],
+    "kind": "H3"
+  },
+  {
+    "representative": "Sbi_CENH3",
+    "members": [
+      "Sbi_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Sbi_H3",
+    "members": [
+      "Sbi_H3"
+    ],
+    "kind": "H3"
+  },
+  {
+    "representative": "Cam_CENH3",
+    "members": [
+      "Cam_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Asa_CENH3",
+    "members": [
+      "Asa_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Sof_CENH3",
+    "members": [
+      "Sof_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Egu_CENH3",
+    "members": [
+      "Egu_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Pda_CENH3",
+    "members": [
+      "Pda_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Pda_H3",
+    "members": [
+      "Pda_H3"
+    ],
+    "kind": "H3"
+  },
+  {
+    "representative": "Mac_CENH3",
+    "members": [
+      "Mac_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Aco_CENH3",
+    "members": [
+      "Aco_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Ace_CENH3",
+    "members": [
+      "Ace_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Peq_CENH3",
+    "members": [
+      "Peq_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Bra_CENH3",
+    "members": [
+      "Bra_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Dpu_CENH3",
+    "members": [
+      "Dpu_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Ppe_CENH3",
+    "members": [
+      "Ppe_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Vvi_CENH3",
+    "members": [
+      "Vvi_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Csa_CENH3",
+    "members": [
+      "Csa_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Cmo_CENH3",
+    "members": [
+      "Cmo_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Ssy_CENH3a",
+    "members": [
+      "Ssy_CENH3a"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Ssy_CENH3b",
+    "members": [
+      "Ssy_CENH3b"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Tae_CENH3",
+    "members": [
+      "Tae_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Tae_H3",
+    "members": [
+      "Tae_H3"
+    ],
+    "kind": "H3"
+  },
+  {
+    "representative": "Dre_CENH3",
+    "members": [
+      "Dre_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Dre_H3",
+    "members": [
+      "Dre_H3",
+      "Gga_H3",
+      "Xtr_H3"
+    ],
+    "kind": "H3"
+  },
+  {
+    "representative": "Gga_CENH3",
+    "members": [
+      "Gga_CENH3"
+    ],
+    "kind": "CENH3"
+  },
+  {
+    "representative": "Xtr_CENH3",
+    "members": [
+      "Xtr_CENH3"
+    ],
+    "kind": "CENH3"
+  }
+]

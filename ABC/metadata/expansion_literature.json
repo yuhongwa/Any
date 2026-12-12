@@ -1,0 +1,101 @@
+[
+  {
+    "title": "Centromeric DNA sequences in the pathogenic yeast\n                    <i>Candida albicans</i>\n                    are all different and unique",
+    "authorString": "Sanyal Kaustuv, Baum Mary, Carbon John",
+    "pubYear": "2004",
+    "doi": "10.1073/pnas.0404318101",
+    "pmid": null,
+    "pmcid": null,
+    "journalInfo": {
+      "journal": {
+        "title": "Proceedings of the National Academy of Sciences"
+      },
+      "volume": "101",
+      "issue": "31",
+      "page": "11374-11379"
+    },
+    "query_url": "https://api.crossref.org/works/10.1073%2Fpnas.0404318101",
+    "cache": "data/expansion_v2/raw/crossref_pnas.0404318101.json"
+  },
+  {
+    "title": "Centromere dynamics in the primitive red alga <i>Cyanidioschyzon merolae</i>",
+    "authorString": "Maruyama Shinichiro, Kuroiwa Haruko, Miyagishima Shin‐ya, Tanaka Kan, Kuroiwa Tsuneyoshi",
+    "pubYear": "2007",
+    "doi": "10.1111/j.1365-313X.2006.03024.x",
+    "pmid": null,
+    "pmcid": null,
+    "journalInfo": {
+      "journal": {
+        "title": "The Plant Journal"
+      },
+      "volume": "49",
+      "issue": "6",
+      "page": "1122-1129"
+    },
+    "query_url": "https://api.crossref.org/works/10.1111%2Fj.1365-313X.2006.03024.x",
+    "cache": "data/expansion_v2/raw/crossref_j.1365-313X.2006.03024.x.json"
+  },
+  {
+    "title": "Identification of centromere regions in chromosomes of a unicellular red alga, <i>Cyanidioschyzon merolae</i>",
+    "authorString": "Kanesaki Yu, Imamura Sousuke, Matsuzaki Motomichi, Tanaka Kan",
+    "pubYear": "2015",
+    "doi": "10.1016/j.febslet.2015.04.009",
+    "pmid": null,
+    "pmcid": null,
+    "journalInfo": {
+      "journal": {
+        "title": "FEBS Letters"
+      },
+      "volume": "589",
+      "issue": "11",
+      "page": "1219-1224"
+    },
+    "query_url": "https://api.crossref.org/works/10.1016%2Fj.febslet.2015.04.009",
+    "cache": "data/expansion_v2/raw/crossref_j.febslet.2015.04.009.json"
+  },
+  {
+    "title": "Two CENH3 paralogs in the green alga Chlamydomonas reinhardtii have a redundantly essential function and associate with ZeppL-LINE1 elements.",
+    "authorString": "Liu D, Wang M, Gent JI, Sun P, Dawe RK, Umen J.",
+    "pubYear": "2025",
+    "doi": "10.1111/tpj.70153",
+    "pmid": "40289909",
+    "pmcid": null,
+    "journalInfo": {
+      "issue": "2",
+      "volume": "122",
+      "journalIssueId": 3932080,
+      "dateOfPublication": "2025 Apr",
+      "monthOfPublication": 4,
+      "yearOfPublication": 2025,
+      "journal": {
+        "medlineAbbreviation": "Plant J",
+        "title": "The Plant journal : for cell and molecular biology",
+        "essn": "1365-313X",
+        "issn": "0960-7412",
+        "nlmid": "9207397",
+        "isoabbreviation": "Plant J"
+      },
+      "printPublicationDate": "2025-04-01"
+    },
+    "query_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1111%2Ftpj.70153&format=json&resultType=core",
+    "cache": "data\\expansion_v2\\raw\\literature_tpj.70153.json"
+  },
+  {
+    "title": "2024 taxonomy update for the family Retroviridae",
+    "authorString": "Mayer Jens, Blanco-Melo Daniel, Coffin John M., Gifford Robert J., Johnson Welkin E., Lindemann Dirk, Peeters Martine, Sato Kei, Stoye Jonathan, Tachedjian Gilda, Hatziioannou Theodora",
+    "pubYear": "2025",
+    "doi": "10.1007/s00705-025-06353-y",
+    "pmid": null,
+    "pmcid": null,
+    "journalInfo": {
+      "journal": {
+        "title": "Archives of Virology"
+      },
+      "volume": "170",
+      "issue": "8",
+      "page": null
+    },
+    "query_url": "https://api.crossref.org/works/10.1007%2Fs00705-025-06353-y",
+    "cache": "data/expansion_v2/raw/crossref_s00705-025-06353-y.json"
+  }
+]

@@ -1,0 +1,232 @@
+NIH Websites Are Changing
+Get the Latest Updates and FAQs on the transition
+Per Executive Order 14434, federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition.
+ 
+
+An official website of the United States government
+
+ Here's how you know 
+Skip to main page content
+Log in
+Access keys
+NCBI Homepage
+MyNCBI Homepage
+Main Content
+Main Navigation
+BLAST ® » blastn suite » results for RID-HRZ5BZJV014
+Home Recent Results Saved Strategies Help
+ Edit Search Save Search Search Summary
+ How to read this report?  BLAST Help Videos Back to Traditional Results Page
+Your search is limited to records
+
+Job Title
+dbj|AB088402.1|
+RID
+HRZ5BZJV014 Search expires on 12-12 20:37 pm Download All
+Program
+BLASTN  
+Help
+Citation
+Database
+core_nt See details
+Query ID
+AB088402.1
+Description
+Aegilops speltoides DNA, microsatellite, clone:307-5
+Molecule type
+nucleic acid
+Query Length
+301
+Other reports
+Distance tree of results MSA viewer 
+Help
+Filter Results
+Organism
+only top 20 will appear
+exclude
+Add organism
+Percent Identity
+from
+ 
+Percent Identity
+to 
+E value
+from
+ 
+E value
+to 
+Query Coverage
+from
+ 
+Query Coverage
+to 
+Filter Reset
+Descriptions
+Sequences producing significant alignments 
+Download Manage Columns 
+Show 
+10
+50
+100
+250
+500
+1000
+5000
+10000
+20000
+ 
+Help
+select all
+ 0 sequences selected
+GenBank
+ 
+Graphics
+ 
+Distance tree of results
+  
+MSA Viewer
+Sequences producing significant alignments:
+Select for downloading or viewing reports
+	
+Description
+	
+Scientific Name
+	
+Common Name
+	
+Taxid
+	
+Max Score
+	
+Total Score
+	
+Query Cover
+	
+E value
+	
+Per. Ident
+	
+Acc. Len
+	Accession
+
+Select seq AB088402.1
+	
+Aegilops speltoides DNA, microsatellite, clone:307-5
+	
+Aegilops speltoides
+	
+NA
+	4573	544	544	100%	3e-153	100.00%	301	AB088402.1
+
+Select seq AB088401.1
+	
+Aegilops speltoides DNA, centromeric repeat, clone:307-5, subclone:pBS301
+	
+Aegilops speltoides
+	
+NA
+	4573	544	544	100%	3e-153	100.00%	1087	AB088401.1
+
+Select seq AB099947.1
+	
+Triticum aestivum DNA, centromeric repeat, clone:CS14
+	
+Triticum aestivum
+	
+bread wheat
+	4565	402	402	96%	2e-110	89.67%	297	AB099947.1
+
+Select seq MK790179.1
+	
+Triticum aestivum clone MGG7 retrotransposon CRW, partial sequence
+	
+Triticum aestivum
+	
+bread wheat
+	4565	370	370	96%	3e-101	87.50%	264	MK790179.1
+
+Select seq MK790178.1
+	
+Triticum aestivum clone MGG5 retrotransposon CRW, partial sequence
+	
+Triticum aestivum
+	
+bread wheat
+	4565	349	349	95%	1e-94	81.46%	329	MK790178.1
+
+Select seq HF541873.1
+	
+Triticum aestivum chromosome 3B specific BAC library, BAC clone TaaCsp3BFhA_0111F24
+	
+Triticum aestivum
+	
+bread wheat
+	4565	316	1671	100%	7e-85	81.40%	235976	HF541873.1
+
+Select seq FN564437.1
+	
+Triticum aestivum BAC library, clone TaaCsp3BFhA_0100L17
+	
+Triticum aestivum
+	
+bread wheat
+	4565	313	4656	100%	8e-84	81.25%	268551	FN564437.1
+
+Select seq HF541872.1
+	
+Triticum aestivum chromosome 3B specific BAC library, BAC clone TaaCsp3BFhA_0088N13
+	
+Triticum aestivum
+	
+bread wheat
+	4565	293	2164	100%	8e-78	80.73%	221343	HF541872.1
+
+Select seq HF541870.1
+	
+Triticum aestivum chromosome 3B specific BAC library, BAC clone TaaCsp3BFhA_0033D06
+	
+Triticum aestivum
+	
+bread wheat
+	4565	282	1279	100%	1e-74	80.34%	189969	HF541870.1
+
+Select seq FN564428.1
+	
+Triticum aestivum chromosome 3B-specific BAC library, contig ctg0091b
+	
+Triticum aestivum
+	
+bread wheat
+	4565	245	338	78%	3e-63	92.26%	2776447	FN564428.1
+ 
+Graphic Summary
+ 
+Alignments
+ 
+Taxonomy
+ 
+FOLLOW NCBI
+
+Connect with NLM
+
+  
+
+National Library of Medicine
+8600 Rockville Pike
+Bethesda, MD 20894
+
+Web Policies
+FOIA
+HHS Vulnerability Disclosure
+
+Help
+Accessibility
+Careers
+
+NLM
+NIH
+HHS
+USA.gov
+① 数据库实际命中
+② 查看统计显著性
+真实网页截图｜红框和编号为后加操作标注

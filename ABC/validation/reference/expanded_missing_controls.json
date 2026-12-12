@@ -1,0 +1,47 @@
+[
+  {
+    "species": "Cenchrus americanus",
+    "control": "H3",
+    "reason": "No eligible UniProt entry in bounded query; omitted rather than substituted"
+  },
+  {
+    "species": "Avena sativa",
+    "control": "H3",
+    "reason": "No eligible UniProt entry in bounded query; omitted rather than substituted"
+  },
+  {
+    "species": "Saccharum officinarum",
+    "control": "H3",
+    "reason": "No eligible UniProt entry in bounded query; omitted rather than substituted"
+  },
+  {
+    "species": "Musa acuminata",
+    "control": "H3",
+    "reason": "No eligible UniProt entry in bounded query; omitted rather than substituted"
+  },
+  {
+    "species": "Allium cepa",
+    "control": "H3",
+    "reason": "No eligible UniProt entry in bounded query; omitted rather than substituted"
+  },
+  {
+    "species": "Phalaenopsis equestris",
+    "control": "H3",
+    "reason": "No eligible UniProt entry in bounded query; omitted rather than substituted"
+  },
+  {
+    "species": "Daucus pusillus",
+    "control": "H3",
+    "reason": "No eligible UniProt entry in bounded query; omitted rather than substituted"
+  },
+  {
+    "species": "Secale sylvestre",
+    "control": "H3",
+    "reason": "No eligible UniProt entry in bounded query; omitted rather than substituted"
+  },
+  {
+    "species": "Secale sylvestre",
+    "control": "H3",
+    "reason": "No eligible UniProt entry in bounded query; omitted rather than substituted"
+  }
+]

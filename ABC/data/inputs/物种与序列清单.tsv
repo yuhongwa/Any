@@ -1,0 +1,67 @@
+﻿sequence_id	species	type	source_accession	length_aa	group	source	description
+Zma_CENH3	Zea mays	CENH3	NP_001105520.1	157	Plant	NCBI GenBank/RefSeq	centromeric histone H3 [Zea mays]
+Osa_CENH3	Oryza sativa Japonica Group	CENH3	NP_001407555.1	164	Plant	NCBI GenBank/RefSeq	histone H3-1 isoform 1 [Oryza sativa Japonica Group]
+Ath_CENH3	Arabidopsis thaliana	CENH3	NP_563627.1	178	Plant	NCBI GenBank/RefSeq	Histone superfamily protein [Arabidopsis thaliana]
+Stu_CENH3	Solanum tuberosum	CENH3	XP_006339687.1	147	Plant	NCBI GenBank/RefSeq	histone H3-like centromeric protein HTR12 [Solanum tuberosum]
+Hsa_CENH3	Homo sapiens	CENH3	NP_001800.1	140	Animal	NCBI GenBank/RefSeq	histone H3-like centromeric protein A isoform a [Homo sapiens]
+Dme_CENH3	Drosophila melanogaster	CENH3	NP_523730.2	225	Animal	NCBI GenBank/RefSeq	centromere identifier [Drosophila melanogaster]
+Spo_CENH3	Schizosaccharomyces pombe	CENH3	NP_596473.1	120	Fungi	NCBI GenBank/RefSeq	centromere-specific histone H3 CENP-A [Schizosaccharomyces pombe]
+Sce_CENH3	Saccharomyces cerevisiae S288C	CENH3	NP_012875.2	229	Fungi	NCBI GenBank/RefSeq	centromeric DNA-binding histone H3-like protein CSE4 [Saccharomyces cerevisiae S288C]
+Mmu_CENH3	Mus musculus	CENH3	NP_031707.1	134	Animal	NCBI GenBank/RefSeq	histone H3-like centromeric protein A isoform 1 [Mus musculus]
+Cel_CENH3	Caenorhabditis elegans	CENH3	NP_499128.1	288	Animal	NCBI GenBank/RefSeq	Histone H3-like centromeric protein hcp-3 [Caenorhabditis elegans]
+Pfa_CENH3	Plasmodium falciparum 3D7	CENH3	XP_001350068.1	170	Alveolate	NCBI GenBank/RefSeq	histone H3-like centromeric protein CSE4 [Plasmodium falciparum 3D7]
+Tth_CENH3	Tetrahymena thermophila SB210	CENH3	XP_001011273.1	187	Alveolate	NCBI GenBank/RefSeq	histone H3-like centromeric protein A [Tetrahymena thermophila SB210]
+Ppa_CENH3	Physcomitrium patens	CENH3	XP_024369047.1	128	Plant	NCBI GenBank/RefSeq	histone H3-like centromeric protein CENH3 [Physcomitrium patens]
+Hvu_CENH3a	Hordeum vulgare subsp. vulgare	CENH3	G1APU2	158	Plant	UniProt UniProtKB unreviewed (TrEMBL)	Alpha centromeric histone H3
+Hvu_CENH3b	Hordeum vulgare subsp. vulgare	CENH3	G1APU3	139	Plant	UniProt UniProtKB unreviewed (TrEMBL)	Beta centromeric histone H3
+Cre_CENH3a	Chlamydomonas reinhardtii	CENH3	A8J8Q1	156	Plant	UniProt UniProtKB unreviewed (TrEMBL)	Core Histone H2A/H2B/H3 domain-containing protein
+Ath_H3	Arabidopsis thaliana	H3	P59169	136	Plant	UniProt UniProtKB reviewed (Swiss-Prot)	Histone H3.3
+Osa_H3	Oryza sativa subsp. japonica	H3	Q0JCT1	136	Plant	UniProt UniProtKB reviewed (Swiss-Prot)	Histone H3.3
+Zma_H3	Zea mays	H3	P69246	136	Plant	UniProt UniProtKB reviewed (Swiss-Prot)	Histone H3.2
+Stu_H3	Solanum tuberosum	H3	A0A513RB38	136	Plant	UniProt UniProtKB unreviewed (TrEMBL)	Histone H3
+Ppa_H3	Physcomitrium patens	H3	A9RDR6	136	Plant	UniProt UniProtKB unreviewed (TrEMBL)	Histone H3
+Cre_H3	Chlamydomonas reinhardtii	H3	P50564	135	Plant	UniProt UniProtKB reviewed (Swiss-Prot)	Histone H3 type 3
+Hsa_H3	Homo sapiens	H3	P68431	136	Animal	UniProt UniProtKB reviewed (Swiss-Prot)	Histone H3.1
+Mmu_H3	Mus musculus	H3	P02301	136	Animal	UniProt UniProtKB reviewed (Swiss-Prot)	Histone H3.3C
+Dme_H3	Drosophila melanogaster	H3	C0HL66	136	Animal	UniProt UniProtKB reviewed (Swiss-Prot)	Histone H3.3A
+Cel_H3	Caenorhabditis elegans	H3	P08898	136	Animal	UniProt UniProtKB reviewed (Swiss-Prot)	Histone H3
+Sce_H3	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	H3	P61830	136	Fungi	UniProt UniProtKB reviewed (Swiss-Prot)	Histone H3
+Spo_H3	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	H3	P09988	136	Fungi	UniProt UniProtKB reviewed (Swiss-Prot)	Histone H3.1/H3.2
+Pfa_H3	Plasmodium falciparum (isolate 3D7)	H3	C6KSV0	136	Alveolate	UniProt UniProtKB unreviewed (TrEMBL)	Histone H3
+Tth_H3	Tetrahymena thermophila (strain SB210)	H3	P41353	136	Alveolate	UniProt UniProtKB reviewed (Swiss-Prot)	Histone H3.3
+Hvu_H3	Hordeum vulgare	H3	KAE8814771.1	136	Plant	NCBI GenBank/RefSeq	histone H3 [Hordeum vulgare]
+Sbi_CENH3	Sorghum bicolor	CENH3	XP_002441290.1	157	Plant	NCBI GenBank/RefSeq	histone H3 [Sorghum bicolor]
+Sbi_H3	Sorghum bicolor	H3	A0A1B6QLV9	139	Plant	UniProt UniProtKB unreviewed (TrEMBL)	Histone H3
+Cam_CENH3	Cenchrus americanus	CENH3	BAP26970.1	163	Plant	NCBI GenBank/RefSeq	centromeric histone H3 isoform a [Cenchrus americanus]
+Asa_CENH3	Avena sativa	CENH3	BAQ19382.1	157	Plant	NCBI GenBank/RefSeq	centromere specific histone H3, partial [Avena sativa]
+Sof_CENH3	Saccharum officinarum	CENH3	ANC33050.1	145	Plant	NCBI GenBank/RefSeq	centromere-specific histone 3, partial [Saccharum officinarum]
+Egu_CENH3	Elaeis guineensis	CENH3	XP_010931498.1	169	Plant	NCBI GenBank/RefSeq	histone H3-like centromeric protein CENH3 isoform X3 [Elaeis guineensis]
+Egu_H3	Elaeis guineensis var. tenera	H3	A0A6I9QX79	136	Plant	UniProt UniProtKB unreviewed (TrEMBL)	Histone H3
+Pda_CENH3	Phoenix dactylifera	CENH3	XP_008792454.1	170	Plant	NCBI GenBank/RefSeq	PREDICTED: histone H3-like isoform X1 [Phoenix dactylifera]
+Pda_H3	Phoenix dactylifera	H3	A0A8B7BNJ8	136	Plant	UniProt UniProtKB unreviewed (TrEMBL)	Histone H3.3-like
+Mac_CENH3	Musa acuminata var. zebrina	CENH3	AKI32604.1	167	Plant	NCBI GenBank/RefSeq	centromere specific histone 3 [Musa acuminata var. zebrina]
+Aco_CENH3	Ananas comosus	CENH3	XP_020113817.1	170	Plant	NCBI GenBank/RefSeq	histone H3-like isoform X1 [Ananas comosus]
+Aco_H3	Ananas comosus	H3	A0A199UYP4	136	Plant	UniProt UniProtKB unreviewed (TrEMBL)	Histone H3
+Ace_CENH3	Allium cepa	CENH3	BAL45432.1	154	Plant	NCBI GenBank/RefSeq	centromere specific histone H3 variant [Allium cepa]
+Peq_CENH3	Phalaenopsis equestris	CENH3	XP_020572267.1	174	Plant	NCBI GenBank/RefSeq	histone H3-like centromeric protein cnp1 isoform X1 [Phalaenopsis equestris]
+Bra_CENH3	Brassica rapa	CENH3	NP_001288957.1	182	Plant	NCBI GenBank/RefSeq	histone H3-like centromeric protein HTR12 [Brassica rapa]
+Bra_H3	Brassica campestris	H3	A0A397YSL9	136	Plant	UniProt UniProtKB unreviewed (TrEMBL)	Histone H3
+Dpu_CENH3	Daucus pusillus	CENH3	AID21730.1	146	Plant	NCBI GenBank/RefSeq	centromeric histone H3, partial [Daucus pusillus]
+Ppe_CENH3	Prunus persica	CENH3	XP_007219168.2	172	Plant	NCBI GenBank/RefSeq	histone H3-like centromeric protein HTR12 [Prunus persica]
+Ppe_H3	Prunus persica	H3	A0A251NSN5	136	Plant	UniProt UniProtKB unreviewed (TrEMBL)	Histone H3
+Vvi_CENH3	Vitis vinifera	CENH3	XP_010661899.1	158	Plant	NCBI GenBank/RefSeq	histone H3-like centromeric protein CENH3 isoform X1 [Vitis vinifera]
+Vvi_H3	Vitis vinifera	H3	Q71H73	136	Plant	UniProt UniProtKB reviewed (Swiss-Prot)	Histone H3.3
+Csa_CENH3	Cucumis sativus	CENH3	XP_011659153.1	154	Plant	NCBI GenBank/RefSeq	histone H3-like centromeric protein HTR12 isoform X2 [Cucumis sativus]
+Csa_H3	Cucumis sativus	H3	A0A0A0KX00	136	Plant	UniProt UniProtKB unreviewed (TrEMBL)	Histone H3
+Cmo_CENH3	Cucurbita moschata	CENH3	XP_022959605.1	154	Plant	NCBI GenBank/RefSeq	histone H3-like centromeric protein HTR12 [Cucurbita moschata]
+Cmo_H3	Cucurbita moschata	H3	A0A6J1ETI9	136	Plant	UniProt UniProtKB unreviewed (TrEMBL)	Histone H3
+Ssy_CENH3a	Secale sylvestre	CENH3	AUN88454.1	166	Plant	NCBI GenBank/RefSeq	alpha centromeric histone H3 [Secale sylvestre]
+Ssy_CENH3b	Secale sylvestre	CENH3	AUN88469.1	151	Plant	NCBI GenBank/RefSeq	beta centromeric histone H3 [Secale sylvestre]
+Tae_CENH3	Triticum aestivum	CENH3	AEH95350.1	166	Plant	NCBI GenBank/RefSeq	centromeric histone 3 [Triticum aestivum]
+Tae_H3	Triticum aestivum	H3	P68428	136	Plant	UniProt UniProtKB reviewed (Swiss-Prot)	Histone H3.2
+Dre_CENH3	Danio rerio	CENH3	Q803H4	145	Animal	UniProt UniProtKB reviewed (Swiss-Prot)	Histone H3-like centromeric protein A
+Dre_H3	Danio rerio	H3	Q4QRF4	136	Animal	UniProt UniProtKB reviewed (Swiss-Prot)	Histone H3.2
+Gga_CENH3	Gallus gallus	CENH3	Q6XXM1	131	Animal	UniProt UniProtKB reviewed (Swiss-Prot)	Histone H3-like centromeric protein A
+Gga_H3	Gallus gallus	H3	P84229	136	Animal	UniProt UniProtKB reviewed (Swiss-Prot)	Histone H3.2
+Xtr_CENH3	Xenopus tropicalis	CENH3	Q28I31	150	Animal	UniProt UniProtKB reviewed (Swiss-Prot)	Histone H3-like centromeric protein A
+Xtr_H3	Xenopus tropicalis	H3	Q28D37	136	Animal	UniProt UniProtKB reviewed (Swiss-Prot)	Histone H3.2

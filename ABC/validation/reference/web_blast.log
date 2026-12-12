@@ -1,0 +1,192 @@
+ALIGN CHECK [
+  {
+    id: 'bl2seq',
+    name: 'BL2SEQ',
+    value: 'on',
+    label: '\n' +
+      '      \n' +
+      '      Align two or more sequences\n' +
+      '       Help\n' +
+      '       \n' +
+      '       \n' +
+      '       Enter one or more queries in the top text b'
+  },
+  {
+    id: 'nt_euk',
+    name: '',
+    value: 'on',
+    label: '\n\nEukaryota nt (nt_euk)\n'
+  },
+  {
+    id: 'nt_prok',
+    name: '',
+    value: 'on',
+    label: '\n\nProkaryota (bacteria and archaea) nt (nt_prok)\n'
+  },
+  {
+    id: 'nt_viruses',
+    name: '',
+    value: 'on',
+    label: '\n\nViruses nt (nt_viruses)\n'
+  },
+  {
+    id: 'nt_others',
+    name: '',
+    value: 'on',
+    label: '\n\nOthers (nt_others)\n'
+  },
+  {
+    id: 'orgExcl',
+    name: 'ORG_EXCLUDE',
+    value: 'on',
+    label: ' \n        exclude'
+  },
+  {
+    id: 'exclModels',
+    name: 'EXCLUDE_MODELS',
+    value: 'on',
+    label: '\n' +
+      '    \n' +
+      'Exclude Models (XM/XP)\n' +
+      '    \n' +
+      '    \n' +
+      '    \n' +
+      '    Exclude Uncultured/environmental sample sequences\n' +
+      '    \n' +
+      '    '
+  },
+  {
+    id: 'exclSeqUncult',
+    name: 'EXCLUDE_SEQ_UNCULT',
+    value: 'on',
+    label: '\n    \n    Exclude Uncultured/environmental sample sequences\n    '
+  },
+  {
+    id: 'seqFromType',
+    name: 'SEQ_FROM_TYPE',
+    value: 'on',
+    label: '\n\nSequences from type material\n'
+  },
+  {
+    id: 'nw1',
+    name: 'NEWWIN',
+    value: 'on',
+    label: '\n' +
+      '      Search\n' +
+      '      \n' +
+      '      using\n' +
+      '      \n' +
+      '        Blastn\n' +
+      '      \n' +
+      '      \n' +
+      '        (Optimize for somewhat similar sequences)\n' +
+      ' '
+  },
+  {
+    id: 'adjparam',
+    name: 'SHORT_QUERY_ADJUST',
+    value: 'on',
+    label: '\n' +
+      '\n' +
+      '\n' +
+      '            \n' +
+      '            Automatically adjust parameters for short input sequences\n' +
+      '            Help\n' +
+      '            \n' +
+      '    '
+  },
+  {
+    id: 'fil_l',
+    name: 'FILTER',
+    value: 'L',
+    label: '\n' +
+      '               ♦Low complexity regions filter non-default value\n' +
+      '               \n' +
+      '               Low complexity regions f'
+  },
+  {
+    id: 'fil_r',
+    name: 'FILTER',
+    value: 'R',
+    label: '\n' +
+      '    ♦Species-specific repeats filter non-default value\n' +
+      '    \n' +
+      '    Species-specific repeats filter for: \n' +
+      '    \n' +
+      '        [Ash'
+  },
+  {
+    id: 'fil_m',
+    name: 'FILTER',
+    value: 'm',
+    label: '\n' +
+      '               ♦Mask for lookup table only non-default value\n' +
+      '               \n' +
+      '               Mask for lookup table only\n'
+  },
+  {
+    id: 'lcm',
+    name: 'LCASE_MASK',
+    value: 'on',
+    label: '\n' +
+      '               ♦Mask lower case letters non-default value\n' +
+      '               \n' +
+      '               Mask lower case letters\n' +
+      '      '
+  },
+  {
+    id: 'nw2',
+    name: 'NEWWIN',
+    value: 'on',
+    label: '\n' +
+      '      Search\n' +
+      '      \n' +
+      '      using\n' +
+      '      \n' +
+      '        Blastn\n' +
+      '      \n' +
+      '      \n' +
+      '        (Optimize for somewhat similar sequences)\n' +
+      ' '
+  }
+]
+locator.fill: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('textarea[name="SUBJECTS"]')
+    - locator resolved to <textarea rows="5" id="subj" cols="80" class="reset" suggesthint="" name="SUBJECTS"></textarea>
+    - fill("AB088401.1")
+  - attempting fill action
+    2 × waiting for element to be visible, enabled and editable
+      - element is not visible
+    - retrying fill action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and editable
+      - element is not visible
+    - retrying fill action
+      - waiting 100ms
+    59 × waiting for element to be visible, enabled and editable
+       - element is not visible
+     - retrying fill action
+       - waiting 500ms
+
+    at D:\Awang\Course\ABC\Cen\02_代码\14_web_blast.js:6:46 {
+  log: [
+    `  - waiting for locator('textarea[name="SUBJECTS"]')`,
+    '    - locator resolved to <textarea rows="5" id="subj" cols="80" class="reset" suggesthint="" name="SUBJECTS"></textarea>',
+    '    - fill("AB088401.1")',
+    '  - attempting fill action',
+    '    2 × waiting for element to be visible, enabled and editable',
+    '      - element is not visible',
+    '    - retrying fill action',
+    '    - waiting 20ms',
+    '    2 × waiting for element to be visible, enabled and editable',
+    '      - element is not visible',
+    '    - retrying fill action',
+    '      - waiting 100ms',
+    '    59 × waiting for element to be visible, enabled and editable',
+    '       - element is not visible',
+    '     - retrying fill action',
+    '       - waiting 500ms'
+  ],
+  name: 'TimeoutError'
+}

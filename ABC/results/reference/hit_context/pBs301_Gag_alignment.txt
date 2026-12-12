@@ -1,0 +1,11 @@
+pBs301 (AB088402.1) frame 1 translated vs CRW_ID59 gag-pol polyprotein (ORF 2140-7254)
+SW BLOSUM62 gap 11/1; score 323; identical 68/100; query aa start 1, Gag aa start 45
+
+pBs301 ITGLEKTFETKLDNRFNELLARLPPPVAPAAPLQQQQQQQQQQQQQQQQ*LPPHRETTLH
+       |   ||||||||||||||||||||||  | |            |||||  || |||| | 
+CRW    IDDMEKTFETKLDNRFNELLARLPPP--PPAASNAPL------QQQQQR-LPTHRETALR
+
+pBs301 RASRVPLQPGQTVGAAVDNSVAPAADGEEDDYAGDYEDEV
+       || | || |||||||||  ||  ||| |||| ||||||||
+CRW    RARRLPLAPGQTVGAAVHTSVVAAADAEEDDFAGDYEDEV
+

@@ -1,0 +1,23 @@
+{
+  "histone_species": 44,
+  "CENH3_species": 41,
+  "histone_sequences": 79,
+  "CENH3_sequences": 43,
+  "H3_sequences": 36,
+  "new_histone_records": 13,
+  "new_CENH3_species": [
+    "Candida albicans (strain SC5314 / ATCC MYA-2876)",
+    "Candida glabrata (strain ATCC 2001 / BCRC 20586 / JCM 3761 / NBRC 0622 / NRRL Y-65 / CBS 138)",
+    "Cyanidioschyzon merolae (strain NIES-3377 / 10D)",
+    "Kluyveromyces lactis (strain ATCC 8585 / CBS 2359 / DSM 70799 / NBRC 1267 / NRRL Y-1140 / WM37)",
+    "Yarrowia lipolytica (strain CLIB 122 / E 150)"
+  ],
+  "RT_sequences": 56,
+  "RT_viral_sequences": 5,
+  "RT_new_algal_sequences": 4,
+  "RT_new_algal_hosts": [
+    "Chlamydomonas reinhardtii",
+    "Volvox carteri"
+  ],
+  "RT_yeast_Ty_sequences": 2
+}

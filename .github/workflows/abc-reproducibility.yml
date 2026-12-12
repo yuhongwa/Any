@@ -1,0 +1,22 @@
+name: ABC frozen evidence checks
+on:
+  push:
+    paths: ['ABC/**', '.github/workflows/abc-reproducibility.yml']
+  pull_request:
+    paths: ['ABC/**', '.github/workflows/abc-reproducibility.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ABC
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - run: python scripts/workflow.py verify
+      - run: python -m unittest discover -s tests -v

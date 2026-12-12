@@ -1,0 +1,59 @@
+﻿normalized_species	original_names	group	angiosperm_order_APG	CENH3_accessions	H3_accessions	RT_domain_ids
+Allium cepa	Allium cepa	Plant	Asparagales	BAL45432.1		
+Ananas comosus	Ananas comosus	Plant	Poales	XP_020113817.1	A0A199UYP4	
+Aquilegia coerulea	Aquilegia coerulea	Plant	Ranunculales			Ty3-RT__REXdb_ID12910;Ty3-RT__REXdb_ID12294;Ty1-RT__REXdb_ID3897
+Arabidopsis lyrata	Arabidopsis lyrata	Plant	Brassicales			Ty3-RT__REXdb_ID9565
+Arabidopsis thaliana	Arabidopsis thaliana	Plant	Brassicales	NP_563627.1	P59169	Ty3-RT__REXdb_ID12003
+Avena sativa	Avena sativa	Plant	Poales	BAQ19382.1		
+Boechera stricta	Boechera stricta	Plant	Brassicales			Ty3-RT__REXdb_ID13484
+Brassica rapa	Brassica campestris; Brassica rapa	Plant	Brassicales	NP_001288957.1	A0A397YSL9	
+Caenorhabditis elegans	Caenorhabditis elegans	Animal		NP_499128.1	P08898	
+Capsella rubella	Capsella rubella	Plant	Brassicales			Ty3-RT__REXdb_ID11734;Ty1-RT__REXdb_ID252
+Cenchrus americanus	Cenchrus americanus	Plant	Poales	BAP26970.1		
+Chlamydomonas reinhardtii	Chlamydomonas reinhardtii	Plant		A8J8Q1	P50564	
+Citrus clementina	Citrus clementina	Plant	Sapindales			Ty3-RT__REXdb_ID12188;Ty3-RT__REXdb_ID6109;Ty3-RT__REXdb_ID9380;Ty1-RT__REXdb_ID166;Ty1-RT__REXdb_ID4069
+Cucumis sativus	Cucumis sativus	Plant	Cucurbitales	XP_011659153.1	A0A0A0KX00	
+Cucurbita moschata	Cucurbita moschata	Plant	Cucurbitales	XP_022959605.1	A0A6J1ETI9	
+Cupressus sempervirens	Cupressus sempervirens	Plant				Ty3-RT__REXdb_ID18091
+Danio rerio	Danio rerio	Animal		Q803H4	Q4QRF4	
+Daucus pusillus	Daucus pusillus	Plant	Apiales	AID21730.1		
+Drosophila melanogaster	Drosophila melanogaster	Animal		NP_523730.2	C0HL66	
+Elaeis guineensis	Elaeis guineensis; Elaeis guineensis var. tenera	Plant	Arecales	XP_010931498.1	A0A6I9QX79	
+Eucalyptus grandis	Eucalyptus grandis	Plant	Myrtales			Ty3-RT__REXdb_ID12277;Ty1-RT__REXdb_ID4106
+Eutrema salsugineum	Eutrema salsugineum	Plant	Brassicales			Ty3-RT__REXdb_ID11597;Ty3-RT__REXdb_ID5924;Ty3-RT__REXdb_ID8770
+Fragaria vesca	Fragaria vesca	Plant	Rosales			Ty3-RT__REXdb_ID12305
+Fugu rubripes	Fugu rubripes	Animal				AF030881_RT
+Fusarium oxysporum	Fusarium oxysporum	Fungi				L34658_RT
+Gallus gallus	Gallus gallus	Animal		Q6XXM1	P84229	
+Gossypium raimondii	Gossypium raimondii	Plant	Malvales			Ty3-RT__REXdb_ID11966
+Homo sapiens	Homo sapiens	Animal		NP_001800.1	P68431	
+Hordeum vulgare	Hordeum vulgare; Hordeum vulgare subsp. vulgare	Plant	Poales	G1APU2;G1APU3	KAE8814771.1	
+Malus domestica	Malus domestica	Plant	Rosales			Ty3-RT__REXdb_ID13663
+Manihot esculenta	Manihot esculenta	Plant	Malpighiales			Ty3-RT__REXdb_ID9701
+Medicago truncatula	Medicago truncatula	Plant	Fabales			Ty3-RT__REXdb_ID12693;Ty3-RT__REXdb_ID13371;Ty1-RT__REXdb_ID4456
+Mimulus guttatus	Mimulus guttatus	Plant	Lamiales			Ty3-RT__REXdb_ID13075
+Mus musculus	Mus musculus	Animal		NP_031707.1	P02301	
+Musa acuminata	Musa acuminata var. zebrina	Plant	Zingiberales	AKI32604.1		
+Oryza sativa	Oryza sativa; Oryza sativa Japonica Group; Oryza sativa subsp. japonica	Plant	Poales	NP_001407555.1	Q0JCT1	Ty3-RT__REXdb_ID12629
+Phalaenopsis equestris	Phalaenopsis equestris	Plant	Asparagales	XP_020572267.1		
+Phoenix dactylifera	Phoenix dactylifera	Plant	Arecales	XP_008792454.1	A0A8B7BNJ8	
+Physcomitrium patens	Physcomitrium patens	Plant		XP_024369047.1	A9RDR6	
+Pinus taeda	Pinus taeda	Plant				Ty3-RT__REXdb_ID11907
+Plasmodium falciparum	Plasmodium falciparum (isolate 3D7); Plasmodium falciparum 3D7	Alveolate		XP_001350068.1	C6KSV0	
+Prunus persica	Prunus persica	Plant	Rosales	XP_007219168.2	A0A251NSN5	
+Pyricularia grisea	Pyricularia grisea	Fungi				L35053_RT;AF314096_RT
+Saccharomyces cerevisiae	Saccharomyces cerevisiae (strain ATCC 204508 / S288c); Saccharomyces cerevisiae S288C	Fungi		NP_012875.2	P61830	
+Saccharum officinarum	Saccharum officinarum	Plant	Poales	ANC33050.1		
+Salix purpurea	Salix purpurea	Plant	Malpighiales			Ty1-RT__REXdb_ID1093
+Schizosaccharomyces pombe	Schizosaccharomyces pombe; Schizosaccharomyces pombe (strain 972 / ATCC 24843)	Fungi		NP_596473.1	P09988	
+Secale sylvestre	Secale sylvestre	Plant	Poales	AUN88454.1;AUN88469.1		
+Selaginella moellendorffii	Selaginella moellendorffii	Plant				Ty3-RT__REXdb_ID12157
+Setaria italica	Setaria italica	Plant	Poales			Ty3-RT__REXdb_ID11416;Ty3-RT__REXdb_ID12409
+Solanum tuberosum	Solanum tuberosum	Plant	Solanales	XP_006339687.1	A0A513RB38	Ty3-RT__REXdb_ID13774;Ty3-RT__REXdb_ID12323
+Sorghum bicolor	Sorghum bicolor	Plant	Poales	XP_002441290.1	A0A1B6QLV9	Ty3-RT__REXdb_ID12982;Ty3-RT__REXdb_ID6536
+Tetrahymena thermophila	Tetrahymena thermophila (strain SB210); Tetrahymena thermophila SB210	Alveolate		XP_001011273.1	P41353	
+Tricholoma matsutake	Tricholoma matsutake	Fungi				AB028236_RT
+Triticum aestivum	Triticum aestivum	Plant	Poales	AEH95350.1	P68428	Ty3-RT__REXdb_ID13298
+Vitis vinifera	Vitis vinifera	Plant	Vitales	XP_010661899.1	Q71H73	Ty3-RT__REXdb_ID6285;Ty1-RT__REXdb_ID1413
+Xenopus tropicalis	Xenopus tropicalis	Animal		Q28I31	Q28D37	
+Zea mays	Zea mays	Plant	Poales	NP_001105520.1	P69246	

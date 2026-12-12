@@ -1,0 +1,7 @@
+# Versions actually used for Word, plotting and document QA on Windows.
+python-docx==1.2.0
+matplotlib==3.11.2
+numpy==2.3.5
+PyMuPDF==1.26.7
+Pillow==13.0.0
+# Bioinformatics scripts separately used WSL Python with biopython==1.88.

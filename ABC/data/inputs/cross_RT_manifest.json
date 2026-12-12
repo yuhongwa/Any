@@ -1,0 +1,62 @@
+[
+  {
+    "id": "AF030881_RT",
+    "sequence": "IRPSSSPLAAGFFFVAKEDGGLRPCIDFRKLNNITVKNKYPLPLMSSTFEPLTHARVFTKLDLRNAYHLVQIRKGDEWKTAFNTHLGHFEYLVMPFGLSNAPAVFQELVNDVLRDMINVFVVVYLDDILIFSRTMEEHHQHVRLVLQRLLENRLFIKAEKCIFHSASVGYLGY",
+    "protein": "AF030881_AAC33526",
+    "start": 306,
+    "end": 478,
+    "bitscore": 198.0,
+    "query": "Galadriel_R12188",
+    "query_coverage": 1.0,
+    "evalue": 4.48e-62,
+    "organism": "Fugu rubripes"
+  },
+  {
+    "id": "L35053_RT",
+    "sequence": "LFVKKQGGGLRFCVDYRALNNITVKDRYPLPLVRETLNNLAGMKFFSKIDIVSAFNNIRIKKGEEYLTAFRTRFGLYESLVMPFGLTGAPATFQRYINDSLREYLDVFCTAYLDDILIYSRTRTEHEEHLKLVLEALRKAGLYANAAKCEFFVTETKFLG",
+    "protein": "L35053_AAA33420",
+    "start": 283,
+    "end": 442,
+    "bitscore": 179.0,
+    "query": "CRM_R11416",
+    "query_coverage": 0.9248554913294798,
+    "evalue": 1.9e-55,
+    "organism": "Pyricularia grisea"
+  },
+  {
+    "id": "AB028236_RT",
+    "sequence": "IRPSKSPMASPFFFVKKKDGSLRPVQDYRRLNNITVKNRYPLPLISELVNQLHGARYFTKLDVRWGYNNVRIKEGDEWKAAFRTNRGLFELLVMFFGLTNSPATFQTMMNDIFHDLILEGVVCIYLDDILIFTRMVEEHRRITRLVLERLRRYKLYLHQDKCEFERTKIEYLG",
+    "protein": "AB028236_BAA78625",
+    "start": 124,
+    "end": 296,
+    "bitscore": 190.0,
+    "query": "Galadriel_R12305",
+    "query_coverage": 0.9942196531791907,
+    "evalue": 2.85e-59,
+    "organism": "Tricholoma matsutake"
+  },
+  {
+    "id": "L34658_RT",
+    "sequence": "IRPSKSSAGFPVMFVPKPNSNKLRLVVDYRQLNEITEKDRTSLPLITELKDRLFGKKWFTALDLKSAYNLIRIKEADEWKTAFRTKYGLFEYLVMPFGLTNAPAVFQRMITNVLREYLDIFVVCYLDDILIFSDTEEEHTEHVHKVLKALQDANMLVEPTKSHFHQSQVTYLGH",
+    "protein": "L34658_AAA88791",
+    "start": 350,
+    "end": 523,
+    "bitscore": 171.0,
+    "query": "Tekay_R12693",
+    "query_coverage": 1.0,
+    "evalue": 1.23e-52,
+    "organism": "Fusarium oxysporum"
+  },
+  {
+    "id": "AF314096_RT",
+    "sequence": "GSTPWAAPILFARKGDGGLRFCVDYRKLNALTKKDVCPLPLIEETLARISKARFFTKIDIRQAFHRIRMNPEHRDYTTFRTRYGTFRYNVLPFGLTNGPATFQKFINEILMEYLDDFCSAYMDDILIWSETEEEHQTHVRQVLERLKKAGLQADIKKCEFHVTETRFLG",
+    "protein": "AF314096_AAK01619",
+    "start": 435,
+    "end": 603,
+    "bitscore": 183.0,
+    "query": "Galadriel_R12157",
+    "query_coverage": 0.976878612716763,
+    "evalue": 7.04e-57,
+    "organism": "Pyricularia grisea"
+  }
+]

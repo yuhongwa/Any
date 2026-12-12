@@ -1,0 +1,2 @@
+RUN makeblastdb -in /mnt/d/Github/Any/ABC/work/replay/data/inputs/histones.faa -dbtype prot -out /mnt/d/Github/Any/ABC/work/replay/results/blast/histones
+RUN blastp -query /mnt/d/Github/Any/ABC/work/replay/data/inputs/CENH3_blast_queries.faa -db /mnt/d/Github/Any/ABC/work/replay/results/blast/histones -evalue 1e-5 -seg yes -num_threads 2 -outfmt 6 qseqid sseqid pident length qstart qend sstart send evalue bitscore qlen slen -max_target_seqs 200

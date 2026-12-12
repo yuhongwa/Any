@@ -1,0 +1,6 @@
+{
+  "records": 153,
+  "records_with_bioproject": 19,
+  "project_id_policy": "Only IDs actually present in cached source records are populated; no project IDs are inferred",
+  "REXdb_commit": "ffa319b8471070c633bec500700e4ead7be0232f"
+}

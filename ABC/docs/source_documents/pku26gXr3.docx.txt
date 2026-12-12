@@ -1,0 +1,122 @@
+《实用生物信息技术》个人总结报告
+植物着丝粒卫星 DNA 的 LTR 反转录转座子来源：
+基于序列比对、相似性搜索与跨真核系统发生的分析
+姓名：【　　】　学号：【　　】　分组：【pku26gX】　　2026 年 12 月
+一、研究背景
+着丝粒是染色体上组装动粒、牵引姐妹染色单体分离的区域。它的功能在真核生物中高度保守，承载它的 DNA 却变化极快：拟南芥着丝粒由约 178 bp 的 CEN180 卫星阵列构成，水稻和玉米分别以 155 bp 的 CentO 与 156 bp 的 CentC 为主，近缘物种之间的着丝粒卫星往往无法比对。决定着丝粒位置的是表观标记——组蛋白 H3 变体 CENH3（动物中称 CENP-A）取代常规 H3 组装成着丝粒核小体，DNA 序列本身并不直接编码着丝粒身份。
+植物着丝粒除卫星外还富集 Ty3/gypsy 类 LTR 反转录转座子，其中 CRM（Centromeric Retrotransposon of Maize）谱系在禾本科等类群中特异性地插入着丝粒。CRM 属于 chromovirus 支系，其整合酶 C 端带有染色质结构域（chromodomain），被认为负责把元件引导到特定染色质。chromovirus 广泛分布于植物、真菌和部分脊椎动物，这为把植物着丝粒 TE 放到全真核背景中比较提供了条件。
+我目前的课题目前涉及到的工作之一是被子植物着丝粒的起源与演化。课题中的一个核心假设是：着丝粒卫星阵列可以从 LTR 反转录转座子内部区段（gag/pol 编码区）取材，经串联扩增形成新的卫星家族。小麦族中已报道过源自 Ty3/gypsy 元件的着丝粒串联重复（Cheng & Murata 2003），禾本科中也发现了来源于 CRM 的串联重复（Sharma et al. 2013）。本报告利用课程所学的三类方法，围绕着丝粒的三个组成要素各提一个问题：
+卫星 DNA（序列比对 + 相似性搜索）：植物着丝粒卫星单体能否在 LTR 反转录转座子中找到同源区段？若能，落在元件的哪个结构域？
+LTR 反转录转座子（相似性搜索 + 系统发生）：植物着丝粒特异的 CRM 在真核生物 chromovirus 中处于什么位置，是植物独有的分支吗？
+组蛋白 CENH3（系统发生）：跨真核生物的 CENH3 是否构成单系？植物内部是否存在谱系特异的 CENH3 复制？
+卫星 DNA 在界与界之间没有可比的同源性，因此卫星分析限定在植物内部；“联合真核生物”的比较通过 CENH3 和 chromovirus 两条蛋白序列线完成。
+二、数据与方法
+2.1 物种与序列选择
+序列分三组收集（表 1）。CENH3 组覆盖真核生物的三个主要类群（泛植物、后鞭毛生物、SAR/囊泡藻类），并收入同物种的常规 H3 作对照，以判断 CENH3 是否在各谱系中独立地从 H3 分化。chromovirus 组以 REXdb 中植物 Ty3/gypsy 各谱系的逆转录酶（RT）结构域为主体，补充 GyDB 收录的真菌和脊椎动物 chromovirus，以非 chromovirus 的 Ty3/gypsy（Athila、Tat）为参照、Ty1/copia 为外群。卫星组选取四个代表性植物着丝粒卫星，其中小麦族重复为文献报道的阳性对照。
+序列组
+物种 / 元件
+序列类型
+数据来源
+CENH3
+拟南芥、水稻、玉米、大麦（αCENH3、βCENH3）、小立碗藓、莱茵衣藻
+CENH3 蛋白 + 同种 H3.3
+UniProt；TAIR；Ensembl Plants；Phytozome
+CENH3
+人、小鼠、果蝇（CID）、秀丽线虫（HCP-3）、酿酒酵母（Cse4）、裂殖酵母（Cnp1）
+CENH3/CENP-A 蛋白 + 同种 H3
+UniProt；FlyBase；WormBase；SGD；PomBase
+CENH3
+恶性疟原虫、嗜热四膜虫
+CENH3 蛋白
+UniProt；PlasmoDB
+Chromovirus
+植物 CRM、Tekay、Reina、Galadriel
+RT 结构域蛋白（及 CHD 结构域）
+REXdb Viridiplantae v3.0（DANTE）
+Chromovirus
+真菌、脊椎动物 chromovirus（如稻瘟菌 MAGGY）
+RT 结构域蛋白
+GyDB；NCBI Protein
+参照 / 外群
+Athila、Tat（Ty3/gypsy 非 chromo）；Ty1/copia
+RT 结构域蛋白
+REXdb
+卫星
+拟南芥 CEN180、水稻 CentO、玉米 CentC、小麦族着丝粒串联重复
+卫星单体核酸序列
+NCBI Nucleotide；Melters et al. 2013 附表；原文献
+卫星（可选）
+课题数据集中 3–5 个已知含元件匹配的卫星家族
+卫星单体共识序列
+课题组数据
+表 1　分析所用物种、序列类型与数据来源
+2.2 序列获取
+CENH3 在 UniProt 中按基因名（CENPA、CENH3、HTR12、CSE4、cnp1、Cid、hcp-3）结合物种名检索，优先使用 Swiss-Prot 审核条目，如人 CENP-A（P49450）、酿酒酵母 Cse4（P36012，YKL049C）、拟南芥 CENH3（AT1G01370）；没有审核条目的物种以人 CENP-A 为查询在该物种蛋白组中 BLASTP 获取，并用反向 BLAST 确认最佳命中回到 CENH3 而非常规 H3。REXdb 直接提供按谱系归类的蛋白结构域序列，下载后提取 RT 结构域。卫星单体从 NCBI Nucleotide 以 “CentO”“CentC”“CEN180” 等关键词检索下载。全部序列以“物种缩写_序列名”统一命名，保存为 FASTA。
+2.3 序列比对
+双序列比对用于卫星与元件的直接比较。将每个卫星单体与课题中邻近着丝粒的 CRM 全长元件做 Smith-Waterman 局部比对（EMBOSS Water，EDNAFULL 矩阵，gap open 10，extend 0.5），记录匹配长度、一致度与在元件上的坐标；同时画点阵图（EMBOSS dotmatcher，窗口 10、阈值 23），直观判断卫星是否对应元件内部的连续区段。另取一段约 5 kb 的卫星阵列做自身点阵图，展示串联重复的周期结构。多序列比对用于建树：蛋白序列用 MAFFT L-INS-i（--localpair --maxiterate 1000），再以 trimAl（-automated1）去除比对不可靠的列。CENH3 的 N 端尾部长度和序列在谱系间几乎没有可比性，修剪后只保留组蛋白折叠域（HFD）。
+2.4 数据库相似性搜索
+卫星来源问题采用两级搜索。第一级 BLASTN：用卫星单体搜索植物 TE 核酸库（TREP 与课题 TE 注释库合并建库），参数 -task blastn -evalue 1e-5，得到命中元件与坐标。第二级 BLASTX：把单体翻译后搜索 REXdb 蛋白结构域库，参数 -evalue 1e-3，确定匹配落在 GAG、PROT、RT、RH、INT 还是 CHD 结构域；BLASTX 在蛋白水平比对，对已经分化的古老来源更敏感。CENH3 用人 CENP-A 和拟南芥 CENH3 分别对 Swiss-Prot 做 BLASTP，比较命中列表中 CENH3 与常规 H3 的 E 值和一致度分布。chromovirus 用 CRM 的 CHD 结构域对 NCBI nr 做 BLASTP，统计命中在真核类群中的分布。
+分析
+程序
+查询
+数据库
+关键参数
+卫星来源（核酸）
+BLASTN
+卫星单体
+TREP + 课题 TE 库
+-task blastn, E < 1e-5
+卫星来源（蛋白）
+BLASTX
+卫星单体
+REXdb 结构域
+E < 1e-3
+CENH3 同源检索
+BLASTP
+HsCENP-A、AtCENH3
+Swiss-Prot；各物种蛋白组
+E < 1e-5；反向 BLAST
+CHD 分布
+BLASTP
+CRM CHD 结构域
+NCBI nr
+E < 1e-5，max 500
+表 2　相似性搜索设置
+2.5 系统发生分析
+CENH3 与 chromovirus RT 两个数据集分别用 IQ-TREE 2 构建最大似然树：ModelFinder 按 BIC 自动选择替换模型，超快自展（UFBoot）1000 次与 SH-aLRT 1000 次评估节点支持，以 UFBoot ≥ 95% 且 SH-aLRT ≥ 80% 视为可靠。CENH3 树以常规 H3 作参照，chromovirus 树以 Ty1/copia 定根。建好的树在 iTOL 中按类群着色展示。卫星若在 2.4 中找到元件来源，则把卫星单体与对应元件区段的多个拷贝合并比对、建邻接树，检查卫星单体是否嵌套在元件拷贝之中，借此判断取材方向。
+mafft --localpair --maxiterate 1000 cenh3.faa > cenh3.aln
+trimal -in cenh3.aln -out cenh3.trim -automated1
+iqtree2 -s cenh3.trim -m MFP -B 1000 -alrt 1000 -T AUTO --prefix cenh3
+三、结果
+【使用说明：黄色高亮内容是根据文献给出的预期结果，提交前必须换成你自己跑出的结果；方括号内为待填数值。完成后删除本段。】
+3.1 卫星单体与 LTR 反转录转座子的同源性
+四个代表性卫星中，小麦族着丝粒串联重复在 BLASTN 和 BLASTX 中均命中 Ty3/gypsy 元件，匹配长度【　】bp、一致度【　】%，BLASTX 定位到元件的【　】结构域；拟南芥 CEN180、水稻 CentO 和玉米 CentC 未检出 E < 1e-5 的 TE 命中。点阵图（图 1）中，阳性卫星在元件内部表现为一段连续的斜线，说明卫星单体对应元件的一个完整区段，而非多个短片段拼接而成。课题数据集中挑选的【　】个家族里，【　】个命中元件，且匹配集中在 gag/pol 编码区。
+[图 1　插入：(a) 阳性卫星单体 vs CRM 全长元件点阵图；(b) 卫星阵列自身点阵图]
+图 1　卫星单体与 LTR 反转录转座子的点阵比对
+这一结果把“卫星从元件取材”从个别例子推广到可检验的模式：取材发生在部分谱系，取材区段偏向编码区。CEN180、CentO、CentC 没有检出来源，可能是它们形成时间早、序列已高度分化，也可能来自其他途径，单凭相似性搜索无法区分这两种情况。
+3.2 CRM 在真核生物 chromovirus 中的位置
+RT 结构域比对修剪后保留【　】个位点，ModelFinder 选择【　】模型。最大似然树（图 2）中，植物、真菌和脊椎动物的 chromovirus 共同构成一个支持度较高的分支（UFBoot【　】%），与 Athila、Tat 等非 chromovirus 的 Ty3/gypsy 分开；在植物内部，CRM、Tekay、Reina、Galadriel 各自单系，CRM 形成植物特有的分支。CHD 结构域的 BLASTP 命中【　】条，分布于【　】个真核门类。
+[图 2　插入：chromovirus RT 结构域最大似然树（iTOL，按植物/真菌/动物着色，标出 CRM 分支）]
+图 2　真核生物 chromovirus RT 结构域系统发生树
+chromodomain 引导整合的能力在真核生物中由来已久，而 CRM 偏好着丝粒是植物谱系内部获得的特性。这意味着植物着丝粒中的 TE 是本地演化出来的“定向插入者”，它们持续向着丝粒输送序列，也就为卫星从元件取材提供了原料。
+3.3 CENH3 的跨真核演化
+HFD 比对显示，CENH3 与常规 H3 的 α1、α2、α3 螺旋可以对齐，CENH3 的 loop 1 普遍比 H3 长【　】个氨基酸。BLASTP 中，人 CENP-A 对 Swiss-Prot 的命中里，各物种 CENH3 与常规 H3 的 E 值相互交错，仅凭 E 值无法区分两者，因此需要反向 BLAST 和建树来确认直系关系。最大似然树（图 3）中，常规 H3 聚为一个短枝分支，各谱系 CENH3 枝长明显更长，界之间的 CENH3 关系支持度较低（UFBoot <【　】%）；大麦 αCENH3 与 βCENH3 先相互聚在一起，说明二者来自禾本科内部的复制。
+[图 3　插入：CENH3 + H3 最大似然树（HFD 区段），标出大麦 α/βCENH3]
+图 3　真核生物 CENH3 与常规 H3 系统发生树
+CENH3 的长枝与着丝粒 DNA 的快速变化相互对应：着丝粒序列一变，结合它的 CENH3 也在承受选择（Talbert et al. 2004）。蛋白层面的保守功能和 DNA 层面的不断更替由此连接起来。
+四、总结
+三组分析共同指向一个分工明确的着丝粒模型。CENH3 是真核生物共有、古老的表观标记，但它自身随着丝粒 DNA 快速演化；chromovirus 的染色质定向能力起源古老，CRM 在植物中获得了着丝粒偏好；卫星 DNA 则是谱系内部的产物，其中一部分直接从这些着丝粒 TE 的编码区取材。对我的课题来说，这个小课题用独立的公共数据和标准流程验证了“卫星来源于 LTR 反转录转座子内部区段”这一假设的可检验性，并给出了一套可以放大到数百个物种的分析方案。
+这项分析也有明确的局限。物种取样较少，CENH3 树的长枝可能产生长枝吸引；BLAST 对高度分化的古老来源灵敏度有限，检测不到来源不等于没有来源；卫星与元件的同源只能说明二者共享序列，取材方向需要靠系统发生嵌套关系和元件年龄进一步确认。
+通过本课程，我对三类方法的理解是：双序列比对和点阵图回答“两条序列哪里相似”，数据库搜索回答“这条序列在已知世界里像谁”，系统发生分析回答“这些相似是怎样演化来的”。E 值依赖数据库大小、BLASTX 比 BLASTN 更能捕捉远缘同源、比对修剪会直接影响树的拓扑，这几点是我在实际操作中体会最深的。
+参考文献
+Cheng ZJ, Murata M. A centromeric tandem repeat family originating from a part of Ty3/gypsy-retroelement in wheat and its relatives. Genetics, 2003, 164: 665–672.
+Sharma A, Wolfgruber TK, Presting GG. Tandem repeats derived from centromeric retrotransposons. BMC Genomics, 2013, 14: 142.
+Neumann P, Navrátilová A, Koblížková A, et al. Plant centromeric retrotransposons: a structural and cytogenetic perspective. Mobile DNA, 2011, 2: 4.
+Neumann P, Novák P, Hoštáková N, Macas J. Systematic survey of plant LTR-retrotransposons elucidates phylogenetic relationships of their polyprotein domains and provides a reference for element classification. Mobile DNA, 2019, 10: 1.
+Gorinšek B, Gubenšek F, Kordiš D. Evolutionary genomics of chromoviruses in eukaryotes. Molecular Biology and Evolution, 2004, 21: 781–798.
+Malik HS, Henikoff S. Phylogenomics of the nucleosome. Nature Structural Biology, 2003, 10: 882–891.
+Talbert PB, Bryson TD, Henikoff S. Adaptive evolution of centromere proteins in plants and animals. Journal of Biology, 2004, 3: 18.
+Sanei M, Pickering R, Kumke K, et al. Loss of centromeric histone H3 (CENH3) from centromeres precedes uniparental chromosome elimination in interspecific barley hybrids. PNAS, 2011, 108: E498–E505.
+Melters DP, Bradnam KR, Young HA, et al. Comparative analysis of tandem repeats from hundreds of species reveals unique insights into centromere evolution. Genome Biology, 2013, 14: R10.
+Minh BQ, Schmidt HA, Chernomor O, et al. IQ-TREE 2: new models and efficient methods for phylogenetic inference in the genomic era. Molecular Biology and Evolution, 2020, 37: 1530–1534.
+【参考文献卷期页码凭记忆整理，提交前请逐条在 PubMed 核对。】

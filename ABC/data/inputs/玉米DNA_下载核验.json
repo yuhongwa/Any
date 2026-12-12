@@ -1,0 +1,44 @@
+{
+  "records": [
+    {
+      "accession": "AC213669.6",
+      "definition": "Zea mays cultivar B73 chromosome 6 clone CH201-290C8, *** SEQUENCING IN PROGRESS ***, 11 unordered pieces",
+      "organism": "Zea mays",
+      "length_bp": 193242,
+      "sha256": "24480312429b474731993a97daca6d70a0ecc4813c7765ee23541c07700f12f1",
+      "role": "source_BAC_requires_repeat_extraction",
+      "source_url": "https://www.ncbi.nlm.nih.gov/nuccore/AC213669.6"
+    },
+    {
+      "accession": "AC186890.4",
+      "definition": "Zea mays cultivar B73 chromosome 6 clone CH201-466I13, *** SEQUENCING IN PROGRESS ***, 9 unordered pieces",
+      "organism": "Zea mays",
+      "length_bp": 220538,
+      "sha256": "4738476e5150e4445c9eb87ea98816c673e82b42e36957366be3315cf85cf175",
+      "role": "source_BAC_requires_repeat_extraction",
+      "source_url": "https://www.ncbi.nlm.nih.gov/nuccore/AC186890.4"
+    },
+    {
+      "accession": "AY129008.1",
+      "definition": "Zea mays CRM centromeric retrotranposon, complete sequence",
+      "organism": "Zea mays",
+      "length_bp": 7572,
+      "sha256": "a25e343161b0319f09e4b0332b9fe0ab0f54cdd494a7a884883a0ffa0051c70c",
+      "role": "published_repeat_or_retrotransposon_seed",
+      "source_url": "https://www.ncbi.nlm.nih.gov/nuccore/AY129008.1"
+    },
+    {
+      "accession": "AF078922.1",
+      "definition": "Zea mays centromeric repeat CentC-156a, complete sequence",
+      "organism": "Zea mays",
+      "length_bp": 156,
+      "sha256": "37630dc657e875c4ebc87677411950729fe16035945205efa5411fd51a53dd28",
+      "role": "published_repeat_or_retrotransposon_seed",
+      "source_url": "https://www.ncbi.nlm.nih.gov/nuccore/AF078922.1"
+    }
+  ],
+  "monomers_extracted": false,
+  "BLAST_or_phylogeny_run": false,
+  "download_client_date": "2026-12-11",
+  "retrieval_method": "NCBI E-utilities efetch; original XML preserved"
+}

@@ -1,0 +1,95 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "strict_summary_match": false,
+  "blast_tables": [
+    {
+      "file": "FINAL_blastn_dust_yes.tsv",
+      "identical": true
+    },
+    {
+      "file": "FINAL_blastn_dust_no.tsv",
+      "identical": true
+    },
+    {
+      "file": "FINAL_blastx_seg_yes.tsv",
+      "identical": true
+    },
+    {
+      "file": "FINAL_blastx_seg_no.tsv",
+      "identical": true
+    }
+  ],
+  "archived_matrices_identical": {
+    "histones": false,
+    "RT": true,
+    "plant_CENH3": false
+  },
+  "primary_splits": [
+    {
+      "module": "histones",
+      "split": "all_CENH3_split",
+      "stable_within_2_percentage_points": true
+    },
+    {
+      "module": "RT",
+      "split": "CRM_split",
+      "stable_within_2_percentage_points": true
+    }
+  ],
+  "differences": [
+    {
+      "field": "main_summary/histones/Animal_CENH3_split/support",
+      "reference": [
+        90.3,
+        63.0
+      ],
+      "rerun": [
+        89.8,
+        49.0
+      ]
+    },
+    {
+      "field": "main_summary/plant_CENH3/Hordeum_Secale_beta_split/support",
+      "reference": [
+        89.8,
+        83.0
+      ],
+      "rerun": [
+        94.9,
+        91.0
+      ]
+    },
+    {
+      "field": "main_summary/plant_CENH3/alignment_sites",
+      "reference": 111,
+      "rerun": 114
+    },
+    {
+      "field": "main_summary/plant_CENH3/gap_fraction",
+      "reference": 0.019352686019352687,
+      "rerun": 0.0198180636777128
+    },
+    {
+      "field": "main_summary/plant_CENH3/parsimony_informative",
+      "reference": 68,
+      "rerun": 71
+    },
+    {
+      "field": "main_summary/plant_CENH3/variable_sites",
+      "reference": 82,
+      "rerun": 85
+    },
+    {
+      "field": "histones_unique_HFD_summary.json/CENH3_H3_split_support",
+      "reference": [
+        93.3,
+        98.0
+      ],
+      "rerun": [
+        93.3,
+        96.0
+      ]
+    }
+  ],
+  "note": "Full differences retained. MAFFT iterative threads and IQ-TREE bootstrap parallelism may vary; weak deep branches are not stable evidence. This is not a claim of byte-identical phylogenetic results."
+}

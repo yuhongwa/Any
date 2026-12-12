@@ -1,0 +1,154 @@
+sequence_id	accession	bioproject	biosample	status
+Zma_CENH3	NP_001105520.1			not_reported_in_cached_record
+Osa_CENH3	NP_001407555.1			not_reported_in_cached_record
+Ath_CENH3	NP_563627.1	PRJNA116		present_in_cached_record
+Stu_CENH3	XP_006339687.1	PRJNA225997		present_in_cached_record
+Hsa_CENH3	NP_001800.1		SAMEA1965299;SAMEA1968540	not_reported_in_cached_record
+Dme_CENH3	NP_523730.2	PRJNA164		present_in_cached_record
+Spo_CENH3	NP_596473.1	PRJNA127	SAMEA3138176	present_in_cached_record
+Sce_CENH3	NP_012875.2	PRJNA128		present_in_cached_record
+Mmu_CENH3	NP_031707.1			not_reported_in_cached_record
+Cel_CENH3	NP_499128.1	PRJNA158		present_in_cached_record
+Pfa_CENH3	XP_001350068.1	PRJNA148		present_in_cached_record
+Tth_CENH3	XP_001011273.1	PRJNA16792		present_in_cached_record
+Ppa_CENH3	XP_024369047.1	PRJNA1553515		present_in_cached_record
+Hvu_CENH3a	G1APU2			not_reported_in_cached_record
+Hvu_CENH3b	G1APU3			not_reported_in_cached_record
+Cre_CENH3a	A8J8Q1			not_reported_in_cached_record
+Ath_H3	P59169			not_reported_in_cached_record
+Osa_H3	Q0JCT1			not_reported_in_cached_record
+Zma_H3	P69246			not_reported_in_cached_record
+Stu_H3	A0A513RB38			not_reported_in_cached_record
+Ppa_H3	A9RDR6			not_reported_in_cached_record
+Cre_H3	P50564			not_reported_in_cached_record
+Hsa_H3	P68431			not_reported_in_cached_record
+Mmu_H3	P02301			not_reported_in_cached_record
+Dme_H3	C0HL66			not_reported_in_cached_record
+Cel_H3	P08898			not_reported_in_cached_record
+Sce_H3	P61830			not_reported_in_cached_record
+Spo_H3	P09988			not_reported_in_cached_record
+Pfa_H3	C6KSV0			not_reported_in_cached_record
+Tth_H3	P41353			not_reported_in_cached_record
+Hvu_H3	KAE8814771.1	PRJNA487965		present_in_cached_record
+Sbi_CENH3	XP_002441290.1	PRJNA38691		present_in_cached_record
+Sbi_H3	A0A1B6QLV9			not_reported_in_cached_record
+Cam_CENH3	BAP26970.1			not_reported_in_cached_record
+Asa_CENH3	BAQ19382.1			not_reported_in_cached_record
+Sof_CENH3	ANC33050.1			not_reported_in_cached_record
+Egu_CENH3	XP_010931498.1	PRJNA268357		present_in_cached_record
+Egu_H3	A0A6I9QX79			not_reported_in_cached_record
+Pda_CENH3	XP_008792454.1	PRJNA249070		present_in_cached_record
+Pda_H3	A0A8B7BNJ8			not_reported_in_cached_record
+Mac_CENH3	AKI32604.1			not_reported_in_cached_record
+Aco_CENH3	XP_020113817.1	PRJNA371634		present_in_cached_record
+Aco_H3	A0A199UYP4			not_reported_in_cached_record
+Ace_CENH3	BAL45432.1			not_reported_in_cached_record
+Peq_CENH3	XP_020572267.1	PRJNA382149		present_in_cached_record
+Bra_CENH3	NP_001288957.1			not_reported_in_cached_record
+Bra_H3	A0A397YSL9			not_reported_in_cached_record
+Dpu_CENH3	AID21730.1			not_reported_in_cached_record
+Ppe_CENH3	XP_007219168.2	PRJNA241430		present_in_cached_record
+Ppe_H3	A0A251NSN5			not_reported_in_cached_record
+Vvi_CENH3	XP_010661899.1	PRJNA1013121		present_in_cached_record
+Vvi_H3	Q71H73			not_reported_in_cached_record
+Csa_CENH3	XP_011659153.1	PRJNA182750		present_in_cached_record
+Csa_H3	A0A0A0KX00			not_reported_in_cached_record
+Cmo_CENH3	XP_022959605.1	PRJNA418582		present_in_cached_record
+Cmo_H3	A0A6J1ETI9			not_reported_in_cached_record
+Ssy_CENH3a	AUN88454.1			not_reported_in_cached_record
+Ssy_CENH3b	AUN88469.1			not_reported_in_cached_record
+Tae_CENH3	AEH95350.1			not_reported_in_cached_record
+Tae_H3	P68428			not_reported_in_cached_record
+Dre_CENH3	Q803H4			not_reported_in_cached_record
+Dre_H3	Q4QRF4			not_reported_in_cached_record
+Gga_CENH3	Q6XXM1			not_reported_in_cached_record
+Gga_H3	P84229			not_reported_in_cached_record
+Xtr_CENH3	Q28I31			not_reported_in_cached_record
+Xtr_H3	Q28D37			not_reported_in_cached_record
+CRM_R17943	CM053783.1			not_reported_in_cached_record
+CRM_R17954	CM043954.1			not_reported_in_cached_record
+CRM_R17961	CM031233.1			not_reported_in_cached_record
+CRM_R17948	CM035406.1			not_reported_in_cached_record
+CRM_R17967	CM021101.1			not_reported_in_cached_record
+Tekay_R18133	CM043963.1			not_reported_in_cached_record
+Tekay_R18149	CM021102.1			not_reported_in_cached_record
+Tekay_R18142	CM053792.1			not_reported_in_cached_record
+Reina_R18088	CM031240.1			not_reported_in_cached_record
+Reina_R18087	CM053786.1			not_reported_in_cached_record
+Reina_R18101	CM055096.1			not_reported_in_cached_record
+Galadriel_R17977	CM055107.1			not_reported_in_cached_record
+Galadriel_R17978	CM060731.1			not_reported_in_cached_record
+Galadriel_R17992	OX485805.1			not_reported_in_cached_record
+Athila_R17889	CM043960.1			not_reported_in_cached_record
+Athila_R17892	CM035414.1			not_reported_in_cached_record
+Athila_R17873	OX485807.1			not_reported_in_cached_record
+Ale_R17668	CM021103.1			not_reported_in_cached_record
+SIRE_R17819	CM053788.1			not_reported_in_cached_record
+AY129008.1	AY129008.1			not_reported_in_cached_record
+AY040832.1	AY040832.1			not_reported_in_cached_record
+L35053.1	L35053.1			not_reported_in_cached_record
+L34658.1	L34658.1			not_reported_in_cached_record
+AF030881.1	AF030881.1			not_reported_in_cached_record
+AB062507.1	AB062507.1			not_reported_in_cached_record
+AF314096.1	AF314096.1			not_reported_in_cached_record
+AB028236.1	AB028236.1			not_reported_in_cached_record
+AF104899.1	AF104899.1			not_reported_in_cached_record
+Ath_CEN180_AS1	X04320.1			not_reported_in_cached_record
+Osa_CentO_clone	AF058902.1			not_reported_in_cached_record
+Zma_CentC	AF078922.1			not_reported_in_cached_record
+Aes_pBs301_clone	AB088401.1			not_reported_in_cached_record
+Aes_pBs301_repeat	AB088401.1			not_reported_in_cached_record
+Zma_CRM4TR_candidate	AC213669.6			not_reported_in_cached_record
+Wheat_AB088402	AB088402.1			not_reported_in_cached_record
+Wheat_AB099945	AB099945.1			not_reported_in_cached_record
+Wheat_AB099946	AB099946.1			not_reported_in_cached_record
+Wheat_AB099947	AB099947.1			not_reported_in_cached_record
+Wheat_AB099948	AB099948.1			not_reported_in_cached_record
+Wheat_AB099949	AB099949.1			not_reported_in_cached_record
+Osa_CentO_TRF_consensus	AF058902.1			not_reported_in_cached_record
+Technical_cereba_RT_300nt	AY040832.1			not_reported_in_cached_record
+AF030881_RT	AF030881.1			not_reported_in_cached_record
+L35053_RT	L35053.1			not_reported_in_cached_record
+AB028236_RT	AB028236.1			not_reported_in_cached_record
+L34658_RT	L34658.1			not_reported_in_cached_record
+AF314096_RT	AF314096.1			not_reported_in_cached_record
+CRM_R11597	Ty3-RT__REXdb_ID11597			not_reported_in_REXdb_metadata
+CRM_R11416	Ty3-RT__REXdb_ID11416			not_reported_in_REXdb_metadata
+CRM_R11907	Ty3-RT__REXdb_ID11907			not_reported_in_REXdb_metadata
+CRM_R12003	Ty3-RT__REXdb_ID12003			not_reported_in_REXdb_metadata
+CRM_R11966	Ty3-RT__REXdb_ID11966			not_reported_in_REXdb_metadata
+CRM_R11734	Ty3-RT__REXdb_ID11734			not_reported_in_REXdb_metadata
+Tekay_R12629	Ty3-RT__REXdb_ID12629			not_reported_in_REXdb_metadata
+Tekay_R13075	Ty3-RT__REXdb_ID13075			not_reported_in_REXdb_metadata
+Tekay_R12409	Ty3-RT__REXdb_ID12409			not_reported_in_REXdb_metadata
+Tekay_R12693	Ty3-RT__REXdb_ID12693			not_reported_in_REXdb_metadata
+Tekay_R12910	Ty3-RT__REXdb_ID12910			not_reported_in_REXdb_metadata
+Tekay_R12982	Ty3-RT__REXdb_ID12982			not_reported_in_REXdb_metadata
+Reina_R13663	Ty3-RT__REXdb_ID13663			not_reported_in_REXdb_metadata
+Reina_R13298	Ty3-RT__REXdb_ID13298			not_reported_in_REXdb_metadata
+Reina_R18091	Ty3-RT__REXdb_ID18091			not_reported_in_REXdb_metadata
+Reina_R13484	Ty3-RT__REXdb_ID13484			not_reported_in_REXdb_metadata
+Reina_R13774	Ty3-RT__REXdb_ID13774			not_reported_in_REXdb_metadata
+Reina_R13371	Ty3-RT__REXdb_ID13371			not_reported_in_REXdb_metadata
+Galadriel_R12157	Ty3-RT__REXdb_ID12157			not_reported_in_REXdb_metadata
+Galadriel_R12323	Ty3-RT__REXdb_ID12323			not_reported_in_REXdb_metadata
+Galadriel_R12305	Ty3-RT__REXdb_ID12305			not_reported_in_REXdb_metadata
+Galadriel_R12294	Ty3-RT__REXdb_ID12294			not_reported_in_REXdb_metadata
+Galadriel_R12188	Ty3-RT__REXdb_ID12188			not_reported_in_REXdb_metadata
+Galadriel_R12277	Ty3-RT__REXdb_ID12277			not_reported_in_REXdb_metadata
+Athila_R6536	Ty3-RT__REXdb_ID6536			not_reported_in_REXdb_metadata
+Athila_R6109	Ty3-RT__REXdb_ID6109			not_reported_in_REXdb_metadata
+Athila_R5924	Ty3-RT__REXdb_ID5924			not_reported_in_REXdb_metadata
+Athila_R6285	Ty3-RT__REXdb_ID6285			not_reported_in_REXdb_metadata
+Retand_R9380	Ty3-RT__REXdb_ID9380			not_reported_in_REXdb_metadata
+Retand_R9701	Ty3-RT__REXdb_ID9701			not_reported_in_REXdb_metadata
+Retand_R9565	Ty3-RT__REXdb_ID9565			not_reported_in_REXdb_metadata
+Retand_R8770	Ty3-RT__REXdb_ID8770			not_reported_in_REXdb_metadata
+Ale_R1413	Ty1-RT__REXdb_ID1413			not_reported_in_REXdb_metadata
+Ale_R166	Ty1-RT__REXdb_ID166			not_reported_in_REXdb_metadata
+Ale_R252	Ty1-RT__REXdb_ID252			not_reported_in_REXdb_metadata
+Ale_R1093	Ty1-RT__REXdb_ID1093			not_reported_in_REXdb_metadata
+SIRE_R3897	Ty1-RT__REXdb_ID3897			not_reported_in_REXdb_metadata
+SIRE_R4456	Ty1-RT__REXdb_ID4456			not_reported_in_REXdb_metadata
+SIRE_R4069	Ty1-RT__REXdb_ID4069			not_reported_in_REXdb_metadata
+SIRE_R4106	Ty1-RT__REXdb_ID4106			not_reported_in_REXdb_metadata

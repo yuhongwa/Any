@@ -1,0 +1,97 @@
+{
+  "sampling": {
+    "histone_species": 44,
+    "CENH3_species": 41,
+    "histone_sequences": 79,
+    "CENH3_sequences": 43,
+    "H3_sequences": 36,
+    "new_histone_records": 13,
+    "new_CENH3_species": [
+      "Candida albicans (strain SC5314 / ATCC MYA-2876)",
+      "Candida glabrata (strain ATCC 2001 / BCRC 20586 / JCM 3761 / NBRC 0622 / NRRL Y-65 / CBS 138)",
+      "Cyanidioschyzon merolae (strain NIES-3377 / 10D)",
+      "Kluyveromyces lactis (strain ATCC 8585 / CBS 2359 / DSM 70799 / NBRC 1267 / NRRL Y-1140 / WM37)",
+      "Yarrowia lipolytica (strain CLIB 122 / E 150)"
+    ],
+    "RT_sequences": 56,
+    "RT_viral_sequences": 5,
+    "RT_new_algal_sequences": 4,
+    "RT_new_algal_hosts": [
+      "Chlamydomonas reinhardtii",
+      "Volvox carteri"
+    ],
+    "RT_yeast_Ty_sequences": 2
+  },
+  "analyses": {
+    "histones_expanded": {
+      "sequences": 79,
+      "retained_sites": 89,
+      "model": "Q.insect+G4",
+      "gap_fraction": 0.002702318304650832,
+      "splits": {
+        "CENH3": {
+          "size": 43,
+          "support": [
+            97.5,
+            97.0
+          ],
+          "split_present": true
+        },
+        "Yeast_CENH3": {
+          "size": 6,
+          "support": null,
+          "split_present": false
+        }
+      },
+      "bootstrap_replicates": 1000,
+      "alignment_policy": "MAFFT L-INS-i; --threadit 0; trimAl automated1",
+      "root_policy": "unrooted; display root does not establish evolutionary direction"
+    },
+    "RT_expanded": {
+      "sequences": 56,
+      "retained_sites": 151,
+      "model": "LG+R5",
+      "gap_fraction": 0.03358561967833491,
+      "splits": {
+        "CRM": {
+          "size": 6,
+          "support": [
+            98.1,
+            99.0
+          ],
+          "split_present": true
+        },
+        "Retroviruses": {
+          "size": 5,
+          "support": [
+            99.3,
+            100.0
+          ],
+          "split_present": true
+        }
+      },
+      "bootstrap_replicates": 1000,
+      "alignment_policy": "MAFFT L-INS-i; --threadit 0; trimAl automated1",
+      "root_policy": "unrooted; display root does not establish evolutionary direction"
+    },
+    "RT_cellular": {
+      "sequences": 51,
+      "retained_sites": 221,
+      "model": "LG+G4",
+      "gap_fraction": 0.1911099281341496,
+      "splits": {
+        "CRM": {
+          "size": 6,
+          "support": [
+            94.8,
+            100.0
+          ],
+          "split_present": true
+        }
+      },
+      "bootstrap_replicates": 1000,
+      "alignment_policy": "MAFFT L-INS-i; --threadit 0; trimAl automated1",
+      "root_policy": "unrooted; display root does not establish evolutionary direction"
+    }
+  }
+}

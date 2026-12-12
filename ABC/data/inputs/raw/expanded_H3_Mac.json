@@ -1,0 +1,1 @@
+{"results":[],"suggestions":[{"query":"( organism_id:21a6.5 protein_name:\"Histone H3\" length:[130 TO 140] ) ( -protein_name:centromeric active:true )","hits":8366},{"query":"( organism_id:2146hw protein_name:\"Histone H3\" length:[130 TO 140] ) ( -protein_name:centromeric active:true )","hits":8366}]}

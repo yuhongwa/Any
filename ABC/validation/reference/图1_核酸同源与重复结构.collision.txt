@@ -1,0 +1,10 @@
+Nature Figure Rendered Collision Audit
+pdf: D:\Awang\Course\ABC\Cen\04_科研图\图1_核酸同源与重复结构.pdf
+pages: 1
+visible text boxes: 67
+stroke paths: 16115
+
+
+summary: 0 fail, 0 warn, 0 contained fill overlays, 0 contained image overlays
+verdict: PASS
+note: contained overlays can be intentional; WARN findings need final-size visual review

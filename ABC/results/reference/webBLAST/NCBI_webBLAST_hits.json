@@ -1,0 +1,122 @@
+[
+  {
+    "accession": "AB088402",
+    "title": "Aegilops speltoides DNA, microsatellite, clone:307-5",
+    "bit-score": "544.1",
+    "evalue": "2.66348e-153",
+    "identity": "301",
+    "align-len": "301",
+    "query-from": "1",
+    "query-to": "301",
+    "hit-from": "1",
+    "hit-to": "301"
+  },
+  {
+    "accession": "AB088401",
+    "title": "Aegilops speltoides DNA, centromeric repeat, clone:307-5, subclone:pBS301",
+    "bit-score": "544.1",
+    "evalue": "2.66348e-153",
+    "identity": "301",
+    "align-len": "301",
+    "query-from": "1",
+    "query-to": "301",
+    "hit-from": "783",
+    "hit-to": "1083"
+  },
+  {
+    "accession": "AB099947",
+    "title": "Triticum aestivum DNA, centromeric repeat, clone:CS14",
+    "bit-score": "402.536",
+    "evalue": "2.0513e-110",
+    "identity": "269",
+    "align-len": "300",
+    "query-from": "6",
+    "query-to": "293",
+    "hit-from": "1",
+    "hit-to": "297"
+  },
+  {
+    "accession": "MK790179",
+    "title": "Triticum aestivum clone MGG7 retrotransposon CRW, partial sequence",
+    "bit-score": "370.977",
+    "evalue": "3.47366e-101",
+    "identity": "252",
+    "align-len": "288",
+    "query-from": "6",
+    "query-to": "293",
+    "hit-from": "1",
+    "hit-to": "264"
+  },
+  {
+    "accession": "MK790178",
+    "title": "Triticum aestivum clone MGG5 retrotransposon CRW, partial sequence",
+    "bit-score": "349.336",
+    "evalue": "1.13555e-94",
+    "identity": "268",
+    "align-len": "329",
+    "query-from": "6",
+    "query-to": "292",
+    "hit-from": "1",
+    "hit-to": "329"
+  },
+  {
+    "accession": "HF541873",
+    "title": "Triticum aestivum chromosome 3B specific BAC library, BAC clone TaaCsp3BFhA_0111F24",
+    "bit-score": "316.876",
+    "evalue": "6.71167e-85",
+    "identity": "245",
+    "align-len": "301",
+    "query-from": "1",
+    "query-to": "301",
+    "hit-from": "75385",
+    "hit-to": "75652"
+  },
+  {
+    "accession": "FN564437",
+    "title": "Triticum aestivum BAC library, clone TaaCsp3BFhA_0100L17",
+    "bit-score": "313.269",
+    "evalue": "8.17649e-84",
+    "identity": "247",
+    "align-len": "304",
+    "query-from": "1",
+    "query-to": "301",
+    "hit-from": "101057",
+    "hit-to": "101330"
+  },
+  {
+    "accession": "HF541872",
+    "title": "Triticum aestivum chromosome 3B specific BAC library, BAC clone TaaCsp3BFhA_0088N13",
+    "bit-score": "293.432",
+    "evalue": "7.65801e-78",
+    "identity": "243",
+    "align-len": "301",
+    "query-from": "1",
+    "query-to": "301",
+    "hit-from": "92305",
+    "hit-to": "92032"
+  },
+  {
+    "accession": "HF541870",
+    "title": "Triticum aestivum chromosome 3B specific BAC library, BAC clone TaaCsp3BFhA_0033D06",
+    "bit-score": "282.612",
+    "evalue": "1.3846e-74",
+    "identity": "237",
+    "align-len": "295",
+    "query-from": "7",
+    "query-to": "301",
+    "hit-from": "114043",
+    "hit-to": "113776"
+  },
+  {
+    "accession": "FN564428",
+    "title": "Triticum aestivum chromosome 3B-specific BAC library, contig ctg0091b",
+    "bit-score": "245.643",
+    "evalue": "3.4798e-63",
+    "identity": "155",
+    "align-len": "168",
+    "query-from": "134",
+    "query-to": "301",
+    "hit-from": "1200064",
+    "hit-to": "1199897"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "original_sequences": 66,
+  "unique_sequences": 53,
+  "CENH3_representatives": 38,
+  "alignment_sites": 90,
+  "model": "LG+G4",
+  "CENH3_H3_split_support": [
+    93.3,
+    98.0
+  ]
+}

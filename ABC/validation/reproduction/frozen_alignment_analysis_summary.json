@@ -1,0 +1,170 @@
+{
+  "histone_sequences": 66,
+  "histone_species": 36,
+  "histone_types": {
+    "CENH3": 38,
+    "H3": 28
+  },
+  "species_groups": {
+    "Animal": 7,
+    "Plant": 25,
+    "Fungi": 2,
+    "Alveolate": 2
+  },
+  "histones": {
+    "tips": 66,
+    "alignment_sites": 90,
+    "variable_sites": 82,
+    "parsimony_informative": 68,
+    "gap_fraction": 0.0031986531986531986,
+    "model": "LG+G4",
+    "all_CENH3_split": {
+      "split_present": true,
+      "support": [
+        93.3,
+        97.0
+      ],
+      "size": 38
+    },
+    "all_H3_split": {
+      "split_present": true,
+      "support": [
+        93.3,
+        97.0
+      ],
+      "size": 28
+    },
+    "Plant_CENH3_split": {
+      "split_present": false,
+      "support": null,
+      "size": 27
+    },
+    "Animal_CENH3_split": {
+      "split_present": true,
+      "support": [
+        90.3,
+        55.0
+      ],
+      "size": 7
+    },
+    "Fungi_CENH3_split": {
+      "split_present": false,
+      "support": null,
+      "size": 2
+    },
+    "Alveolate_CENH3_split": {
+      "split_present": false,
+      "support": null,
+      "size": 2
+    },
+    "display_root": "Root drawn on separating CENH3/H3 edge for display; evolutionary polarity unresolved"
+  },
+  "RT": {
+    "tips": 45,
+    "alignment_sites": 274,
+    "variable_sites": 254,
+    "parsimony_informative": 219,
+    "gap_fraction": 0.3096512570965126,
+    "model": "LG+G4",
+    "CRM_split": {
+      "split_present": true,
+      "support": [
+        99.9,
+        100.0
+      ],
+      "size": 6
+    },
+    "Tekay_split": {
+      "split_present": true,
+      "support": [
+        95.1,
+        97.0
+      ],
+      "size": 6
+    },
+    "Reina_split": {
+      "split_present": true,
+      "support": [
+        98.9,
+        95.0
+      ],
+      "size": 6
+    },
+    "Galadriel_split": {
+      "split_present": true,
+      "support": [
+        96.8,
+        84.0
+      ],
+      "size": 6
+    },
+    "Athila_split": {
+      "split_present": true,
+      "support": [
+        100.0,
+        100.0
+      ],
+      "size": 4
+    },
+    "Retand_split": {
+      "split_present": true,
+      "support": [
+        99.7,
+        100.0
+      ],
+      "size": 4
+    },
+    "Ale_split": {
+      "split_present": true,
+      "support": [
+        82.5,
+        89.0
+      ],
+      "size": 4
+    },
+    "SIRE_split": {
+      "split_present": true,
+      "support": [
+        72.4,
+        87.0
+      ],
+      "size": 4
+    },
+    "copia_split": {
+      "split_present": true,
+      "support": [
+        100.0,
+        100.0
+      ],
+      "size": 8
+    },
+    "display_root": "Ty1/copia reference root"
+  },
+  "plant_CENH3": {
+    "tips": 27,
+    "alignment_sites": 111,
+    "variable_sites": 82,
+    "parsimony_informative": 68,
+    "gap_fraction": 0.019352686019352687,
+    "model": "Q.insect+I+G4",
+    "Hordeum_alpha_beta_split": {
+      "split_present": false,
+      "support": null,
+      "size": 2
+    },
+    "Hordeum_Secale_alpha_split": {
+      "split_present": false,
+      "support": null,
+      "size": 2
+    },
+    "Hordeum_Secale_beta_split": {
+      "split_present": true,
+      "support": [
+        89.8,
+        83.0
+      ],
+      "size": 2
+    },
+    "display_root": "Chlamydomonas reference root (sensitivity analysis)"
+  }
+}

@@ -1,0 +1,30 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.md text eol=lf
+*.tsv text eol=lf
+*.faa text eol=lf
+*.fna text eol=lf
+*.fasta text eol=lf
+*.gz binary
+*.zip binary
+*.png binary
+*.pdf binary
+*.docx binary
+data/** -text
+data/** -whitespace
+results/** -text
+results/** -whitespace
+figures/** -text
+figures/** -whitespace
+reports/** -text
+validation/** -text
+validation/** -whitespace
+metadata/** -text
+metadata/** -whitespace
+docs/source_documents/** -text
+docs/source_documents/** -whitespace
+archive/** -text
+archive/** -whitespace

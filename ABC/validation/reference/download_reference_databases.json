@@ -1,0 +1,26 @@
+[
+  {
+    "file": "01_数据\\Viridiplantae_v4.0.classification",
+    "url": "https://raw.githubusercontent.com/repeatexplorer/rexdb/main/Viridiplantae_v4.0.classification",
+    "bytes": 906425,
+    "sha256": "c385d75e52c4d5456020fe06ce9188f0031a65e05c72871419647cb20c3d89a3"
+  },
+  {
+    "file": "01_数据\\Viridiplantae_v4.0.fasta",
+    "url": "https://raw.githubusercontent.com/repeatexplorer/rexdb/main/Viridiplantae_v4.0.fasta",
+    "bytes": 15535593,
+    "sha256": "7092949ae957a8c8959c5bc4e5e1b1cadddc2d0b3b6042999fc4154f4a946450"
+  },
+  {
+    "file": "01_数据\\Viridiplantae_v4.0_ALL_info-species-source_taxid",
+    "url": "https://raw.githubusercontent.com/repeatexplorer/rexdb/main/Viridiplantae_v4.0_ALL_info-species-source_taxid",
+    "bytes": 2493855,
+    "sha256": "2462adb5001cb098949e1176fce70c1e9235ed8416b3476512288210ea47be89"
+  },
+  {
+    "file": "07_工具\\iqtree-2.4.0-Linux-intel.tar.gz",
+    "url": "https://github.com/iqtree/iqtree2/releases/download/v2.4.0/iqtree-2.4.0-Linux-intel.tar.gz",
+    "bytes": 4766818,
+    "sha256": "49c58e26f192dd5e0045110cee0af151203dfa0bd79fa03d01fcfc3e44ca2f1b"
+  }
+]

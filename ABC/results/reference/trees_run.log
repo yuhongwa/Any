@@ -1,0 +1,11 @@
+RUN makeblastdb -in /mnt/d/Awang/Course/ABC/Cen/01_数据/histones.faa -dbtype prot -out /mnt/d/Awang/Course/ABC/Cen/03_分析/blast/histones
+RUN blastp -query /mnt/d/Awang/Course/ABC/Cen/01_数据/CENH3_blast_queries.faa -db /mnt/d/Awang/Course/ABC/Cen/03_分析/blast/histones -evalue 1e-5 -seg yes -num_threads 2 -outfmt 6 qseqid sseqid pident length qstart qend sstart send evalue bitscore qlen slen -max_target_seqs 200
+RUN mafft --thread 2 --localpair --maxiterate 1000 /mnt/d/Awang/Course/ABC/Cen/01_数据/histones.faa
+RUN /mnt/d/Awang/Course/ABC/Cen/07_工具/trimAl_Linux_x86-64/trimal -in /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/histones.HFD_anchor.faa -out /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/histones.trim.faa -automated1
+RUN /mnt/d/Awang/Course/ABC/Cen/07_工具/iqtree-2.4.0-Linux-intel/bin/iqtree2 -s /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/histones.trim.faa -m MFP -B 1000 --alrt 1000 -bnni -T 2 --seed 20261211 --keep-ident --prefix /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/histones
+RUN mafft --thread 2 --localpair --maxiterate 1000 /mnt/d/Awang/Course/ABC/Cen/01_数据/all_RT.faa
+RUN /mnt/d/Awang/Course/ABC/Cen/07_工具/trimAl_Linux_x86-64/trimal -in /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/RT.mafft.faa -out /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/RT.trim.faa -automated1
+RUN /mnt/d/Awang/Course/ABC/Cen/07_工具/iqtree-2.4.0-Linux-intel/bin/iqtree2 -s /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/RT.trim.faa -m MFP -B 1000 --alrt 1000 -bnni -T 2 --seed 20261211 --keep-ident --prefix /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/RT
+RUN mafft --thread 2 --localpair --maxiterate 1000 /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/plant_CENH3.faa
+RUN /mnt/d/Awang/Course/ABC/Cen/07_工具/trimAl_Linux_x86-64/trimal -in /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/plant_CENH3.mafft.faa -out /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/plant_CENH3.trim.faa -automated1
+RUN /mnt/d/Awang/Course/ABC/Cen/07_工具/iqtree-2.4.0-Linux-intel/bin/iqtree2 -s /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/plant_CENH3.trim.faa -m MFP -B 1000 --alrt 1000 -bnni -T 2 --seed 20261211 --keep-ident --prefix /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/plant_CENH3

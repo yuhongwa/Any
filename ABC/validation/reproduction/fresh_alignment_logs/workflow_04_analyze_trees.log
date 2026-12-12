@@ -1,0 +1,11 @@
+RUN makeblastdb -in /mnt/d/Github/Any/ABC/work/reproduce/data/inputs/histones.faa -dbtype prot -out /mnt/d/Github/Any/ABC/work/reproduce/results/blast/histones
+RUN blastp -query /mnt/d/Github/Any/ABC/work/reproduce/data/inputs/CENH3_blast_queries.faa -db /mnt/d/Github/Any/ABC/work/reproduce/results/blast/histones -evalue 1e-5 -seg yes -num_threads 2 -outfmt 6 qseqid sseqid pident length qstart qend sstart send evalue bitscore qlen slen -max_target_seqs 200
+RUN mafft --thread 2 --localpair --maxiterate 1000 /mnt/d/Github/Any/ABC/work/reproduce/data/inputs/histones.faa
+RUN /mnt/d/Awang/Course/ABC/Cen/07_工具/trimAl_Linux_x86-64/trimal -in /mnt/d/Github/Any/ABC/work/reproduce/results/trees/histones.HFD_anchor.faa -out /mnt/d/Github/Any/ABC/work/reproduce/results/trees/histones.trim.faa -automated1
+RUN /mnt/d/Awang/Course/ABC/Cen/07_工具/iqtree-2.4.0-Linux-intel/bin/iqtree2 -s /mnt/d/Github/Any/ABC/work/reproduce/results/trees/histones.trim.faa -m MFP -B 1000 --alrt 1000 -bnni -T 2 --seed 20261211 --keep-ident --prefix /mnt/d/Github/Any/ABC/work/reproduce/results/trees/histones
+RUN mafft --thread 2 --localpair --maxiterate 1000 /mnt/d/Github/Any/ABC/work/reproduce/data/inputs/all_RT.faa
+RUN /mnt/d/Awang/Course/ABC/Cen/07_工具/trimAl_Linux_x86-64/trimal -in /mnt/d/Github/Any/ABC/work/reproduce/results/trees/RT.mafft.faa -out /mnt/d/Github/Any/ABC/work/reproduce/results/trees/RT.trim.faa -automated1
+RUN /mnt/d/Awang/Course/ABC/Cen/07_工具/iqtree-2.4.0-Linux-intel/bin/iqtree2 -s /mnt/d/Github/Any/ABC/work/reproduce/results/trees/RT.trim.faa -m MFP -B 1000 --alrt 1000 -bnni -T 2 --seed 20261211 --keep-ident --prefix /mnt/d/Github/Any/ABC/work/reproduce/results/trees/RT
+RUN mafft --thread 2 --localpair --maxiterate 1000 /mnt/d/Github/Any/ABC/work/reproduce/results/trees/plant_CENH3.faa
+RUN /mnt/d/Awang/Course/ABC/Cen/07_工具/trimAl_Linux_x86-64/trimal -in /mnt/d/Github/Any/ABC/work/reproduce/results/trees/plant_CENH3.mafft.faa -out /mnt/d/Github/Any/ABC/work/reproduce/results/trees/plant_CENH3.trim.faa -automated1
+RUN /mnt/d/Awang/Course/ABC/Cen/07_工具/iqtree-2.4.0-Linux-intel/bin/iqtree2 -s /mnt/d/Github/Any/ABC/work/reproduce/results/trees/plant_CENH3.trim.faa -m MFP -B 1000 --alrt 1000 -bnni -T 2 --seed 20261211 --keep-ident --prefix /mnt/d/Github/Any/ABC/work/reproduce/results/trees/plant_CENH3

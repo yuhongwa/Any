@@ -1,0 +1,64 @@
+########################################
+# Program: water
+# Rundate: Fri 11 Dec 2026 21:25:18
+# Commandline: water
+#    -asequence /mnt/d/Awang/Course/ABC/Cen/03_分析/domain_mapping/wheat_repeat.fna
+#    -bsequence /mnt/d/Awang/Course/ABC/Cen/03_分析/domain_mapping/CRW_ID59.fna
+#    -gapopen 10
+#    -gapextend .5
+#    -datafile EDNAFULL
+#    -outfile /mnt/d/Awang/Course/ABC/Cen/03_分析/domain_mapping/wheat_CRW_water.txt
+#    -auto
+# Align_format: srspair
+# Report_file: /mnt/d/Awang/Course/ABC/Cen/03_分析/domain_mapping/wheat_CRW_water.txt
+########################################
+
+#=======================================
+#
+# Aligned_sequences: 2
+# 1: Aes_pBs301_repeat
+# 2: CRW_ID59
+# Matrix: EDNAFULL
+# Gap_penalty: 10.0
+# Extend_penalty: 0.5
+#
+# Length: 311
+# Identity:     242/311 (77.8%)
+# Similarity:   242/311 (77.8%)
+# Gaps:          39/311 (12.5%)
+# Score: 1051.5
+# 
+#
+#=======================================
+
+Aes_pBs301_re      1 GATCACTGGCCTTGAGAAGACGTTCGAAACAAAGCTCGATAACAGATTTA     50
+                     |||...||.|.|.||||||||||||||||||||||||||||||||.||||
+CRW_ID59        2271 gatagatgacatggagaagacgttcgaaacaaagctcgataacaggttta   2320
+
+Aes_pBs301_re     51 ATGAACTGCTTGCGCGTCTT------CCACCACCGGTTGCACCTGCCGCA     94
+                     |||||.||||.|||||||||      ||||||||||.||||.||..||||
+CRW_ID59        2321 atgaattgctcgcgcgtcttccaccaccaccaccggctgcatctaacgca   2370
+
+Aes_pBs301_re     95 CCTCTGCAACAACAACAACAACAACAACAACAACAACAACAACAACAACA    144
+                     |||||                                 ||||||||||||
+CRW_ID59        2371 cctct---------------------------------acaacaacaaca   2387
+
+Aes_pBs301_re    145 ACAATGACTACCTCCACATCGCGAAACAACCCTCCACCGAGCGAGCCGTG    194
+                     ||||.||||||||.|||||||.||||||.||||||.|||||||||.|||.
+CRW_ID59        2388 acaacgactacctacacatcgtgaaacagccctccgccgagcgaggcgtc   2437
+
+Aes_pBs301_re    195 TTCCTCTTCAACCTGGCCAAACTGTTGGTGCTGCTGTTGATAATTCTGTG    244
+                     |.||||||..||||||||||||||||||||||||||||.|||.|||||||
+CRW_ID59        2438 tccctcttgcacctggccaaactgttggtgctgctgttcatacttctgtg   2487
+
+Aes_pBs301_re    245 GCTCCTGCTGCTGATGGGGAGGAGGATGATTATGCGGGAGATTACGAGGA    294
+                     |.|.||||||||||||.||||||||||||||.|||.||||||||||||||
+CRW_ID59        2488 gttgctgctgctgatgcggaggaggatgattttgccggagattacgagga   2537
+
+Aes_pBs301_re    295 TGAGGTTGATC    305
+                     |||||||||||
+CRW_ID59        2538 tgaggttgatc   2548
+
+
+#---------------------------------------
+#---------------------------------------

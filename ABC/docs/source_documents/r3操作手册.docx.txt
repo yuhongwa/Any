@@ -1,0 +1,124 @@
+r3 报告操作手册（自用，不提交）
+截止：12/13（周日）22:00，文件名 pku26gXr3.pdf（X 换成组号），邮件主题 GXA（如 G1A），抄送助教。下面的步骤全部可以用网页工具完成，不依赖集群；有集群账号的话命令行版本更快。
+一、时间安排
+时间
+任务
+产出
+12/11 晚
+下载全部序列（第二节），整理成 3 个 FASTA
+cenh3.faa、rt.faa、sat.fna
+12/12 上午
+BLAST 搜索 + 点阵图（第三节 1–3 步）
+BLAST 表格、图 1
+12/12 下午
+MAFFT → trimAl → IQ-TREE 两棵树（第三节 4–5 步）
+两个 .treefile
+12/12 晚
+iTOL 出图，填写结果数值，替换黄色高亮
+图 2、图 3、完整正文
+12/13 白天
+核对参考文献，通读，导出 PDF，发邮件
+pku26gXr3.pdf
+二、序列清单与下载方式
+2.1 CENH3 + 常规 H3（约 25 条）
+物种
+CENH3 名称
+查找方式
+同时下载
+Homo sapiens
+CENP-A
+UniProt P49450（已确认）
+H3.3（H3F3A）
+Mus musculus
+Cenpa
+UniProt 搜 gene:Cenpa organism:mouse
+H3.3
+Saccharomyces cerevisiae
+Cse4
+UniProt P36012 / SGD YKL049C（已确认）
+HHT1
+Schizosaccharomyces pombe
+Cnp1
+PomBase 搜 cnp1
+hht1
+Drosophila melanogaster
+CID
+FlyBase 搜 Cid（CG13329，请核对）
+H3.3A
+Caenorhabditis elegans
+HCP-3
+WormBase 搜 hcp-3
+his-72（H3.3）
+Arabidopsis thaliana
+CENH3/HTR12
+TAIR AT1G01370（已确认）
+HTR5（H3.3）
+Oryza sativa
+OsCENH3
+UniProt/RAP-DB 搜 CENH3 rice
+H3.3
+Zea mays
+ZmCENH3
+UniProt/MaizeGDB 搜 CENH3
+H3.3
+Hordeum vulgare
+αCENH3、βCENH3
+NCBI Protein 搜 “barley alphaCENH3 / betaCENH3”
+H3.3
+Physcomitrium patens
+CENH3
+人 CENP-A 在 Phytozome 中 BLASTP
+—
+Chlamydomonas reinhardtii
+CENH3
+人 CENP-A 在 Phytozome 中 BLASTP
+—
+Plasmodium falciparum
+CenH3
+PlasmoDB / UniProt 搜 CENH3 Plasmodium
+—
+Tetrahymena thermophila
+Cna1
+UniProt 搜 Cna1 Tetrahymena
+—
+规则：凡是不是 Swiss-Prot 审核条目、靠 BLAST 找到的，一定做反向 BLAST（把命中序列 BLASTP 回人蛋白组，最佳命中应为 CENP-A 而不是 H3.3），否则可能把常规 H3 当成 CENH3。
+2.2 Chromovirus RT 结构域（约 40–60 条）
+REXdb：RepeatExplorer 网站 / DANTE 工具页面提供 Viridiplantae v3.0 蛋白结构域库下载。按谱系名筛选 RT 结构域：CRM、Tekay、Reina、Galadriel 各取 8–10 条；Athila、Tat 各取 5 条；Ty1/copia（如 Ale、SIRE）取 3–5 条作外群。
+GyDB（gydb.org）：Chromoviridae 页面下载真菌（如 MAGGY、skippy）和脊椎动物 chromovirus 的 RT 结构域，共 8–10 条。网站打不开时，在 NCBI Protein 搜 “chromovirus reverse transcriptase fungi”。
+课题已有 TE 注释的话，直接从 DANTE 结果里抽 CRM 的 RT 和 CHD 结构域，最省事。
+2.3 卫星单体
+NCBI Nucleotide 搜 “CentO rice”“CentC maize”“Arabidopsis 180 bp centromeric repeat”，各取 1–3 条单体。
+阳性对照：Cheng & Murata 2003（Genetics）原文给出的序列号；Sharma et al. 2013（BMC Genomics）附表中的 CRM 来源串联重复。
+课题数据集：从“含元件匹配”的 23.6% 家族中挑 3–5 个共识序列，再挑 2 个无匹配家族作对照。
+CRM 全长元件：从课题 TE 库或 TREP 取 1–2 条玉米/水稻 CRM，用于点阵图。
+三、分析步骤
+点阵图（图 1）：EBI EMBOSS dotmatcher 网页版，序列 1 = CRM 全长元件，序列 2 = 卫星单体；窗口 10，阈值 23。阵列自身点阵图把同一段 5 kb 阵列同时作为两条输入。截图即可。局部比对用 EMBOSS Water，记录匹配长度、一致度、元件坐标。
+BLASTN：NCBI 网页 BLAST 不能直接用自建库，可用两种办法：①本地/集群 makeblastdb 建 TE 库；②网页 BLAST 的 “Align two or more sequences”，把卫星单体和若干 CRM 元件一起提交。
+BLASTX：单体对 REXdb 蛋白库。本地：makeblastdb -dbtype prot；blastx -query sat.fna -db rexdb -evalue 1e-3 -outfmt 6。命中的 subject 名带结构域标签（GAG/PROT/RT/RH/INT/CHD），统计即可。
+BLASTP（CENH3）：NCBI BLASTP，查询 P49450，数据库 UniProtKB/Swiss-Prot，下载命中表；看 CENH3 与 H3 的 E 值是否交错，写进 3.3。
+多序列比对：EBI MAFFT 网页版，策略选 L-INS-i；下载比对后用 trimAl（命令行或 Phylemon 网页）-automated1。CENH3 比对在 Jalview 中打开，把 HFD 之前的 N 端尾部手动删掉。
+建树：IQ-TREE 网页服务器（iqtree.cibiv.univie.ac.at），Model 选 Auto，勾选 Ultrafast bootstrap 1000 和 SH-aLRT 1000。约 25–60 条蛋白序列几分钟即可跑完。
+出图：.treefile 上传 iTOL；CENH3 树按界着色、H3 用灰色；chromovirus 树以 Ty1/copia 定根，按植物/真菌/动物着色，标出 CRM 分支。导出 PNG（300 dpi）插入 Word 的图框位置。
+四、结果判读：跑出来和预期不一样怎么改
+位置
+预期（文献）
+如果结果不同
+3.1 CEN180/CentO/CentC
+无 TE 命中
+若有命中：如实写，并检查是否只是短片段或低复杂度区（加 -dust yes 重跑）
+3.1 小麦族阳性对照
+命中 Ty3/gypsy
+若无命中：多半是序列取错或 E 值太严，放宽到 1e-3 再试；仍无则检查原文序列号
+3.2 chromovirus 单系
+植物+真菌+动物合为一支
+若不单系：如实写“支持度不足以确定”，讨论 RT 位点少的影响
+3.2 CRM 单系
+植物特有单系
+这是 REXdb 的分类基础，基本不会错；若错，先查是否混入了错误标签的序列
+3.3 CENH3 关系
+界间支持度低、枝长
+若 CENH3 合为一个高支持分支：改写为“支持 CENH3 单一起源”，引用 Malik & Henikoff 2003 讨论
+3.3 大麦 α/β
+二者先聚
+若不先聚：检查是否下载成了别的禾本科 CENH3
+再次提醒：正文黄色高亮是按文献写的预期结果，不是你跑出来的数据。提交前每一处都必须换成实测结果，并删除红色说明文字；不替换就提交属于编造数据。参考文献是我凭记忆整理的，卷期页码请逐条在 PubMed 核对。

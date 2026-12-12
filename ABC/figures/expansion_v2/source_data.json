@@ -1,0 +1,1059 @@
+[
+  {
+    "figure": "histones_expanded",
+    "tip": "H3_controls",
+    "label": "H3 controls (36 sequences; collapsed)",
+    "display_y": 0,
+    "display_depth": 0
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Cal_CENH3",
+    "label": "* Candida albicans CENH3 Q59LN9",
+    "display_y": 1,
+    "display_depth": 0.3215494577
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Cel_CENH3",
+    "label": "Caenorhabditis elegans CENH3 NP_499128.1",
+    "display_y": 2,
+    "display_depth": 1.1046032391
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Spo_CENH3",
+    "label": "Schizosaccharomyces pombe CENH3 NP_596473.1",
+    "display_y": 3,
+    "display_depth": 0.4892340129
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Yli_CENH3",
+    "label": "* Yarrowia lipolytica CENH3 Q6CER9",
+    "display_y": 4,
+    "display_depth": 0.5875266655
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Cgl_CENH3",
+    "label": "* Candida glabrata CENH3 Q874J6",
+    "display_y": 5,
+    "display_depth": 0.7717453269
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Kla_CENH3",
+    "label": "* Kluyveromyces lactis CENH3 Q6CTI2",
+    "display_y": 6,
+    "display_depth": 0.8404328999
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Sce_CENH3",
+    "label": "Saccharomyces cerevisiae CENH3 NP_012875.2",
+    "display_y": 7,
+    "display_depth": 0.7415063401
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Dre_CENH3",
+    "label": "Danio rerio CENH3 Q803H4",
+    "display_y": 8,
+    "display_depth": 0.6882031200000001
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Gga_CENH3",
+    "label": "Gallus gallus CENH3 Q6XXM1",
+    "display_y": 9,
+    "display_depth": 0.8226824008000001
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Xtr_CENH3",
+    "label": "Xenopus tropicalis CENH3 Q28I31",
+    "display_y": 10,
+    "display_depth": 0.8409908251000001
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Hsa_CENH3",
+    "label": "Homo sapiens CENH3 NP_001800.1",
+    "display_y": 11,
+    "display_depth": 0.7677291570000001
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Mmu_CENH3",
+    "label": "Mus musculus CENH3 NP_031707.1",
+    "display_y": 12,
+    "display_depth": 0.9398990819000002
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Cme_CENH3",
+    "label": "* Cyanidioschyzon merolae CENH3 M1UPI1",
+    "display_y": 13,
+    "display_depth": 0.7828543779
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Tth_CENH3",
+    "label": "Tetrahymena thermophila CENH3 XP_001011273.1",
+    "display_y": 14,
+    "display_depth": 1.3205148228
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Cre_CENH3a",
+    "label": "Chlamydomonas reinhardtii CENH3a A8J8Q1",
+    "display_y": 15,
+    "display_depth": 0.5879822437
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Ppa_CENH3",
+    "label": "Physcomitrium patens CENH3 XP_024369047.1",
+    "display_y": 16,
+    "display_depth": 0.9056757296
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Dme_CENH3",
+    "label": "Drosophila melanogaster CENH3 NP_523730.2",
+    "display_y": 17,
+    "display_depth": 2.8403068339
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Pfa_CENH3",
+    "label": "Plasmodium falciparum CENH3 XP_001350068.1",
+    "display_y": 18,
+    "display_depth": 1.1035589269
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Ppe_CENH3",
+    "label": "Prunus persica CENH3 XP_007219168.2",
+    "display_y": 19,
+    "display_depth": 1.1744972956
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Vvi_CENH3",
+    "label": "Vitis vinifera CENH3 XP_010661899.1",
+    "display_y": 20,
+    "display_depth": 1.1401369280999998
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Ath_CENH3",
+    "label": "Arabidopsis thaliana CENH3 NP_563627.1",
+    "display_y": 21,
+    "display_depth": 1.3418159798
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Bra_CENH3",
+    "label": "Brassica rapa CENH3 NP_001288957.1",
+    "display_y": 22,
+    "display_depth": 1.2902292612
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Stu_CENH3",
+    "label": "Solanum tuberosum CENH3 XP_006339687.1",
+    "display_y": 23,
+    "display_depth": 1.1402220197
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Dpu_CENH3",
+    "label": "Daucus pusillus CENH3 AID21730.1",
+    "display_y": 24,
+    "display_depth": 1.3152529469999998
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Cmo_CENH3",
+    "label": "Cucurbita moschata CENH3 XP_022959605.1",
+    "display_y": 25,
+    "display_depth": 1.3428016013
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Csa_CENH3",
+    "label": "Cucumis sativus CENH3 XP_011659153.1",
+    "display_y": 26,
+    "display_depth": 1.4169123976
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Ace_CENH3",
+    "label": "Allium cepa CENH3 BAL45432.1",
+    "display_y": 27,
+    "display_depth": 0.9608077315999999
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Aco_CENH3",
+    "label": "Ananas comosus CENH3 XP_020113817.1",
+    "display_y": 28,
+    "display_depth": 1.1271827339999998
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Egu_CENH3",
+    "label": "Elaeis guineensis CENH3 XP_010931498.1",
+    "display_y": 29,
+    "display_depth": 1.2375311982999997
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Pda_CENH3",
+    "label": "Phoenix dactylifera CENH3 XP_008792454.1",
+    "display_y": 30,
+    "display_depth": 1.1347842949999998
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Mac_CENH3",
+    "label": "Musa acuminata CENH3 AKI32604.1",
+    "display_y": 31,
+    "display_depth": 1.1373240949999996
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Peq_CENH3",
+    "label": "Phalaenopsis equestris CENH3 XP_020572267.1",
+    "display_y": 32,
+    "display_depth": 1.2786765768999997
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Cam_CENH3",
+    "label": "Cenchrus americanus CENH3 BAP26970.1",
+    "display_y": 33,
+    "display_depth": 1.0748255276999998
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Zma_CENH3",
+    "label": "Zea mays CENH3 NP_001105520.1",
+    "display_y": 34,
+    "display_depth": 1.1261182262999998
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Sbi_CENH3",
+    "label": "Sorghum bicolor CENH3 XP_002441290.1",
+    "display_y": 35,
+    "display_depth": 1.1641135065999997
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Sof_CENH3",
+    "label": "Saccharum officinarum CENH3 ANC33050.1",
+    "display_y": 36,
+    "display_depth": 1.1501587189999998
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Osa_CENH3",
+    "label": "Oryza sativa CENH3 NP_001407555.1",
+    "display_y": 37,
+    "display_depth": 1.0990257901999998
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Hvu_CENH3b",
+    "label": "Hordeum vulgare CENH3b G1APU3",
+    "display_y": 38,
+    "display_depth": 1.5089073877999999
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Ssy_CENH3b",
+    "label": "Secale sylvestre CENH3b AUN88469.1",
+    "display_y": 39,
+    "display_depth": 1.2620627539
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Asa_CENH3",
+    "label": "Avena sativa CENH3 BAQ19382.1",
+    "display_y": 40,
+    "display_depth": 1.2370471531999998
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Hvu_CENH3a",
+    "label": "Hordeum vulgare CENH3a G1APU2",
+    "display_y": 41,
+    "display_depth": 1.3833196227
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Ssy_CENH3a",
+    "label": "Secale sylvestre CENH3a AUN88454.1",
+    "display_y": 42,
+    "display_depth": 1.2549778877999997
+  },
+  {
+    "figure": "histones_expanded",
+    "tip": "Tae_CENH3",
+    "label": "Triticum aestivum CENH3 AEH95350.1",
+    "display_y": 43,
+    "display_depth": 1.2687428600999997
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Sc_Ty1_RT",
+    "label": "* Sc_Ty1_RT  Saccharomyces cerevisiae",
+    "display_y": 0,
+    "display_depth": 3.0649677668999997
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "SIRE_R4456",
+    "label": "SIRE_R4456  Medicago truncatula",
+    "display_y": 1,
+    "display_depth": 3.4609675309
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "SIRE_R4106",
+    "label": "SIRE_R4106  Eucalyptus grandis",
+    "display_y": 2,
+    "display_depth": 3.7476930639
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "SIRE_R4069",
+    "label": "SIRE_R4069  Citrus clementina",
+    "display_y": 3,
+    "display_depth": 3.8414360373000003
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "SIRE_R3897",
+    "label": "SIRE_R3897  Aquilegia coerulea",
+    "display_y": 4,
+    "display_depth": 3.9408458539
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Ale_R252",
+    "label": "Ale_R252  Capsella rubella",
+    "display_y": 5,
+    "display_depth": 4.0020248209
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Alga_REXdb_ID3862",
+    "label": "* Alga_REXdb_ID3862  Volvox carteri",
+    "display_y": 6,
+    "display_depth": 4.5462300332
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Alga_REXdb_ID3860",
+    "label": "* Alga_REXdb_ID3860  Chlamydomonas reinhardtii",
+    "display_y": 7,
+    "display_depth": 4.8976131361999995
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Ale_R166",
+    "label": "Ale_R166  Citrus clementina",
+    "display_y": 8,
+    "display_depth": 4.067221192
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Ale_R1413",
+    "label": "Ale_R1413  Vitis vinifera",
+    "display_y": 9,
+    "display_depth": 4.198980851
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Ale_R1093",
+    "label": "Ale_R1093  Salix purpurea",
+    "display_y": 10,
+    "display_depth": 4.3530267769
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "AB028236_RT",
+    "label": "AB028236_RT  Tricholoma matsutake",
+    "display_y": 11,
+    "display_depth": 1.1459122272000006
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "AF030881_RT",
+    "label": "AF030881_RT  Fugu rubripes",
+    "display_y": 12,
+    "display_depth": 1.4652241638000005
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "L34658_RT",
+    "label": "L34658_RT  Fusarium oxysporum",
+    "display_y": 13,
+    "display_depth": 1.7235013101000005
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "L35053_RT",
+    "label": "L35053_RT  Pyricularia grisea",
+    "display_y": 14,
+    "display_depth": 1.7103983805000005
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "AF314096_RT",
+    "label": "AF314096_RT  Pyricularia grisea",
+    "display_y": 15,
+    "display_depth": 2.1162872327000004
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Sc_Ty3_RT",
+    "label": "* Sc_Ty3_RT  Saccharomyces cerevisiae",
+    "display_y": 16,
+    "display_depth": 2.0490293128000006
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "PFV_RT",
+    "label": "* PFV_RT  P14350",
+    "display_y": 17,
+    "display_depth": 3.9305650749000005
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "HIV1_RT",
+    "label": "* HIV1_RT  P04585",
+    "display_y": 18,
+    "display_depth": 4.1431622078000006
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "MLV_RT",
+    "label": "* MLV_RT  P03355",
+    "display_y": 19,
+    "display_depth": 4.7913374669
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "RSV_RT",
+    "label": "* RSV_RT  P03354",
+    "display_y": 20,
+    "display_depth": 4.8976131362
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "HTLV1_RT",
+    "label": "* HTLV1_RT  P03362",
+    "display_y": 21,
+    "display_depth": 4.6010652553
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Retand_R9380",
+    "label": "Retand_R9380  Citrus clementina",
+    "display_y": 22,
+    "display_depth": 2.9281692605000003
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Retand_R9701",
+    "label": "Retand_R9701  Manihot esculenta",
+    "display_y": 23,
+    "display_depth": 3.2145702377000003
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Retand_R9565",
+    "label": "Retand_R9565  Arabidopsis lyrata",
+    "display_y": 24,
+    "display_depth": 3.1108170671
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Retand_R8770",
+    "label": "Retand_R8770  Eutrema salsugineum",
+    "display_y": 25,
+    "display_depth": 3.1540499973000005
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Athila_R6536",
+    "label": "Athila_R6536  Sorghum bicolor",
+    "display_y": 26,
+    "display_depth": 2.5486681449000006
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Athila_R5924",
+    "label": "Athila_R5924  Eutrema salsugineum",
+    "display_y": 27,
+    "display_depth": 2.6543805445000004
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Athila_R6285",
+    "label": "Athila_R6285  Vitis vinifera",
+    "display_y": 28,
+    "display_depth": 2.7412044495000005
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Athila_R6109",
+    "label": "Athila_R6109  Citrus clementina",
+    "display_y": 29,
+    "display_depth": 2.7206276827000004
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "CRM_R11907",
+    "label": "CRM_R11907  Pinus taeda",
+    "display_y": 30,
+    "display_depth": 1.8736622518000003
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "CRM_R11734",
+    "label": "CRM_R11734  Capsella rubella",
+    "display_y": 31,
+    "display_depth": 1.8867917161000003
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "CRM_R11416",
+    "label": "CRM_R11416  Setaria italica",
+    "display_y": 32,
+    "display_depth": 1.7769415525000003
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "CRM_R11966",
+    "label": "CRM_R11966  Gossypium raimondii",
+    "display_y": 33,
+    "display_depth": 1.7858264704000004
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "CRM_R12003",
+    "label": "CRM_R12003  Arabidopsis thaliana",
+    "display_y": 34,
+    "display_depth": 1.8976043205000004
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "CRM_R11597",
+    "label": "CRM_R11597  Eutrema salsugineum",
+    "display_y": 35,
+    "display_depth": 1.8222705175000005
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Alga_REXdb_ID13868",
+    "label": "* Alga_REXdb_ID13868  Volvox carteri",
+    "display_y": 36,
+    "display_depth": 1.9297525208000004
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Tekay_R12910",
+    "label": "Tekay_R12910  Aquilegia coerulea",
+    "display_y": 37,
+    "display_depth": 1.8165981155000004
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Tekay_R13075",
+    "label": "Tekay_R13075  Mimulus guttatus",
+    "display_y": 38,
+    "display_depth": 1.8940833901000003
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Tekay_R12693",
+    "label": "Tekay_R12693  Medicago truncatula",
+    "display_y": 39,
+    "display_depth": 2.0244196442000004
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Tekay_R12629",
+    "label": "Tekay_R12629  Oryza sativa",
+    "display_y": 40,
+    "display_depth": 1.8508136256000003
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Tekay_R12982",
+    "label": "Tekay_R12982  Sorghum bicolor",
+    "display_y": 41,
+    "display_depth": 1.9973879417000002
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Tekay_R12409",
+    "label": "Tekay_R12409  Setaria italica",
+    "display_y": 42,
+    "display_depth": 1.9738072028000002
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Galadriel_R12157",
+    "label": "Galadriel_R12157  Selaginella moellendorffii",
+    "display_y": 43,
+    "display_depth": 1.9577481183
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Galadriel_R12305",
+    "label": "Galadriel_R12305  Fragaria vesca",
+    "display_y": 44,
+    "display_depth": 2.0026350429999997
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Galadriel_R12294",
+    "label": "Galadriel_R12294  Aquilegia coerulea",
+    "display_y": 45,
+    "display_depth": 2.1717754394999997
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Galadriel_R12323",
+    "label": "Galadriel_R12323  Solanum tuberosum",
+    "display_y": 46,
+    "display_depth": 2.1649118267
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Galadriel_R12277",
+    "label": "Galadriel_R12277  Eucalyptus grandis",
+    "display_y": 47,
+    "display_depth": 2.0378063782
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Galadriel_R12188",
+    "label": "Galadriel_R12188  Citrus clementina",
+    "display_y": 48,
+    "display_depth": 1.9993242974
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Alga_REXdb_ID9822",
+    "label": "* Alga_REXdb_ID9822  Chlamydomonas reinhardtii",
+    "display_y": 49,
+    "display_depth": 2.1894600805
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Reina_R13484",
+    "label": "Reina_R13484  Boechera stricta",
+    "display_y": 50,
+    "display_depth": 2.2763477332
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Reina_R13371",
+    "label": "Reina_R13371  Medicago truncatula",
+    "display_y": 51,
+    "display_depth": 2.1691398477000003
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Reina_R18091",
+    "label": "Reina_R18091  Cupressus sempervirens",
+    "display_y": 52,
+    "display_depth": 2.147376644
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Reina_R13774",
+    "label": "Reina_R13774  Solanum tuberosum",
+    "display_y": 53,
+    "display_depth": 2.197274125
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Reina_R13663",
+    "label": "Reina_R13663  Malus domestica",
+    "display_y": 54,
+    "display_depth": 2.2749776362
+  },
+  {
+    "figure": "RT_expanded",
+    "tip": "Reina_R13298",
+    "label": "Reina_R13298  Triticum aestivum",
+    "display_y": 55,
+    "display_depth": 2.2864815906000002
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Sc_Ty1_RT",
+    "label": "* Sc_Ty1_RT  Saccharomyces cerevisiae",
+    "display_y": 0,
+    "display_depth": 3.2789160192000004
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "SIRE_R4456",
+    "label": "SIRE_R4456  Medicago truncatula",
+    "display_y": 1,
+    "display_depth": 3.3510235811
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "SIRE_R4069",
+    "label": "SIRE_R4069  Citrus clementina",
+    "display_y": 2,
+    "display_depth": 3.6489182111
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "SIRE_R4106",
+    "label": "SIRE_R4106  Eucalyptus grandis",
+    "display_y": 3,
+    "display_depth": 3.5975304745999996
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "SIRE_R3897",
+    "label": "SIRE_R3897  Aquilegia coerulea",
+    "display_y": 4,
+    "display_depth": 3.7761279712999998
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Ale_R252",
+    "label": "Ale_R252  Capsella rubella",
+    "display_y": 5,
+    "display_depth": 3.6506904954
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Alga_REXdb_ID3860",
+    "label": "* Alga_REXdb_ID3860  Chlamydomonas reinhardtii",
+    "display_y": 6,
+    "display_depth": 4.3863635586
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Alga_REXdb_ID3862",
+    "label": "* Alga_REXdb_ID3862  Volvox carteri",
+    "display_y": 7,
+    "display_depth": 4.115544965
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Ale_R1093",
+    "label": "Ale_R1093  Salix purpurea",
+    "display_y": 8,
+    "display_depth": 3.7895657318
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Ale_R166",
+    "label": "Ale_R166  Citrus clementina",
+    "display_y": 9,
+    "display_depth": 3.7132606502
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Ale_R1413",
+    "label": "Ale_R1413  Vitis vinifera",
+    "display_y": 10,
+    "display_depth": 3.7741686617
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "AB028236_RT",
+    "label": "AB028236_RT  Tricholoma matsutake",
+    "display_y": 11,
+    "display_depth": 2.1088045139
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "AF030881_RT",
+    "label": "AF030881_RT  Fugu rubripes",
+    "display_y": 12,
+    "display_depth": 2.3084588711999996
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "L34658_RT",
+    "label": "L34658_RT  Fusarium oxysporum",
+    "display_y": 13,
+    "display_depth": 2.6304825130999996
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "L35053_RT",
+    "label": "L35053_RT  Pyricularia grisea",
+    "display_y": 14,
+    "display_depth": 2.5627423453
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "AF314096_RT",
+    "label": "AF314096_RT  Pyricularia grisea",
+    "display_y": 15,
+    "display_depth": 2.9293552066999995
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "CRM_R11907",
+    "label": "CRM_R11907  Pinus taeda",
+    "display_y": 16,
+    "display_depth": 2.8629658517
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "CRM_R11734",
+    "label": "CRM_R11734  Capsella rubella",
+    "display_y": 17,
+    "display_depth": 2.8097825053
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "CRM_R11416",
+    "label": "CRM_R11416  Setaria italica",
+    "display_y": 18,
+    "display_depth": 2.7587930953999997
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "CRM_R11966",
+    "label": "CRM_R11966  Gossypium raimondii",
+    "display_y": 19,
+    "display_depth": 2.7987170915
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "CRM_R12003",
+    "label": "CRM_R12003  Arabidopsis thaliana",
+    "display_y": 20,
+    "display_depth": 2.9011292838
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "CRM_R11597",
+    "label": "CRM_R11597  Eutrema salsugineum",
+    "display_y": 21,
+    "display_depth": 2.8201968576
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Sc_Ty3_RT",
+    "label": "* Sc_Ty3_RT  Saccharomyces cerevisiae",
+    "display_y": 22,
+    "display_depth": 3.0872917554
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Retand_R9380",
+    "label": "Retand_R9380  Citrus clementina",
+    "display_y": 23,
+    "display_depth": 4.0626181661
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Retand_R9701",
+    "label": "Retand_R9701  Manihot esculenta",
+    "display_y": 24,
+    "display_depth": 4.3863635586
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Retand_R9565",
+    "label": "Retand_R9565  Arabidopsis lyrata",
+    "display_y": 25,
+    "display_depth": 4.2394730833
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Retand_R8770",
+    "label": "Retand_R8770  Eutrema salsugineum",
+    "display_y": 26,
+    "display_depth": 4.2926009964
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Athila_R6536",
+    "label": "Athila_R6536  Sorghum bicolor",
+    "display_y": 27,
+    "display_depth": 3.8322096873000002
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Athila_R5924",
+    "label": "Athila_R5924  Eutrema salsugineum",
+    "display_y": 28,
+    "display_depth": 3.96907294
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Athila_R6285",
+    "label": "Athila_R6285  Vitis vinifera",
+    "display_y": 29,
+    "display_depth": 4.0400905248
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Athila_R6109",
+    "label": "Athila_R6109  Citrus clementina",
+    "display_y": 30,
+    "display_depth": 4.0058212304000005
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Alga_REXdb_ID13868",
+    "label": "* Alga_REXdb_ID13868  Volvox carteri",
+    "display_y": 31,
+    "display_depth": 2.7502783182000003
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Alga_REXdb_ID9822",
+    "label": "* Alga_REXdb_ID9822  Chlamydomonas reinhardtii",
+    "display_y": 32,
+    "display_depth": 3.083596421
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Galadriel_R12157",
+    "label": "Galadriel_R12157  Selaginella moellendorffii",
+    "display_y": 33,
+    "display_depth": 2.6873370262000003
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Galadriel_R12305",
+    "label": "Galadriel_R12305  Fragaria vesca",
+    "display_y": 34,
+    "display_depth": 2.7764880354000003
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Galadriel_R12294",
+    "label": "Galadriel_R12294  Aquilegia coerulea",
+    "display_y": 35,
+    "display_depth": 2.9776209659000004
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Galadriel_R12323",
+    "label": "Galadriel_R12323  Solanum tuberosum",
+    "display_y": 36,
+    "display_depth": 2.9615449159000002
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Galadriel_R12277",
+    "label": "Galadriel_R12277  Eucalyptus grandis",
+    "display_y": 37,
+    "display_depth": 2.8260641964
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Galadriel_R12188",
+    "label": "Galadriel_R12188  Citrus clementina",
+    "display_y": 38,
+    "display_depth": 2.7857330642
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Tekay_R12693",
+    "label": "Tekay_R12693  Medicago truncatula",
+    "display_y": 39,
+    "display_depth": 2.7846925765999995
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Tekay_R13075",
+    "label": "Tekay_R13075  Mimulus guttatus",
+    "display_y": 40,
+    "display_depth": 2.7208603839999994
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Tekay_R12910",
+    "label": "Tekay_R12910  Aquilegia coerulea",
+    "display_y": 41,
+    "display_depth": 2.6458748204999996
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Tekay_R12629",
+    "label": "Tekay_R12629  Oryza sativa",
+    "display_y": 42,
+    "display_depth": 2.7081216079
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Tekay_R12982",
+    "label": "Tekay_R12982  Sorghum bicolor",
+    "display_y": 43,
+    "display_depth": 2.8301426079
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Tekay_R12409",
+    "label": "Tekay_R12409  Setaria italica",
+    "display_y": 44,
+    "display_depth": 2.8049137264
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Reina_R13663",
+    "label": "Reina_R13663  Malus domestica",
+    "display_y": 45,
+    "display_depth": 2.9327575999
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Reina_R13484",
+    "label": "Reina_R13484  Boechera stricta",
+    "display_y": 46,
+    "display_depth": 3.142122735
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Reina_R13298",
+    "label": "Reina_R13298  Triticum aestivum",
+    "display_y": 47,
+    "display_depth": 3.0957730816
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Reina_R18091",
+    "label": "Reina_R18091  Cupressus sempervirens",
+    "display_y": 48,
+    "display_depth": 2.8821010625
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Reina_R13774",
+    "label": "Reina_R13774  Solanum tuberosum",
+    "display_y": 49,
+    "display_depth": 2.9858949744
+  },
+  {
+    "figure": "RT_cellular",
+    "tip": "Reina_R13371",
+    "label": "Reina_R13371  Medicago truncatula",
+    "display_y": 50,
+    "display_depth": 3.1486553793
+  }
+]

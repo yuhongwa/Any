@@ -1,0 +1,30 @@
+["makeblastdb", "-in", "/mnt/d/Github/Any/ABC/data/inputs/histones.faa", "-dbtype", "prot", "-out", "/mnt/d/Github/Any/ABC/work/expansion_search/histones"]
+
+
+Building a new DB, current time: 12/12/2026 15:08:45
+New DB name:   /mnt/d/Github/Any/ABC/work/expansion_search/histones
+New DB title:  /mnt/d/Github/Any/ABC/data/inputs/histones.faa
+Sequence type: Protein
+Keep MBits: T
+Maximum file size: 1000000000B
+Adding sequences from FASTA; added 66 sequences in 0.014493 seconds.
+
+
+
+["blastp", "-query", "/mnt/d/Github/Any/ABC/work/expansion_search/histones.faa", "-db", "/mnt/d/Github/Any/ABC/work/expansion_search/histones", "-seg", "yes", "-evalue", "1e-5", "-num_threads", "2", "-max_target_seqs", "10", "-outfmt", "6 qseqid sseqid pident length qstart qend sstart send evalue bitscore qlen slen", "-out", "/mnt/d/Github/Any/ABC/results/expansion_v2/blast/histones_blastp.tsv"]
+
+["makeblastdb", "-in", "/mnt/d/Github/Any/ABC/work/expansion_search/REXdb_domains.faa", "-dbtype", "prot", "-out", "/mnt/d/Github/Any/ABC/work/expansion_search/RT"]
+
+
+Building a new DB, current time: 12/12/2026 15:08:46
+New DB name:   /mnt/d/Github/Any/ABC/work/expansion_search/RT
+New DB title:  /mnt/d/Github/Any/ABC/work/expansion_search/REXdb_domains.faa
+Sequence type: Protein
+Keep MBits: T
+Maximum file size: 1000000000B
+Adding sequences from FASTA; added 83096 sequences in 0.739062 seconds.
+
+
+
+["blastp", "-query", "/mnt/d/Github/Any/ABC/work/expansion_search/RT.faa", "-db", "/mnt/d/Github/Any/ABC/work/expansion_search/RT", "-seg", "yes", "-evalue", "1e-5", "-num_threads", "2", "-max_target_seqs", "10", "-outfmt", "6 qseqid sseqid pident length qstart qend sstart send evalue bitscore qlen slen", "-out", "/mnt/d/Github/Any/ABC/results/expansion_v2/blast/RT_blastp.tsv"]
+

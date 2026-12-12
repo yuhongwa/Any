@@ -1,0 +1,17 @@
+{
+  "pages": 30,
+  "all_pages_rendered_and_visually_reviewed": true,
+  "updated_pages_rechecked": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    27,
+    30
+  ],
+  "scientific_figures": 6,
+  "database_screenshots": 10,
+  "original_scientific_data_unchanged": true,
+  "docx_sha256": "00624fb9f91c2890e1b4471a89c53d19394f98fd433f8898972b24af67f9723e"
+}

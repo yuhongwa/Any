@@ -1,0 +1,626 @@
+<?xml version="1.0" encoding="UTF-8"  ?>
+<!DOCTYPE GBSet PUBLIC "-//NCBI//NCBI GBSeq/EN" "https://www.ncbi.nlm.nih.gov/dtd/NCBI_GBSeq.dtd">
+<GBSet>
+  <GBSeq>
+
+    <GBSeq_locus>AB088402</GBSeq_locus>
+    <GBSeq_length>301</GBSeq_length>
+    <GBSeq_strandedness>double</GBSeq_strandedness>
+    <GBSeq_moltype>DNA</GBSeq_moltype>
+    <GBSeq_topology>linear</GBSeq_topology>
+    <GBSeq_division>PLN</GBSeq_division>
+    <GBSeq_update-date>18-JUN-2003</GBSeq_update-date>
+    <GBSeq_create-date>18-JUN-2003</GBSeq_create-date>
+    <GBSeq_definition>Aegilops speltoides DNA, microsatellite, clone:307-5</GBSeq_definition>
+    <GBSeq_primary-accession>AB088402</GBSeq_primary-accession>
+    <GBSeq_accession-version>AB088402.1</GBSeq_accession-version>
+    <GBSeq_other-seqids>
+      <GBSeqid>dbj|AB088402.1|</GBSeqid>
+      <GBSeqid>gi|31879353</GBSeqid>
+    </GBSeq_other-seqids>
+    <GBSeq_source>Aegilops speltoides</GBSeq_source>
+    <GBSeq_organism>Aegilops speltoides</GBSeq_organism>
+    <GBSeq_taxonomy>Eukaryota; Viridiplantae; Streptophyta; Embryophyta; Tracheophyta; Spermatophyta; Magnoliopsida; Liliopsida; Poales; Poaceae; BOP clade; Pooideae; Triticodae; Triticeae; Triticinae; Aegilops</GBSeq_taxonomy>
+    <GBSeq_references>
+      <GBReference>
+        <GBReference_reference>1</GBReference_reference>
+        <GBReference_position>1..301</GBReference_position>
+        <GBReference_authors>
+          <GBAuthor>Cheng,Z.J.</GBAuthor>
+          <GBAuthor>Murata,M.</GBAuthor>
+        </GBReference_authors>
+        <GBReference_title>A centromeric tandem repeat family originating from a part of Ty3/gypsy-retroelement in wheat and its relatives</GBReference_title>
+        <GBReference_journal>Genetics 164 (2), 665-672 (2003)</GBReference_journal>
+        <GBReference_pubmed>12807787</GBReference_pubmed>
+      </GBReference>
+      <GBReference>
+        <GBReference_reference>2</GBReference_reference>
+        <GBReference_position>1..301</GBReference_position>
+        <GBReference_authors>
+          <GBAuthor>Murata,M.</GBAuthor>
+          <GBAuthor>Cheng,Z.J.</GBAuthor>
+        </GBReference_authors>
+        <GBReference_title>Direct Submission</GBReference_title>
+        <GBReference_journal>Submitted (19-JUL-2002) Minoru Murata, Okayama University, Research Institute for Bioresources; 2-20-1 Chuo, Kurashiki, Okayama 710-0046, Japan (E-mail:mmura@rib.okayama-u.ac.jp, URL:http://www.rib.okayama-u.ac.jp/, Tel:81-86-464-1205, Fax:81-86-464-1205)</GBReference_journal>
+      </GBReference>
+    </GBSeq_references>
+    <GBSeq_feature-table>
+      <GBFeature>
+        <GBFeature_key>source</GBFeature_key>
+        <GBFeature_location>1..301</GBFeature_location>
+        <GBFeature_intervals>
+          <GBInterval>
+            <GBInterval_from>1</GBInterval_from>
+            <GBInterval_to>301</GBInterval_to>
+            <GBInterval_accession>AB088402.1</GBInterval_accession>
+          </GBInterval>
+        </GBFeature_intervals>
+        <GBFeature_quals>
+          <GBQualifier>
+            <GBQualifier_name>organism</GBQualifier_name>
+            <GBQualifier_value>Aegilops speltoides</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>mol_type</GBQualifier_name>
+            <GBQualifier_value>genomic DNA</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>strain</GBQualifier_name>
+            <GBQualifier_value>KT115-1</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>db_xref</GBQualifier_name>
+            <GBQualifier_value>taxon:4573</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>clone</GBQualifier_name>
+            <GBQualifier_value>307-5</GBQualifier_value>
+          </GBQualifier>
+        </GBFeature_quals>
+      </GBFeature>
+      <GBFeature>
+        <GBFeature_key>repeat_region</GBFeature_key>
+        <GBFeature_location>1..301</GBFeature_location>
+        <GBFeature_intervals>
+          <GBInterval>
+            <GBInterval_from>1</GBInterval_from>
+            <GBInterval_to>301</GBInterval_to>
+            <GBInterval_accession>AB088402.1</GBInterval_accession>
+          </GBInterval>
+        </GBFeature_intervals>
+        <GBFeature_quals>
+          <GBQualifier>
+            <GBQualifier_name>note</GBQualifier_name>
+            <GBQualifier_value>microsatellite</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>rpt_unit_seq</GBQualifier_name>
+            <GBQualifier_value>caa</GBQualifier_value>
+          </GBQualifier>
+        </GBFeature_quals>
+      </GBFeature>
+    </GBSeq_feature-table>
+    <GBSeq_sequence>gatcactggccttgagaagacgttcgaaacaaagctcgataacagatttaatgaactgcttgcgcgtcttccaccaccggttgcacctgccgcacctctgcaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaatgactacctccacatcgcgaaacaaccctccaccgagcgagccgtgttcctcttcaacctggccaaactgttggtgctgctgttgataattctgtggctcctgctgctgatggggaggaggatgattatgcgggagattacgaggatgaggtt</GBSeq_sequence>
+  </GBSeq>
+
+  <GBSeq>
+
+    <GBSeq_locus>AB099945</GBSeq_locus>
+    <GBSeq_length>245</GBSeq_length>
+    <GBSeq_strandedness>double</GBSeq_strandedness>
+    <GBSeq_moltype>DNA</GBSeq_moltype>
+    <GBSeq_topology>linear</GBSeq_topology>
+    <GBSeq_division>PLN</GBSeq_division>
+    <GBSeq_update-date>18-JUN-2003</GBSeq_update-date>
+    <GBSeq_create-date>18-JUN-2003</GBSeq_create-date>
+    <GBSeq_definition>Triticum aestivum DNA, centromeric repeat, clone:CS2</GBSeq_definition>
+    <GBSeq_primary-accession>AB099945</GBSeq_primary-accession>
+    <GBSeq_accession-version>AB099945.1</GBSeq_accession-version>
+    <GBSeq_other-seqids>
+      <GBSeqid>dbj|AB099945.1|</GBSeqid>
+      <GBSeqid>gi|31879372</GBSeqid>
+    </GBSeq_other-seqids>
+    <GBSeq_source>Triticum aestivum (bread wheat)</GBSeq_source>
+    <GBSeq_organism>Triticum aestivum</GBSeq_organism>
+    <GBSeq_taxonomy>Eukaryota; Viridiplantae; Streptophyta; Embryophyta; Tracheophyta; Spermatophyta; Magnoliopsida; Liliopsida; Poales; Poaceae; BOP clade; Pooideae; Triticodae; Triticeae; Triticinae; Triticum</GBSeq_taxonomy>
+    <GBSeq_references>
+      <GBReference>
+        <GBReference_reference>1</GBReference_reference>
+        <GBReference_position>1..245</GBReference_position>
+        <GBReference_authors>
+          <GBAuthor>Cheng,Z.J.</GBAuthor>
+          <GBAuthor>Murata,M.</GBAuthor>
+        </GBReference_authors>
+        <GBReference_title>A centromeric tandem repeat family originating from a part of Ty3/gypsy-retroelement in wheat and its relatives</GBReference_title>
+        <GBReference_journal>Genetics 164 (2), 665-672 (2003)</GBReference_journal>
+        <GBReference_pubmed>12807787</GBReference_pubmed>
+      </GBReference>
+      <GBReference>
+        <GBReference_reference>2</GBReference_reference>
+        <GBReference_position>1..245</GBReference_position>
+        <GBReference_authors>
+          <GBAuthor>Murata,M.</GBAuthor>
+          <GBAuthor>Cheng,Z.J.</GBAuthor>
+        </GBReference_authors>
+        <GBReference_title>Direct Submission</GBReference_title>
+        <GBReference_journal>Submitted (12-JAN-2003) Minoru Murata, Okayama University, Research Institute for Bioresources; 2-20-1 Chuo, Kurashiki, Okayama 710-0046, Japan (E-mail:mmura@rib.okayama-u.ac.jp, URL:http://www.rib.okayama-u.ac.jp/, Tel:81-86-464-1205, Fax:81-86-464-1205)</GBReference_journal>
+      </GBReference>
+    </GBSeq_references>
+    <GBSeq_feature-table>
+      <GBFeature>
+        <GBFeature_key>source</GBFeature_key>
+        <GBFeature_location>1..245</GBFeature_location>
+        <GBFeature_intervals>
+          <GBInterval>
+            <GBInterval_from>1</GBInterval_from>
+            <GBInterval_to>245</GBInterval_to>
+            <GBInterval_accession>AB099945.1</GBInterval_accession>
+          </GBInterval>
+        </GBFeature_intervals>
+        <GBFeature_quals>
+          <GBQualifier>
+            <GBQualifier_name>organism</GBQualifier_name>
+            <GBQualifier_value>Triticum aestivum</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>mol_type</GBQualifier_name>
+            <GBQualifier_value>genomic DNA</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>cultivar</GBQualifier_name>
+            <GBQualifier_value>Chinese Spring</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>db_xref</GBQualifier_name>
+            <GBQualifier_value>taxon:4565</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>clone</GBQualifier_name>
+            <GBQualifier_value>CS2</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>note</GBQualifier_name>
+            <GBQualifier_value>PCR product</GBQualifier_value>
+          </GBQualifier>
+        </GBFeature_quals>
+      </GBFeature>
+      <GBFeature>
+        <GBFeature_key>repeat_region</GBFeature_key>
+        <GBFeature_location>&lt;1..&gt;245</GBFeature_location>
+        <GBFeature_intervals>
+          <GBInterval>
+            <GBInterval_from>1</GBInterval_from>
+            <GBInterval_to>245</GBInterval_to>
+            <GBInterval_accession>AB099945.1</GBInterval_accession>
+          </GBInterval>
+        </GBFeature_intervals>
+        <GBFeature_partial5 value="true"/>
+        <GBFeature_partial3 value="true"/>
+        <GBFeature_quals>
+          <GBQualifier>
+            <GBQualifier_name>note</GBQualifier_name>
+            <GBQualifier_value>centromeric rpeat</GBQualifier_value>
+          </GBQualifier>
+        </GBFeature_quals>
+      </GBFeature>
+    </GBSeq_feature-table>
+    <GBSeq_sequence>ctggccttgagaagacgttcgaaacaaagctcgataacagatttaatgaactgcttacgcgtcttccaccatcggctgcacctgccgcacctctgcaacaactactactactactatacctccagatcgcgaaacagccctccgccgagcgagccgtgtccttcttcagcctggccaaactgttggtgctgctgttgatagttctgctgctgatgcggagggtgattatgcgggagattacgagg</GBSeq_sequence>
+  </GBSeq>
+
+  <GBSeq>
+
+    <GBSeq_locus>AB099946</GBSeq_locus>
+    <GBSeq_length>253</GBSeq_length>
+    <GBSeq_strandedness>double</GBSeq_strandedness>
+    <GBSeq_moltype>DNA</GBSeq_moltype>
+    <GBSeq_topology>linear</GBSeq_topology>
+    <GBSeq_division>PLN</GBSeq_division>
+    <GBSeq_update-date>18-JUN-2003</GBSeq_update-date>
+    <GBSeq_create-date>18-JUN-2003</GBSeq_create-date>
+    <GBSeq_definition>Triticum aestivum DNA, centromeric repeat, clone:CS3</GBSeq_definition>
+    <GBSeq_primary-accession>AB099946</GBSeq_primary-accession>
+    <GBSeq_accession-version>AB099946.1</GBSeq_accession-version>
+    <GBSeq_other-seqids>
+      <GBSeqid>dbj|AB099946.1|</GBSeqid>
+      <GBSeqid>gi|31879373</GBSeqid>
+    </GBSeq_other-seqids>
+    <GBSeq_source>Triticum aestivum (bread wheat)</GBSeq_source>
+    <GBSeq_organism>Triticum aestivum</GBSeq_organism>
+    <GBSeq_taxonomy>Eukaryota; Viridiplantae; Streptophyta; Embryophyta; Tracheophyta; Spermatophyta; Magnoliopsida; Liliopsida; Poales; Poaceae; BOP clade; Pooideae; Triticodae; Triticeae; Triticinae; Triticum</GBSeq_taxonomy>
+    <GBSeq_references>
+      <GBReference>
+        <GBReference_reference>1</GBReference_reference>
+        <GBReference_position>1..253</GBReference_position>
+        <GBReference_authors>
+          <GBAuthor>Cheng,Z.J.</GBAuthor>
+          <GBAuthor>Murata,M.</GBAuthor>
+        </GBReference_authors>
+        <GBReference_title>A centromeric tandem repeat family originating from a part of Ty3/gypsy-retroelement in wheat and its relatives</GBReference_title>
+        <GBReference_journal>Genetics 164 (2), 665-672 (2003)</GBReference_journal>
+        <GBReference_pubmed>12807787</GBReference_pubmed>
+      </GBReference>
+      <GBReference>
+        <GBReference_reference>2</GBReference_reference>
+        <GBReference_position>1..253</GBReference_position>
+        <GBReference_authors>
+          <GBAuthor>Murata,M.</GBAuthor>
+          <GBAuthor>Cheng,Z.J.</GBAuthor>
+        </GBReference_authors>
+        <GBReference_title>Direct Submission</GBReference_title>
+        <GBReference_journal>Submitted (12-JAN-2003) Minoru Murata, Okayama University, Research Institute for Bioresources; 2-20-1 Chuo, Kurashiki, Okayama 710-0046, Japan (E-mail:mmura@rib.okayama-u.ac.jp, URL:http://www.rib.okayama-u.ac.jp/, Tel:81-86-464-1205, Fax:81-86-464-1205)</GBReference_journal>
+      </GBReference>
+    </GBSeq_references>
+    <GBSeq_feature-table>
+      <GBFeature>
+        <GBFeature_key>source</GBFeature_key>
+        <GBFeature_location>1..253</GBFeature_location>
+        <GBFeature_intervals>
+          <GBInterval>
+            <GBInterval_from>1</GBInterval_from>
+            <GBInterval_to>253</GBInterval_to>
+            <GBInterval_accession>AB099946.1</GBInterval_accession>
+          </GBInterval>
+        </GBFeature_intervals>
+        <GBFeature_quals>
+          <GBQualifier>
+            <GBQualifier_name>organism</GBQualifier_name>
+            <GBQualifier_value>Triticum aestivum</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>mol_type</GBQualifier_name>
+            <GBQualifier_value>genomic DNA</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>cultivar</GBQualifier_name>
+            <GBQualifier_value>Chinese Spring</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>db_xref</GBQualifier_name>
+            <GBQualifier_value>taxon:4565</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>clone</GBQualifier_name>
+            <GBQualifier_value>CS3</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>note</GBQualifier_name>
+            <GBQualifier_value>PCR product</GBQualifier_value>
+          </GBQualifier>
+        </GBFeature_quals>
+      </GBFeature>
+      <GBFeature>
+        <GBFeature_key>repeat_region</GBFeature_key>
+        <GBFeature_location>&lt;1..&gt;253</GBFeature_location>
+        <GBFeature_intervals>
+          <GBInterval>
+            <GBInterval_from>1</GBInterval_from>
+            <GBInterval_to>253</GBInterval_to>
+            <GBInterval_accession>AB099946.1</GBInterval_accession>
+          </GBInterval>
+        </GBFeature_intervals>
+        <GBFeature_partial5 value="true"/>
+        <GBFeature_partial3 value="true"/>
+        <GBFeature_quals>
+          <GBQualifier>
+            <GBQualifier_name>note</GBQualifier_name>
+            <GBQualifier_value>centromeric rpeat</GBQualifier_value>
+          </GBQualifier>
+        </GBFeature_quals>
+      </GBFeature>
+    </GBSeq_feature-table>
+    <GBSeq_sequence>ctggccttgagaagacgttcgaaacaaagctcgataacagatttaatgaactgcttgcgcgtcttccaccggctgcacctgccgcacctctgtagcaacaacaacaactactactacctcccacgtcgcgaaacagccctccaccgagcgagccgtgtccttcttcagcctggccaaactgttggtgctgttgttgatacttctgtggctcctgctgctgatgtggaggatgattatgcgggagattacgagg</GBSeq_sequence>
+  </GBSeq>
+
+  <GBSeq>
+
+    <GBSeq_locus>AB099947</GBSeq_locus>
+    <GBSeq_length>297</GBSeq_length>
+    <GBSeq_strandedness>double</GBSeq_strandedness>
+    <GBSeq_moltype>DNA</GBSeq_moltype>
+    <GBSeq_topology>linear</GBSeq_topology>
+    <GBSeq_division>PLN</GBSeq_division>
+    <GBSeq_update-date>18-JUN-2003</GBSeq_update-date>
+    <GBSeq_create-date>18-JUN-2003</GBSeq_create-date>
+    <GBSeq_definition>Triticum aestivum DNA, centromeric repeat, clone:CS14</GBSeq_definition>
+    <GBSeq_primary-accession>AB099947</GBSeq_primary-accession>
+    <GBSeq_accession-version>AB099947.1</GBSeq_accession-version>
+    <GBSeq_other-seqids>
+      <GBSeqid>dbj|AB099947.1|</GBSeqid>
+      <GBSeqid>gi|31879374</GBSeqid>
+    </GBSeq_other-seqids>
+    <GBSeq_source>Triticum aestivum (bread wheat)</GBSeq_source>
+    <GBSeq_organism>Triticum aestivum</GBSeq_organism>
+    <GBSeq_taxonomy>Eukaryota; Viridiplantae; Streptophyta; Embryophyta; Tracheophyta; Spermatophyta; Magnoliopsida; Liliopsida; Poales; Poaceae; BOP clade; Pooideae; Triticodae; Triticeae; Triticinae; Triticum</GBSeq_taxonomy>
+    <GBSeq_references>
+      <GBReference>
+        <GBReference_reference>1</GBReference_reference>
+        <GBReference_position>1..297</GBReference_position>
+        <GBReference_authors>
+          <GBAuthor>Cheng,Z.J.</GBAuthor>
+          <GBAuthor>Murata,M.</GBAuthor>
+        </GBReference_authors>
+        <GBReference_title>A centromeric tandem repeat family originating from a part of Ty3/gypsy-retroelement in wheat and its relatives</GBReference_title>
+        <GBReference_journal>Genetics 164 (2), 665-672 (2003)</GBReference_journal>
+        <GBReference_pubmed>12807787</GBReference_pubmed>
+      </GBReference>
+      <GBReference>
+        <GBReference_reference>2</GBReference_reference>
+        <GBReference_position>1..297</GBReference_position>
+        <GBReference_authors>
+          <GBAuthor>Murata,M.</GBAuthor>
+          <GBAuthor>Cheng,Z.J.</GBAuthor>
+        </GBReference_authors>
+        <GBReference_title>Direct Submission</GBReference_title>
+        <GBReference_journal>Submitted (12-JAN-2003) Minoru Murata, Okayama University, Research Institute for Bioresources; 2-20-1 Chuo, Kurashiki, Okayama 710-0046, Japan (E-mail:mmura@rib.okayama-u.ac.jp, URL:http://www.rib.okayama-u.ac.jp/, Tel:81-86-464-1205, Fax:81-86-464-1205)</GBReference_journal>
+      </GBReference>
+    </GBSeq_references>
+    <GBSeq_feature-table>
+      <GBFeature>
+        <GBFeature_key>source</GBFeature_key>
+        <GBFeature_location>1..297</GBFeature_location>
+        <GBFeature_intervals>
+          <GBInterval>
+            <GBInterval_from>1</GBInterval_from>
+            <GBInterval_to>297</GBInterval_to>
+            <GBInterval_accession>AB099947.1</GBInterval_accession>
+          </GBInterval>
+        </GBFeature_intervals>
+        <GBFeature_quals>
+          <GBQualifier>
+            <GBQualifier_name>organism</GBQualifier_name>
+            <GBQualifier_value>Triticum aestivum</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>mol_type</GBQualifier_name>
+            <GBQualifier_value>genomic DNA</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>cultivar</GBQualifier_name>
+            <GBQualifier_value>Chinese Spring</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>db_xref</GBQualifier_name>
+            <GBQualifier_value>taxon:4565</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>clone</GBQualifier_name>
+            <GBQualifier_value>CS14</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>note</GBQualifier_name>
+            <GBQualifier_value>PCR product</GBQualifier_value>
+          </GBQualifier>
+        </GBFeature_quals>
+      </GBFeature>
+      <GBFeature>
+        <GBFeature_key>repeat_region</GBFeature_key>
+        <GBFeature_location>&lt;1..&gt;297</GBFeature_location>
+        <GBFeature_intervals>
+          <GBInterval>
+            <GBInterval_from>1</GBInterval_from>
+            <GBInterval_to>297</GBInterval_to>
+            <GBInterval_accession>AB099947.1</GBInterval_accession>
+          </GBInterval>
+        </GBFeature_intervals>
+        <GBFeature_partial5 value="true"/>
+        <GBFeature_partial3 value="true"/>
+        <GBFeature_quals>
+          <GBQualifier>
+            <GBQualifier_name>note</GBQualifier_name>
+            <GBQualifier_value>centromeric rpeat</GBQualifier_value>
+          </GBQualifier>
+        </GBFeature_quals>
+      </GBFeature>
+    </GBSeq_feature-table>
+    <GBSeq_sequence>ctggccttgagaagacgttcgaaacaaagctcgataacagatttaatgaactgcttgcgcgtctttcaccaccggctgcacctgccgcacctctgcagcagcagcaacaacaacaacaacaacaacaacaacaacaacaacaacaacaacaaagacgactacctccacgtcgcgaaacagccatccgtcgagcgagccgtgtccttctttagcctggccaaactgttggtgctgctgttaatacttttgtggctcctgctgctgatgcggaggatgattatgcgggagattacgagg</GBSeq_sequence>
+  </GBSeq>
+
+  <GBSeq>
+
+    <GBSeq_locus>AB099948</GBSeq_locus>
+    <GBSeq_length>223</GBSeq_length>
+    <GBSeq_strandedness>double</GBSeq_strandedness>
+    <GBSeq_moltype>DNA</GBSeq_moltype>
+    <GBSeq_topology>linear</GBSeq_topology>
+    <GBSeq_division>PLN</GBSeq_division>
+    <GBSeq_update-date>18-JUN-2003</GBSeq_update-date>
+    <GBSeq_create-date>18-JUN-2003</GBSeq_create-date>
+    <GBSeq_definition>Triticum aestivum DNA, centromeric repeat, clone:CS15</GBSeq_definition>
+    <GBSeq_primary-accession>AB099948</GBSeq_primary-accession>
+    <GBSeq_accession-version>AB099948.1</GBSeq_accession-version>
+    <GBSeq_other-seqids>
+      <GBSeqid>dbj|AB099948.1|</GBSeqid>
+      <GBSeqid>gi|31879375</GBSeqid>
+    </GBSeq_other-seqids>
+    <GBSeq_source>Triticum aestivum (bread wheat)</GBSeq_source>
+    <GBSeq_organism>Triticum aestivum</GBSeq_organism>
+    <GBSeq_taxonomy>Eukaryota; Viridiplantae; Streptophyta; Embryophyta; Tracheophyta; Spermatophyta; Magnoliopsida; Liliopsida; Poales; Poaceae; BOP clade; Pooideae; Triticodae; Triticeae; Triticinae; Triticum</GBSeq_taxonomy>
+    <GBSeq_references>
+      <GBReference>
+        <GBReference_reference>1</GBReference_reference>
+        <GBReference_position>1..223</GBReference_position>
+        <GBReference_authors>
+          <GBAuthor>Cheng,Z.J.</GBAuthor>
+          <GBAuthor>Murata,M.</GBAuthor>
+        </GBReference_authors>
+        <GBReference_title>A centromeric tandem repeat family originating from a part of Ty3/gypsy-retroelement in wheat and its relatives</GBReference_title>
+        <GBReference_journal>Genetics 164 (2), 665-672 (2003)</GBReference_journal>
+        <GBReference_pubmed>12807787</GBReference_pubmed>
+      </GBReference>
+      <GBReference>
+        <GBReference_reference>2</GBReference_reference>
+        <GBReference_position>1..223</GBReference_position>
+        <GBReference_authors>
+          <GBAuthor>Murata,M.</GBAuthor>
+          <GBAuthor>Cheng,Z.J.</GBAuthor>
+        </GBReference_authors>
+        <GBReference_title>Direct Submission</GBReference_title>
+        <GBReference_journal>Submitted (12-JAN-2003) Minoru Murata, Okayama University, Research Institute for Bioresources; 2-20-1 Chuo, Kurashiki, Okayama 710-0046, Japan (E-mail:mmura@rib.okayama-u.ac.jp, URL:http://www.rib.okayama-u.ac.jp/, Tel:81-86-464-1205, Fax:81-86-464-1205)</GBReference_journal>
+      </GBReference>
+    </GBSeq_references>
+    <GBSeq_feature-table>
+      <GBFeature>
+        <GBFeature_key>source</GBFeature_key>
+        <GBFeature_location>1..223</GBFeature_location>
+        <GBFeature_intervals>
+          <GBInterval>
+            <GBInterval_from>1</GBInterval_from>
+            <GBInterval_to>223</GBInterval_to>
+            <GBInterval_accession>AB099948.1</GBInterval_accession>
+          </GBInterval>
+        </GBFeature_intervals>
+        <GBFeature_quals>
+          <GBQualifier>
+            <GBQualifier_name>organism</GBQualifier_name>
+            <GBQualifier_value>Triticum aestivum</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>mol_type</GBQualifier_name>
+            <GBQualifier_value>genomic DNA</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>cultivar</GBQualifier_name>
+            <GBQualifier_value>Chinese Spring</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>db_xref</GBQualifier_name>
+            <GBQualifier_value>taxon:4565</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>clone</GBQualifier_name>
+            <GBQualifier_value>CS15</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>note</GBQualifier_name>
+            <GBQualifier_value>PCR product</GBQualifier_value>
+          </GBQualifier>
+        </GBFeature_quals>
+      </GBFeature>
+      <GBFeature>
+        <GBFeature_key>repeat_region</GBFeature_key>
+        <GBFeature_location>&lt;1..&gt;223</GBFeature_location>
+        <GBFeature_intervals>
+          <GBInterval>
+            <GBInterval_from>1</GBInterval_from>
+            <GBInterval_to>223</GBInterval_to>
+            <GBInterval_accession>AB099948.1</GBInterval_accession>
+          </GBInterval>
+        </GBFeature_intervals>
+        <GBFeature_partial5 value="true"/>
+        <GBFeature_partial3 value="true"/>
+        <GBFeature_quals>
+          <GBQualifier>
+            <GBQualifier_name>note</GBQualifier_name>
+            <GBQualifier_value>centromeric rpeat</GBQualifier_value>
+          </GBQualifier>
+        </GBFeature_quals>
+      </GBFeature>
+    </GBSeq_feature-table>
+    <GBSeq_sequence>ctggccttgagaagacgttcgaaacaaagctcgataacagatgcaatgaactgcttgcgcgtcttccaccaccggctgcacctgccgcacctctgcaacaacaacaacaacaacaactactaactccatgccgcgaaacagccctccgccgagcgagctgctgatgatacttctgtggctcctgttgctgatgcgaaggatgattatgcgggagattacgagg</GBSeq_sequence>
+  </GBSeq>
+
+  <GBSeq>
+
+    <GBSeq_locus>AB099949</GBSeq_locus>
+    <GBSeq_length>263</GBSeq_length>
+    <GBSeq_strandedness>double</GBSeq_strandedness>
+    <GBSeq_moltype>DNA</GBSeq_moltype>
+    <GBSeq_topology>linear</GBSeq_topology>
+    <GBSeq_division>PLN</GBSeq_division>
+    <GBSeq_update-date>18-JUN-2003</GBSeq_update-date>
+    <GBSeq_create-date>18-JUN-2003</GBSeq_create-date>
+    <GBSeq_definition>Triticum aestivum DNA, centromeric repeat, clone:CS17</GBSeq_definition>
+    <GBSeq_primary-accession>AB099949</GBSeq_primary-accession>
+    <GBSeq_accession-version>AB099949.1</GBSeq_accession-version>
+    <GBSeq_other-seqids>
+      <GBSeqid>dbj|AB099949.1|</GBSeqid>
+      <GBSeqid>gi|31879376</GBSeqid>
+    </GBSeq_other-seqids>
+    <GBSeq_source>Triticum aestivum (bread wheat)</GBSeq_source>
+    <GBSeq_organism>Triticum aestivum</GBSeq_organism>
+    <GBSeq_taxonomy>Eukaryota; Viridiplantae; Streptophyta; Embryophyta; Tracheophyta; Spermatophyta; Magnoliopsida; Liliopsida; Poales; Poaceae; BOP clade; Pooideae; Triticodae; Triticeae; Triticinae; Triticum</GBSeq_taxonomy>
+    <GBSeq_references>
+      <GBReference>
+        <GBReference_reference>1</GBReference_reference>
+        <GBReference_position>1..263</GBReference_position>
+        <GBReference_authors>
+          <GBAuthor>Cheng,Z.J.</GBAuthor>
+          <GBAuthor>Murata,M.</GBAuthor>
+        </GBReference_authors>
+        <GBReference_title>A centromeric tandem repeat family originating from a part of Ty3/gypsy-retroelement in wheat and its relatives</GBReference_title>
+        <GBReference_journal>Genetics 164 (2), 665-672 (2003)</GBReference_journal>
+        <GBReference_pubmed>12807787</GBReference_pubmed>
+      </GBReference>
+      <GBReference>
+        <GBReference_reference>2</GBReference_reference>
+        <GBReference_position>1..263</GBReference_position>
+        <GBReference_authors>
+          <GBAuthor>Murata,M.</GBAuthor>
+          <GBAuthor>Cheng,Z.J.</GBAuthor>
+        </GBReference_authors>
+        <GBReference_title>Direct Submission</GBReference_title>
+        <GBReference_journal>Submitted (12-JAN-2003) Minoru Murata, Okayama University, Research Institute for Bioresources; 2-20-1 Chuo, Kurashiki, Okayama 710-0046, Japan (E-mail:mmura@rib.okayama-u.ac.jp, URL:http://www.rib.okayama-u.ac.jp/, Tel:81-86-464-1205, Fax:81-86-464-1205)</GBReference_journal>
+      </GBReference>
+    </GBSeq_references>
+    <GBSeq_feature-table>
+      <GBFeature>
+        <GBFeature_key>source</GBFeature_key>
+        <GBFeature_location>1..263</GBFeature_location>
+        <GBFeature_intervals>
+          <GBInterval>
+            <GBInterval_from>1</GBInterval_from>
+            <GBInterval_to>263</GBInterval_to>
+            <GBInterval_accession>AB099949.1</GBInterval_accession>
+          </GBInterval>
+        </GBFeature_intervals>
+        <GBFeature_quals>
+          <GBQualifier>
+            <GBQualifier_name>organism</GBQualifier_name>
+            <GBQualifier_value>Triticum aestivum</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>mol_type</GBQualifier_name>
+            <GBQualifier_value>genomic DNA</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>cultivar</GBQualifier_name>
+            <GBQualifier_value>Chinese Spring</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>db_xref</GBQualifier_name>
+            <GBQualifier_value>taxon:4565</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>clone</GBQualifier_name>
+            <GBQualifier_value>CS17</GBQualifier_value>
+          </GBQualifier>
+          <GBQualifier>
+            <GBQualifier_name>note</GBQualifier_name>
+            <GBQualifier_value>PCR product</GBQualifier_value>
+          </GBQualifier>
+        </GBFeature_quals>
+      </GBFeature>
+      <GBFeature>
+        <GBFeature_key>repeat_region</GBFeature_key>
+        <GBFeature_location>&lt;1..&gt;263</GBFeature_location>
+        <GBFeature_intervals>
+          <GBInterval>
+            <GBInterval_from>1</GBInterval_from>
+            <GBInterval_to>263</GBInterval_to>
+            <GBInterval_accession>AB099949.1</GBInterval_accession>
+          </GBInterval>
+        </GBFeature_intervals>
+        <GBFeature_partial5 value="true"/>
+        <GBFeature_partial3 value="true"/>
+        <GBFeature_quals>
+          <GBQualifier>
+            <GBQualifier_name>note</GBQualifier_name>
+            <GBQualifier_value>centromeric rpeat</GBQualifier_value>
+          </GBQualifier>
+        </GBFeature_quals>
+      </GBFeature>
+    </GBSeq_feature-table>
+    <GBSeq_sequence>ctggccttgagaagacgttcgaaacaaagctcgataacagatttaatgtattacttgcgcgtcttccaccaccggctgcacctgccgcacctctgcaataacaacaacaacaacaacgactacctcccactgtcgggaaacagccctctgccgagcgattcgtgtccctcttcagcctggccaaactgctggtgctgctgttgatacttctgtggctcctgctgctgatgtggaggagtatgattatgcgggagattacgagg</GBSeq_sequence>
+  </GBSeq>
+
+</GBSet>

@@ -1,0 +1,42 @@
+[
+  {
+    "doi": "10.1093/genetics/164.2.665",
+    "title": "A centromeric tandem repeat family originating from a part of Ty3/gypsy-retroelement in wheat and its relatives.",
+    "pmcid": "PMC1462596",
+    "read_scope": "abstract/metadata",
+    "fulltext_unavailable": "HTTP Error 500: "
+  },
+  {
+    "doi": "10.1105/tpc.010425",
+    "title": "Centromeric localization and adaptive evolution of an Arabidopsis histone H3 variant.",
+    "pmcid": null,
+    "read_scope": "abstract/metadata"
+  },
+  {
+    "doi": "10.1126/science.abi7489",
+    "title": "The genetic and epigenetic landscape of the &lt;i&gt;Arabidopsis&lt;/i&gt; centromeres.",
+    "pmcid": "PMC10164409",
+    "read_scope": "abstract/metadata",
+    "fulltext_unavailable": "The read operation timed out"
+  },
+  {
+    "doi": "10.1186/s13100-018-0144-1",
+    "title": "Systematic survey of plant LTR-retrotransposons elucidates phylogenetic relationships of their polyprotein domains and provides a reference for element classification.",
+    "pmcid": "PMC6317226",
+    "read_scope": "full-text XML",
+    "characters": 59364
+  },
+  {
+    "doi": "10.1073/pnas.1103190108",
+    "title": "Loss of centromeric histone H3 (CENH3) from centromeres precedes uniparental chromosome elimination in interspecific barley hybrids.",
+    "pmcid": "PMC3158150",
+    "read_scope": "abstract/metadata",
+    "fulltext_unavailable": "The read operation timed out"
+  },
+  {
+    "doi": "10.1007/s00412-008-0161-9",
+    "title": "Structure and dynamics of retrotransposons at wheat centromeres and pericentromeres.",
+    "pmcid": null,
+    "read_scope": "abstract/metadata"
+  }
+]

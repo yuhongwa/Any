@@ -1,0 +1,21 @@
+{
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+  "executable": "/mnt/d/Github/Any/ABC/.venv-repro/bin/python",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "steps": [
+    "report"
+  ],
+  "alignment_mode": "archived_site_matrices",
+  "jobs": [
+    {
+      "step": "report",
+      "script": "35_build_polished_paper.py",
+      "arguments": [],
+      "returncode": 1,
+      "seconds": 0.738,
+      "log": "results/logs/workflow_35_build_polished_paper.log"
+    }
+  ],
+  "status": "FAILED",
+  "previous_status_file": "results/logs/run_status_1797059208461219058.json"
+}

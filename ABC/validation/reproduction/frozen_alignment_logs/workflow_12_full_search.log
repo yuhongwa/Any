@@ -1,0 +1,82 @@
+RUN makeblastdb -in /mnt/d/Github/Any/ABC/work/replay/data/inputs/REXdb_DNA_plus_curated_TE.fna -dbtype nucl -out /mnt/d/Github/Any/ABC/work/replay/results/blast/full_te
+RUN blastn -task blastn -query /mnt/d/Github/Any/ABC/work/replay/data/inputs/satellite_queries.fna -db /mnt/d/Github/Any/ABC/work/replay/results/blast/full_te -evalue 1e-5 -word_size 7 -dust yes -num_threads 2 -outfmt 6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore qlen slen qseq sseq -max_target_seqs 5000
+RUN blastn -task blastn -query /mnt/d/Github/Any/ABC/work/replay/data/inputs/satellite_queries.fna -db /mnt/d/Github/Any/ABC/work/replay/results/blast/full_te -evalue 1e-5 -word_size 7 -dust no -num_threads 2 -outfmt 6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore qlen slen qseq sseq -max_target_seqs 5000
+RUN blastx -query /mnt/d/Github/Any/ABC/work/replay/data/inputs/satellite_queries.fna -db /mnt/d/Github/Any/ABC/work/replay/results/blast/rex -evalue 1e-3 -seg yes -num_threads 2 -outfmt 6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore qlen slen qseq sseq -max_target_seqs 5000
+RUN blastx -query /mnt/d/Github/Any/ABC/work/replay/data/inputs/satellite_queries.fna -db /mnt/d/Github/Any/ABC/work/replay/results/blast/rex -evalue 1e-3 -seg no -num_threads 2 -outfmt 6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore qlen slen qseq sseq -max_target_seqs 5000
+{
+  "nucleotide_records": 18154,
+  "nucleotide_bp": 132016141,
+  "protein_domains": 83096,
+  "queries": [
+    {
+      "id": "Ath_CEN180_AS1",
+      "length": 178,
+      "kind": "satellite"
+    },
+    {
+      "id": "Osa_CentO_clone",
+      "length": 639,
+      "kind": "satellite_clone"
+    },
+    {
+      "id": "Zma_CentC",
+      "length": 156,
+      "kind": "satellite"
+    },
+    {
+      "id": "Aes_pBs301_clone",
+      "length": 1087,
+      "kind": "repeat_with_flank"
+    },
+    {
+      "id": "Aes_pBs301_repeat",
+      "length": 305,
+      "kind": "repeat_with_flank"
+    },
+    {
+      "id": "Zma_CRM4TR_candidate",
+      "length": 1369,
+      "kind": "TRF_consensus"
+    },
+    {
+      "id": "Wheat_AB088402",
+      "length": 301,
+      "kind": "literature_repeat_clone"
+    },
+    {
+      "id": "Wheat_AB099945",
+      "length": 245,
+      "kind": "literature_repeat_clone"
+    },
+    {
+      "id": "Wheat_AB099946",
+      "length": 253,
+      "kind": "literature_repeat_clone"
+    },
+    {
+      "id": "Wheat_AB099947",
+      "length": 297,
+      "kind": "literature_repeat_clone"
+    },
+    {
+      "id": "Wheat_AB099948",
+      "length": 223,
+      "kind": "literature_repeat_clone"
+    },
+    {
+      "id": "Wheat_AB099949",
+      "length": 263,
+      "kind": "literature_repeat_clone"
+    },
+    {
+      "id": "Osa_CentO_TRF_consensus",
+      "length": 157,
+      "kind": "TRF_consensus"
+    },
+    {
+      "id": "Technical_cereba_RT_300nt",
+      "length": 300,
+      "kind": "TECHNICAL_POSITIVE_CONTROL"
+    }
+  ]
+}

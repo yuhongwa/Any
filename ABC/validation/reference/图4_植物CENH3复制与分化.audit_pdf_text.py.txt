@@ -1,0 +1,8 @@
+Nature Figure PDF Text Audit
+pdf: D:\Awang\Course\ABC\Cen\04_科研图\图4_植物CENH3复制与分化.pdf
+minimum required: 5 pt
+minimum found: 7 pt
+text runs: 28
+below minimum: 0
+verdict: PASS
+note: Tf scanning does not replace final-size visual inspection or account for every PDF transform

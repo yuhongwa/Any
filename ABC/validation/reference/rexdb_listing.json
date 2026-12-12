@@ -1,0 +1,178 @@
+[
+  {
+    "name": ".gitattributes",
+    "path": ".gitattributes",
+    "sha": "618d21fa1661f091853aed3513daa6f769ba4be7",
+    "size": 69,
+    "url": "https://api.github.com/repos/repeatexplorer/rexdb/contents/.gitattributes?ref=main",
+    "html_url": "https://github.com/repeatexplorer/rexdb/blob/main/.gitattributes",
+    "git_url": "https://api.github.com/repos/repeatexplorer/rexdb/git/blobs/618d21fa1661f091853aed3513daa6f769ba4be7",
+    "download_url": "https://raw.githubusercontent.com/repeatexplorer/rexdb/main/.gitattributes",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/repeatexplorer/rexdb/contents/.gitattributes?ref=main",
+      "git": "https://api.github.com/repos/repeatexplorer/rexdb/git/blobs/618d21fa1661f091853aed3513daa6f769ba4be7",
+      "html": "https://github.com/repeatexplorer/rexdb/blob/main/.gitattributes"
+    }
+  },
+  {
+    "name": "Metazoa_v3.1.classification",
+    "path": "Metazoa_v3.1.classification",
+    "sha": "27575718301e5f582a33d40304dafabd98d7d5c3",
+    "size": 254550,
+    "url": "https://api.github.com/repos/repeatexplorer/rexdb/contents/Metazoa_v3.1.classification?ref=main",
+    "html_url": "https://github.com/repeatexplorer/rexdb/blob/main/Metazoa_v3.1.classification",
+    "git_url": "https://api.github.com/repos/repeatexplorer/rexdb/git/blobs/27575718301e5f582a33d40304dafabd98d7d5c3",
+    "download_url": "https://raw.githubusercontent.com/repeatexplorer/rexdb/main/Metazoa_v3.1.classification",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/repeatexplorer/rexdb/contents/Metazoa_v3.1.classification?ref=main",
+      "git": "https://api.github.com/repos/repeatexplorer/rexdb/git/blobs/27575718301e5f582a33d40304dafabd98d7d5c3",
+      "html": "https://github.com/repeatexplorer/rexdb/blob/main/Metazoa_v3.1.classification"
+    }
+  },
+  {
+    "name": "Metazoa_v3.1.fasta",
+    "path": "Metazoa_v3.1.fasta",
+    "sha": "5fed0b026b22b2c27310e4da89b876bc21dc950b",
+    "size": 2478728,
+    "url": "https://api.github.com/repos/repeatexplorer/rexdb/contents/Metazoa_v3.1.fasta?ref=main",
+    "html_url": "https://github.com/repeatexplorer/rexdb/blob/main/Metazoa_v3.1.fasta",
+    "git_url": "https://api.github.com/repos/repeatexplorer/rexdb/git/blobs/5fed0b026b22b2c27310e4da89b876bc21dc950b",
+    "download_url": "https://raw.githubusercontent.com/repeatexplorer/rexdb/main/Metazoa_v3.1.fasta",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/repeatexplorer/rexdb/contents/Metazoa_v3.1.fasta?ref=main",
+      "git": "https://api.github.com/repos/repeatexplorer/rexdb/git/blobs/5fed0b026b22b2c27310e4da89b876bc21dc950b",
+      "html": "https://github.com/repeatexplorer/rexdb/blob/main/Metazoa_v3.1.fasta"
+    }
+  },
+  {
+    "name": "README.md",
+    "path": "README.md",
+    "sha": "caea2ae9b24fbbdcb1925c0b2426e7d169040d5e",
+    "size": 10238,
+    "url": "https://api.github.com/repos/repeatexplorer/rexdb/contents/README.md?ref=main",
+    "html_url": "https://github.com/repeatexplorer/rexdb/blob/main/README.md",
+    "git_url": "https://api.github.com/repos/repeatexplorer/rexdb/git/blobs/caea2ae9b24fbbdcb1925c0b2426e7d169040d5e",
+    "download_url": "https://raw.githubusercontent.com/repeatexplorer/rexdb/main/README.md",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/repeatexplorer/rexdb/contents/README.md?ref=main",
+      "git": "https://api.github.com/repos/repeatexplorer/rexdb/git/blobs/caea2ae9b24fbbdcb1925c0b2426e7d169040d5e",
+      "html": "https://github.com/repeatexplorer/rexdb/blob/main/README.md"
+    }
+  },
+  {
+    "name": "Viridiplantae_v4.0.classification",
+    "path": "Viridiplantae_v4.0.classification",
+    "sha": "8ac718955a40861b3d3ec3b7d83735e7d5c72302",
+    "size": 906425,
+    "url": "https://api.github.com/repos/repeatexplorer/rexdb/contents/Viridiplantae_v4.0.classification?ref=main",
+    "html_url": "https://github.com/repeatexplorer/rexdb/blob/main/Viridiplantae_v4.0.classification",
+    "git_url": "https://api.github.com/repos/repeatexplorer/rexdb/git/blobs/8ac718955a40861b3d3ec3b7d83735e7d5c72302",
+    "download_url": "https://raw.githubusercontent.com/repeatexplorer/rexdb/main/Viridiplantae_v4.0.classification",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/repeatexplorer/rexdb/contents/Viridiplantae_v4.0.classification?ref=main",
+      "git": "https://api.github.com/repos/repeatexplorer/rexdb/git/blobs/8ac718955a40861b3d3ec3b7d83735e7d5c72302",
+      "html": "https://github.com/repeatexplorer/rexdb/blob/main/Viridiplantae_v4.0.classification"
+    }
+  },
+  {
+    "name": "Viridiplantae_v4.0.fasta",
+    "path": "Viridiplantae_v4.0.fasta",
+    "sha": "c99c93fcf7739929d9f801501369d307ae38b3fe",
+    "size": 15535593,
+    "url": "https://api.github.com/repos/repeatexplorer/rexdb/contents/Viridiplantae_v4.0.fasta?ref=main",
+    "html_url": "https://github.com/repeatexplorer/rexdb/blob/main/Viridiplantae_v4.0.fasta",
+    "git_url": "https://api.github.com/repos/repeatexplorer/rexdb/git/blobs/c99c93fcf7739929d9f801501369d307ae38b3fe",
+    "download_url": "https://raw.githubusercontent.com/repeatexplorer/rexdb/main/Viridiplantae_v4.0.fasta",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/repeatexplorer/rexdb/contents/Viridiplantae_v4.0.fasta?ref=main",
+      "git": "https://api.github.com/repos/repeatexplorer/rexdb/git/blobs/c99c93fcf7739929d9f801501369d307ae38b3fe",
+      "html": "https://github.com/repeatexplorer/rexdb/blob/main/Viridiplantae_v4.0.fasta"
+    }
+  },
+  {
+    "name": "Viridiplantae_v4.0_ALL_DNA.fasta",
+    "path": "Viridiplantae_v4.0_ALL_DNA.fasta",
+    "sha": "eef637e5ce132a5b49db7625871ef36dec997c25",
+    "size": 134,
+    "url": "https://api.github.com/repos/repeatexplorer/rexdb/contents/Viridiplantae_v4.0_ALL_DNA.fasta?ref=main",
+    "html_url": "https://github.com/repeatexplorer/rexdb/blob/main/Viridiplantae_v4.0_ALL_DNA.fasta",
+    "git_url": "https://api.github.com/repos/repeatexplorer/rexdb/git/blobs/eef637e5ce132a5b49db7625871ef36dec997c25",
+    "download_url": "https://raw.githubusercontent.com/repeatexplorer/rexdb/main/Viridiplantae_v4.0_ALL_DNA.fasta",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/repeatexplorer/rexdb/contents/Viridiplantae_v4.0_ALL_DNA.fasta?ref=main",
+      "git": "https://api.github.com/repos/repeatexplorer/rexdb/git/blobs/eef637e5ce132a5b49db7625871ef36dec997c25",
+      "html": "https://github.com/repeatexplorer/rexdb/blob/main/Viridiplantae_v4.0_ALL_DNA.fasta"
+    }
+  },
+  {
+    "name": "Viridiplantae_v4.0_ALL_info-species-source",
+    "path": "Viridiplantae_v4.0_ALL_info-species-source",
+    "sha": "d8e5d3379bacf3dfe72a44c7db6f93290dc0bd9e",
+    "size": 2392510,
+    "url": "https://api.github.com/repos/repeatexplorer/rexdb/contents/Viridiplantae_v4.0_ALL_info-species-source?ref=main",
+    "html_url": "https://github.com/repeatexplorer/rexdb/blob/main/Viridiplantae_v4.0_ALL_info-species-source",
+    "git_url": "https://api.github.com/repos/repeatexplorer/rexdb/git/blobs/d8e5d3379bacf3dfe72a44c7db6f93290dc0bd9e",
+    "download_url": "https://raw.githubusercontent.com/repeatexplorer/rexdb/main/Viridiplantae_v4.0_ALL_info-species-source",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/repeatexplorer/rexdb/contents/Viridiplantae_v4.0_ALL_info-species-source?ref=main",
+      "git": "https://api.github.com/repos/repeatexplorer/rexdb/git/blobs/d8e5d3379bacf3dfe72a44c7db6f93290dc0bd9e",
+      "html": "https://github.com/repeatexplorer/rexdb/blob/main/Viridiplantae_v4.0_ALL_info-species-source"
+    }
+  },
+  {
+    "name": "Viridiplantae_v4.0_ALL_info-species-source_taxid",
+    "path": "Viridiplantae_v4.0_ALL_info-species-source_taxid",
+    "sha": "d9052d508eeeeba3c437b7fa8a594950d19d9e57",
+    "size": 2493855,
+    "url": "https://api.github.com/repos/repeatexplorer/rexdb/contents/Viridiplantae_v4.0_ALL_info-species-source_taxid?ref=main",
+    "html_url": "https://github.com/repeatexplorer/rexdb/blob/main/Viridiplantae_v4.0_ALL_info-species-source_taxid",
+    "git_url": "https://api.github.com/repos/repeatexplorer/rexdb/git/blobs/d9052d508eeeeba3c437b7fa8a594950d19d9e57",
+    "download_url": "https://raw.githubusercontent.com/repeatexplorer/rexdb/main/Viridiplantae_v4.0_ALL_info-species-source_taxid",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/repeatexplorer/rexdb/contents/Viridiplantae_v4.0_ALL_info-species-source_taxid?ref=main",
+      "git": "https://api.github.com/repos/repeatexplorer/rexdb/git/blobs/d9052d508eeeeba3c437b7fa8a594950d19d9e57",
+      "html": "https://github.com/repeatexplorer/rexdb/blob/main/Viridiplantae_v4.0_ALL_info-species-source_taxid"
+    }
+  },
+  {
+    "name": "obsolete_versions",
+    "path": "obsolete_versions",
+    "sha": "c15a8673a221e689f7be19368ebe6b4492f92506",
+    "size": 0,
+    "url": "https://api.github.com/repos/repeatexplorer/rexdb/contents/obsolete_versions?ref=main",
+    "html_url": "https://github.com/repeatexplorer/rexdb/tree/main/obsolete_versions",
+    "git_url": "https://api.github.com/repos/repeatexplorer/rexdb/git/trees/c15a8673a221e689f7be19368ebe6b4492f92506",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/repeatexplorer/rexdb/contents/obsolete_versions?ref=main",
+      "git": "https://api.github.com/repos/repeatexplorer/rexdb/git/trees/c15a8673a221e689f7be19368ebe6b4492f92506",
+      "html": "https://github.com/repeatexplorer/rexdb/tree/main/obsolete_versions"
+    }
+  },
+  {
+    "name": "scripts",
+    "path": "scripts",
+    "sha": "214f4eb6a0a7f59ac8ef70aeb891ff56469a2398",
+    "size": 0,
+    "url": "https://api.github.com/repos/repeatexplorer/rexdb/contents/scripts?ref=main",
+    "html_url": "https://github.com/repeatexplorer/rexdb/tree/main/scripts",
+    "git_url": "https://api.github.com/repos/repeatexplorer/rexdb/git/trees/214f4eb6a0a7f59ac8ef70aeb891ff56469a2398",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/repeatexplorer/rexdb/contents/scripts?ref=main",
+      "git": "https://api.github.com/repos/repeatexplorer/rexdb/git/trees/214f4eb6a0a7f59ac8ef70aeb891ff56469a2398",
+      "html": "https://github.com/repeatexplorer/rexdb/tree/main/scripts"
+    }
+  }
+]

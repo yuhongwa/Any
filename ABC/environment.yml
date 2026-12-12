@@ -1,0 +1,19 @@
+name: abc-centromere
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - blast=2.12.0
+  - mafft=7.505
+  - emboss=6.6.0
+  - trf=4.10.0rc2
+  - iqtree=2.4.0
+  - trimal=1.5.1
+  - pip
+  - pip:
+      - biopython==1.88
+      - numpy==1.26.4
+      - matplotlib==3.11.1
+      - python-docx==1.2.0
+      - lxml==6.2.1

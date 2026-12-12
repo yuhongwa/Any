@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "reports": [
+    {
+      "file": "pku26gXr3_实测版.pdf",
+      "sha256": "1e8dbbf403b1e0bc26644bb9731032bc48236fb74706534897c682fd6fc6d2ab",
+      "pages": 10,
+      "all_pages_rendered_and_visually_inspected": true
+    },
+    {
+      "file": "数据库实操与复现说明.pdf",
+      "sha256": "2f6579ddaff9f7292cef8a2c85169ae18c9ae0860f8f9ec7a2e4c9d80acb05d5",
+      "pages": 13,
+      "all_pages_rendered_and_visually_inspected": true
+    }
+  ],
+  "scientific_figures_inspected": 6,
+  "repairs": [
+    "Removed blank and orphan pages",
+    "Kept figure captions with their images",
+    "Corrected database control annotations",
+    "Replaced incompletely styled web result image with verified overview and full XML-derived hit table",
+    "Preserved uncropped and unannotated originals"
+  ]
+}

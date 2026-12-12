@@ -1,0 +1,75 @@
+[
+  {
+    "name": "14_REXdb真实文件列表",
+    "url": "https://github.com/repeatexplorer/rexdb",
+    "title": "GitHub - repeatexplorer/rexdb · GitHub",
+    "utc": "2026-12-11T13:26:02.130Z",
+    "annotations": [
+      {
+        "x": 155,
+        "y": 660.5,
+        "width": 140.828125,
+        "height": 19,
+        "label": "① 蛋白结构域库"
+      },
+      {
+        "x": 155,
+        "y": 619.5,
+        "width": 189.390625,
+        "height": 19,
+        "label": "② 元件谱系分类表"
+      },
+      {
+        "x": 155,
+        "y": 701.5,
+        "width": 203.984375,
+        "height": 19,
+        "label": "③ 核酸序列库"
+      },
+      {
+        "x": 155,
+        "y": 783.5,
+        "width": 298.484375,
+        "height": 19,
+        "label": "④ 物种、来源和TaxID对应表"
+      }
+    ]
+  },
+  {
+    "name": "15_REXdb_GitLFS下载核验",
+    "url": "https://github.com/repeatexplorer/rexdb/blob/main/Viridiplantae_v4.0_ALL_DNA.fasta",
+    "title": "rexdb/Viridiplantae_v4.0_ALL_DNA.fasta at main · repeatexplorer/rexdb · GitHub",
+    "utc": "2026-12-11T13:26:05.361Z",
+    "annotations": [
+      {
+        "x": 551.796875,
+        "y": 308,
+        "width": 125.359375,
+        "height": 18,
+        "label": "① 核酸库使用Git LFS"
+      }
+    ]
+  },
+  {
+    "name": "16_BLAST双序列实操",
+    "url": "https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastn&PAGE_TYPE=BlastSearch&BLAST_SPEC=blast2seq&LINK_LOC=blasttab",
+    "title": "Nucleotide BLAST: Align two or more sequences using BLAST",
+    "utc": "2026-12-11T13:26:21.411Z",
+    "annotations": [
+      {
+        "x": 34,
+        "y": 449.375,
+        "width": 460,
+        "height": 70,
+        "label": "① 查询：CS2克隆"
+      },
+      {
+        "x": 34,
+        "y": 701.25,
+        "width": 460,
+        "height": 70,
+        "label": "② 对照：pBs301克隆"
+      }
+    ]
+  }
+]

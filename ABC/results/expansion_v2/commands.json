@@ -1,0 +1,161 @@
+[
+  {
+    "command": [
+      "mafft",
+      "--thread",
+      "2",
+      "--threadit",
+      "0",
+      "--localpair",
+      "--maxiterate",
+      "1000",
+      "/mnt/d/Github/Any/ABC/data/expansion_v2/histones_expanded.faa"
+    ],
+    "returncode": 0,
+    "seconds": 0.891,
+    "log": "mafft_0.log"
+  },
+  {
+    "command": [
+      "/mnt/d/Awang/Course/ABC/Cen/07_\u5de5\u5177/trimAl_Linux_x86-64/trimal",
+      "-in",
+      "/mnt/d/Github/Any/ABC/results/expansion_v2/histones_expanded.anchor.faa",
+      "-out",
+      "/mnt/d/Github/Any/ABC/results/expansion_v2/histones_expanded.trim.faa",
+      "-automated1"
+    ],
+    "returncode": 0,
+    "seconds": 0.039,
+    "log": "trimal_1.log"
+  },
+  {
+    "command": [
+      "/mnt/d/Awang/Course/ABC/Cen/07_\u5de5\u5177/iqtree-2.4.0-Linux-intel/bin/iqtree2",
+      "-s",
+      "/mnt/d/Github/Any/ABC/results/expansion_v2/histones_expanded.trim.faa",
+      "-m",
+      "MFP",
+      "-B",
+      "1000",
+      "--alrt",
+      "1000",
+      "-bnni",
+      "-T",
+      "2",
+      "--seed",
+      "20261212",
+      "--keep-ident",
+      "--prefix",
+      "/mnt/d/Github/Any/ABC/results/expansion_v2/histones_expanded"
+    ],
+    "returncode": 0,
+    "seconds": 212.812,
+    "log": "iqtree2_2.log"
+  },
+  {
+    "command": [
+      "mafft",
+      "--thread",
+      "2",
+      "--threadit",
+      "0",
+      "--localpair",
+      "--maxiterate",
+      "1000",
+      "/mnt/d/Github/Any/ABC/data/expansion_v2/RT_expanded.faa"
+    ],
+    "returncode": 0,
+    "seconds": 0.542,
+    "log": "mafft_3.log"
+  },
+  {
+    "command": [
+      "/mnt/d/Awang/Course/ABC/Cen/07_\u5de5\u5177/trimAl_Linux_x86-64/trimal",
+      "-in",
+      "/mnt/d/Github/Any/ABC/results/expansion_v2/RT_expanded.mafft.faa",
+      "-out",
+      "/mnt/d/Github/Any/ABC/results/expansion_v2/RT_expanded.trim.faa",
+      "-automated1"
+    ],
+    "returncode": 0,
+    "seconds": 0.035,
+    "log": "trimal_4.log"
+  },
+  {
+    "command": [
+      "/mnt/d/Awang/Course/ABC/Cen/07_\u5de5\u5177/iqtree-2.4.0-Linux-intel/bin/iqtree2",
+      "-s",
+      "/mnt/d/Github/Any/ABC/results/expansion_v2/RT_expanded.trim.faa",
+      "-m",
+      "MFP",
+      "-B",
+      "1000",
+      "--alrt",
+      "1000",
+      "-bnni",
+      "-T",
+      "2",
+      "--seed",
+      "20261212",
+      "--keep-ident",
+      "--prefix",
+      "/mnt/d/Github/Any/ABC/results/expansion_v2/RT_expanded"
+    ],
+    "returncode": 0,
+    "seconds": 247.125,
+    "log": "iqtree2_5.log"
+  },
+  {
+    "command": [
+      "mafft",
+      "--thread",
+      "2",
+      "--threadit",
+      "0",
+      "--localpair",
+      "--maxiterate",
+      "1000",
+      "/mnt/d/Github/Any/ABC/data/expansion_v2/RT_cellular.faa"
+    ],
+    "returncode": 0,
+    "seconds": 0.499,
+    "log": "mafft_6.log"
+  },
+  {
+    "command": [
+      "/mnt/d/Awang/Course/ABC/Cen/07_\u5de5\u5177/trimAl_Linux_x86-64/trimal",
+      "-in",
+      "/mnt/d/Github/Any/ABC/results/expansion_v2/RT_cellular.mafft.faa",
+      "-out",
+      "/mnt/d/Github/Any/ABC/results/expansion_v2/RT_cellular.trim.faa",
+      "-automated1"
+    ],
+    "returncode": 0,
+    "seconds": 0.038,
+    "log": "trimal_7.log"
+  },
+  {
+    "command": [
+      "/mnt/d/Awang/Course/ABC/Cen/07_\u5de5\u5177/iqtree-2.4.0-Linux-intel/bin/iqtree2",
+      "-s",
+      "/mnt/d/Github/Any/ABC/results/expansion_v2/RT_cellular.trim.faa",
+      "-m",
+      "MFP",
+      "-B",
+      "1000",
+      "--alrt",
+      "1000",
+      "-bnni",
+      "-T",
+      "2",
+      "--seed",
+      "20261212",
+      "--keep-ident",
+      "--prefix",
+      "/mnt/d/Github/Any/ABC/results/expansion_v2/RT_cellular"
+    ],
+    "returncode": 0,
+    "seconds": 164.12,
+    "log": "iqtree2_8.log"
+  }
+]

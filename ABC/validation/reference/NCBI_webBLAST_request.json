@@ -1,0 +1,13 @@
+{
+  "url": "https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Put&PROGRAM=blastn&DATABASE=nt&QUERY=AB088402.1&HITLIST_SIZE=10&EXPECT=1e-5&ENTREZ_QUERY=txid4573%5BORGN%5D+OR+txid4565%5BORGN%5D",
+  "parameters": {
+    "CMD": "Put",
+    "PROGRAM": "blastn",
+    "DATABASE": "nt",
+    "QUERY": "AB088402.1",
+    "HITLIST_SIZE": "10",
+    "EXPECT": "1e-5",
+    "ENTREZ_QUERY": "txid4573[ORGN] OR txid4565[ORGN]"
+  },
+  "RID": "HRZ5BZJV014"
+}

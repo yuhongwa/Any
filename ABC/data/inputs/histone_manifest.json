@@ -1,0 +1,681 @@
+[
+  {
+    "id": "Zma_CENH3",
+    "accession": "NP_001105520.1",
+    "organism": "Zea mays",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "centromeric histone H3 [Zea mays]",
+    "sequence": "MARTKHQAVRKTAEKPKKKLQFERSGGASTSATPERAAGTGGRAASGGDSVKKTKPRHRWRPGTVALREIRKYQKSTEPLIPFAPFVRVVRELTNFVTNGKVERYTAEALLALQEAAEFHLIELFEMANLCAIHAKRVTIMQKDIQLARRIGGRRWA",
+    "source": "NCBI GenBank/RefSeq"
+  },
+  {
+    "id": "Osa_CENH3",
+    "accession": "NP_001407555.1",
+    "organism": "Oryza sativa Japonica Group",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "histone H3-1 isoform 1 [Oryza sativa Japonica Group]",
+    "sequence": "MARTKHPAVRKSKAEPKKKLQFERSPRPSKAQRAGGGTGTSATTRSAAGTSASGTPRQQTKQRKPHRFRPGTVALREIRKFQKTTELLIPFAPFSRLVREITDFYSKDVSRWTLEALLALQEAAEYHLVDIFEVSNLCAIHAKRVTIMQKDMQLARRIGGRRPW",
+    "source": "NCBI GenBank/RefSeq"
+  },
+  {
+    "id": "Ath_CENH3",
+    "accession": "NP_563627.1",
+    "organism": "Arabidopsis thaliana",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "Histone superfamily protein [Arabidopsis thaliana]",
+    "sequence": "MARTKHRVTRSQPRNQTDAAGASSSQAAGPTTTPTRRGGEGGDNTQQTNPTTSPATGTRRGAKRSRQAMPRGSQKKSYRYRPGTVALKEIRHFQKQTNLLIPAASFIREVRSITHMLAPPQINRWTAEALVALQEAAEDYLVGLFSDSMLCAIHARRVTLMRKDFELARRLGGKGRPW",
+    "source": "NCBI GenBank/RefSeq"
+  },
+  {
+    "id": "Stu_CENH3",
+    "accession": "XP_006339687.1",
+    "organism": "Solanum tuberosum",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "histone H3-like centromeric protein HTR12 [Solanum tuberosum]",
+    "sequence": "MARTKHLAKRSRTKPSVAAGPSATPSTPTRKSPRSAPATSVQKPKQKKRYRPGTVALREIRHFQKTWNLVIPAAPFIRLVREISHFFAPGVTRWQAEALIAIQEAAEDFLVHLFEDAMLCAIHAKRVTLMKKDFELARRLGGKGQPW",
+    "source": "NCBI GenBank/RefSeq"
+  },
+  {
+    "id": "Hsa_CENH3",
+    "accession": "NP_001800.1",
+    "organism": "Homo sapiens",
+    "kind": "CENH3",
+    "group": "Animal",
+    "description": "histone H3-like centromeric protein A isoform a [Homo sapiens]",
+    "sequence": "MGPRRRSRKPEAPRRRSPSPTPTPGPSRRGPSLGASSHQHSRRRQGWLKEIRKLQKSTHLLIRKLPFSRLAREICVKFTRGVDFNWQAQALLALQEAAEAFLVHLFEDAYLLTLHAGRVTLFPKDVQLARRIRGLEEGLG",
+    "source": "NCBI GenBank/RefSeq"
+  },
+  {
+    "id": "Dme_CENH3",
+    "accession": "NP_523730.2",
+    "organism": "Drosophila melanogaster",
+    "kind": "CENH3",
+    "group": "Animal",
+    "description": "centromere identifier [Drosophila melanogaster]",
+    "sequence": "MPRHSRAKRAPRPSANNSKSPNDDDTAFRSPEPEDGTDYGLEFTTSQLTLQDNNRRSSTLRRDAGRRQPAARDSSTSGEEEDQENRYPTTRSPQTRRMTVQQESKTRAAGPVAAQNQTRRRKAANPMSRAKRMDREIRRLQHHPGTLIPKLPFSRLVREFIVKYSDDEPLRVTEGALLAMQESCEMYLTQRLADSYMLTKHRNRVTLEVRDMALMAYICDRGRQF",
+    "source": "NCBI GenBank/RefSeq"
+  },
+  {
+    "id": "Spo_CENH3",
+    "accession": "NP_596473.1",
+    "organism": "Schizosaccharomyces pombe",
+    "kind": "CENH3",
+    "group": "Fungi",
+    "description": "centromere-specific histone H3 CENP-A [Schizosaccharomyces pombe]",
+    "sequence": "MAKKSLMAEPGDPIPRPRKKRYRPGTTALREIRKYQRSTDLLIQRLPFSRIVREISSEFVANFSTDVGLRWQSTALQCLQEAAEAFLVHLFEDTNLCAIHAKRVTIMQRDMQLARRIRGA",
+    "source": "NCBI GenBank/RefSeq"
+  },
+  {
+    "id": "Sce_CENH3",
+    "accession": "NP_012875.2",
+    "organism": "Saccharomyces cerevisiae S288C",
+    "kind": "CENH3",
+    "group": "Fungi",
+    "description": "centromeric DNA-binding histone H3-like protein CSE4 [Saccharomyces cerevisiae S288C]",
+    "sequence": "MSSKQQWVSSAIQSDSSGRSLSNVNRLAGDQQSINDRALSLLQRTRATKNLFPRREERRRYESSKSDLDIETDYEDQAGNLEIETENEEEAEMETEVPAPVRTHSYALDRYVRQKRREKQRKQSLKRVEKKYTPSELALYEIRKYQRSTDLLISKIPFARLVKEVTDEFTTKDQDLRWQSMAIMALQEASEAYLVGLLEHTNLLALHAKRITIMKKDMQLARRIRGQFI",
+    "source": "NCBI GenBank/RefSeq"
+  },
+  {
+    "id": "Mmu_CENH3",
+    "accession": "NP_031707.1",
+    "organism": "Mus musculus",
+    "kind": "CENH3",
+    "group": "Animal",
+    "description": "histone H3-like centromeric protein A isoform 1 [Mus musculus]",
+    "sequence": "MGPRRKPQTPRRRPSSPAPGPSRQSSSVGSQTLRRRQKFMWLKEIKTLQKSTDLLFRKKPFSMVVREICEKFSRGVDFWWQAQALLALQEAAEAFLIHLFEDAYLLSLHAGRVTLFPKDIQLTRRIRGFEGGLP",
+    "source": "NCBI GenBank/RefSeq"
+  },
+  {
+    "id": "Cel_CENH3",
+    "accession": "NP_499128.1",
+    "organism": "Caenorhabditis elegans",
+    "kind": "CENH3",
+    "group": "Animal",
+    "description": "Histone H3-like centromeric protein hcp-3 [Caenorhabditis elegans]",
+    "sequence": "MADDTPIIEEIAEQNESVTRIMQRLKHDMQRVTSVPGFNTSAAGVNDLIDILNQYKKELEDDAANDYTEAHIHKIRLVTGKRNQYVLKLKQAEDEYHARKEQARRRASSMDFTVGRNSTNLVDYSHGRHHMPSYRRHDSSDEENYSMDGTNGDGNRAGPSNPDRGNRTGPSSSDRVRMRAGRNRVTKTRRYRPGQKALEEIRKYQKTEDLLIQKAPFARLVREIMQTSTPFGADCRIRSDAISALQEAAEAFLVEMFEGSSLISTHAKRVTLMTTDIQLYRRLCLRHL",
+    "source": "NCBI GenBank/RefSeq"
+  },
+  {
+    "id": "Pfa_CENH3",
+    "accession": "XP_001350068.1",
+    "organism": "Plasmodium falciparum 3D7",
+    "kind": "CENH3",
+    "group": "Alveolate",
+    "description": "histone H3-like centromeric protein CSE4 [Plasmodium falciparum 3D7]",
+    "sequence": "MVRTKKNIPNHNPLNAFNRDKSFKTNKTLPNRTVHHGISSKTTNINRPSVNRGGINEVAQKNLHRTNIRKPHRYRPGVLALKEIRAYQASTQLLIPKIPFVRVVKEITRLFELPDEQFRYTPEALLALQTASEAYLVSLFEDAYLCSLHANRVTLMPKDIHLARRIRGRD",
+    "source": "NCBI GenBank/RefSeq"
+  },
+  {
+    "id": "Tth_CENH3",
+    "accession": "XP_001011273.1",
+    "organism": "Tetrahymena thermophila SB210",
+    "kind": "CENH3",
+    "group": "Alveolate",
+    "description": "histone H3-like centromeric protein A [Tetrahymena thermophila SB210]",
+    "sequence": "MARKAYQPKRRSNSNQNQQRSDSLKKNKQDNLRSKSAGNQQGNEKNKKDIQDQRNKASTKKKRESSGEKYESARDKVIRRFRPGDNALKQLRQYNQTPSLLIRKLPFQRLIREISTRMTEEDSLRWTSFALVLLQTVVEDYMVSFFEDANACALHAKRVTLMSKDLALAARIRGQKNVTGIFIPTKK",
+    "source": "NCBI GenBank/RefSeq"
+  },
+  {
+    "id": "Ppa_CENH3",
+    "accession": "XP_024369047.1",
+    "organism": "Physcomitrium patens",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "histone H3-like centromeric protein CENH3 [Physcomitrium patens]",
+    "sequence": "MARRKTTPVHGNHRASTSSVGGAAVRPRKPHRWRPGTKALQEIRHYQKTCDLLIPRLPFARYVKEITMMYASDVSRWTAEALTALQEATEDYMCHLFEDTNLCAIHAKRVTIMPKDLQLARRLRGAIV",
+    "source": "NCBI GenBank/RefSeq"
+  },
+  {
+    "id": "Hvu_CENH3a",
+    "accession": "G1APU2",
+    "organism": "Hordeum vulgare subsp. vulgare",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "Alpha centromeric histone H3",
+    "sequence": "MARTKHPAVRKSKAPPKKKIGSASSPSAAQRRQETDGAGTSETPRRAGRGPAPAAAEGAPGEPTKRKPHRFRPGTVALREIRKYQKSVNFLIPFAPFVRLVREITEYYCPRVKRWTPQALLAVQEATEYHLVDIFERAHLCAIHAKRVTVMQKDMQLA",
+    "source": "UniProt UniProtKB unreviewed (TrEMBL)"
+  },
+  {
+    "id": "Hvu_CENH3b",
+    "accession": "G1APU3",
+    "organism": "Hordeum vulgare subsp. vulgare",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "Beta centromeric histone H3",
+    "sequence": "MARTKKTVAAKEKRPPCSKSEPQSQPKKKEKRAYRFRPGTVALREIRKYRKSTNMLIPFAPFVRLVRDIADNLTPLSNKKESKPTPWTPLALLSLQESAEYHLVDLFGKANLCAIHSHRVTIMLKDMQLARRIGTRSLW",
+    "source": "UniProt UniProtKB unreviewed (TrEMBL)"
+  },
+  {
+    "id": "Cre_CENH3a",
+    "accession": "A8J8Q1",
+    "organism": "Chlamydomonas reinhardtii",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "Core Histone H2A/H2B/H3 domain-containing protein",
+    "sequence": "MARTKQSKPARPGRKAQAEAATPTKSKRPSGAAATPTRGGRSPGGGTPTGKKPHRYRPGTVALREIRKYQKSTDLLIRKLPFSRLVREISNQMLREPFRWTAEALLALQEASEDMLVHLLEDCNLCAIHAKRVTIMPKDMQLARRIRGPIYGISSN",
+    "source": "UniProt UniProtKB unreviewed (TrEMBL)"
+  },
+  {
+    "id": "Ath_H3",
+    "accession": "P59169",
+    "organism": "Arabidopsis thaliana",
+    "kind": "H3",
+    "group": "Plant",
+    "description": "Histone H3.3",
+    "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKSAPTTGGVKKPHRYRPGTVALREIRKYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSHAVLALQEAAEAYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERA",
+    "source": "UniProt UniProtKB reviewed (Swiss-Prot)"
+  },
+  {
+    "id": "Osa_H3",
+    "accession": "Q0JCT1",
+    "organism": "Oryza sativa subsp. japonica",
+    "kind": "H3",
+    "group": "Plant",
+    "description": "Histone H3.3",
+    "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKSAPTTGGVKKPHRYRPGTVALREIRKYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSHAVLALQEAAEAYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERA",
+    "source": "UniProt UniProtKB reviewed (Swiss-Prot)"
+  },
+  {
+    "id": "Zma_H3",
+    "accession": "P69246",
+    "organism": "Zea mays",
+    "kind": "H3",
+    "group": "Plant",
+    "description": "Histone H3.2",
+    "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKSAPATGGVKKPHRFRPGTVALREIRKYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSSAVAALQEAAEAYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERA",
+    "source": "UniProt UniProtKB reviewed (Swiss-Prot)"
+  },
+  {
+    "id": "Stu_H3",
+    "accession": "A0A513RB38",
+    "organism": "Solanum tuberosum",
+    "kind": "H3",
+    "group": "Plant",
+    "description": "Histone H3",
+    "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKSAPATGGVKKPHRFRPGTVALREIRKYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSSAVAALQEAAEAYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERA",
+    "source": "UniProt UniProtKB unreviewed (TrEMBL)"
+  },
+  {
+    "id": "Ppa_H3",
+    "accession": "A9RDR6",
+    "organism": "Physcomitrium patens",
+    "kind": "H3",
+    "group": "Plant",
+    "description": "Histone H3",
+    "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKSAPTTGGVKKPHRYRPGTVALREIRKYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSHAVLALQEAAEAYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERA",
+    "source": "UniProt UniProtKB unreviewed (TrEMBL)"
+  },
+  {
+    "id": "Cre_H3",
+    "accession": "P50564",
+    "organism": "Chlamydomonas reinhardtii",
+    "kind": "H3",
+    "group": "Plant",
+    "description": "Histone H3 type 3",
+    "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKTPATGGVKKPHRYRPGTVALREIRKYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSQAVVALQEAAEAYLVGLFEDTNLCAITAKRVTIMPKDIQLARRIRGERA",
+    "source": "UniProt UniProtKB reviewed (Swiss-Prot)"
+  },
+  {
+    "id": "Hsa_H3",
+    "accession": "P68431",
+    "organism": "Homo sapiens",
+    "kind": "H3",
+    "group": "Animal",
+    "description": "Histone H3.1",
+    "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKSAPATGGVKKPHRYRPGTVALREIRRYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSSAVMALQEACEAYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERA",
+    "source": "UniProt UniProtKB reviewed (Swiss-Prot)"
+  },
+  {
+    "id": "Mmu_H3",
+    "accession": "P02301",
+    "organism": "Mus musculus",
+    "kind": "H3",
+    "group": "Animal",
+    "description": "Histone H3.3C",
+    "sequence": "MALTKQTARKSTGGKAPRKQLATKATRKSAPSTGGVKKPHRYRPGTVALREIRRYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSAAIGALQEASEAYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERA",
+    "source": "UniProt UniProtKB reviewed (Swiss-Prot)"
+  },
+  {
+    "id": "Dme_H3",
+    "accession": "C0HL66",
+    "organism": "Drosophila melanogaster",
+    "kind": "H3",
+    "group": "Animal",
+    "description": "Histone H3.3A",
+    "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKSAPSTGGVKKPHRYRPGTVALREIRRYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSAAIGALQEASEAYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERA",
+    "source": "UniProt UniProtKB reviewed (Swiss-Prot)"
+  },
+  {
+    "id": "Cel_H3",
+    "accession": "P08898",
+    "organism": "Caenorhabditis elegans",
+    "kind": "H3",
+    "group": "Animal",
+    "description": "Histone H3",
+    "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKSAPASGGVKKPHRYRPGTVALREIRRYQKSTELLIRRAPFQRLVREIAQDFKTDLRFQSSAVMALQEACEAYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERA",
+    "source": "UniProt UniProtKB reviewed (Swiss-Prot)"
+  },
+  {
+    "id": "Sce_H3",
+    "accession": "P61830",
+    "organism": "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)",
+    "kind": "H3",
+    "group": "Fungi",
+    "description": "Histone H3",
+    "sequence": "MARTKQTARKSTGGKAPRKQLASKAARKSAPSTGGVKKPHRYKPGTVALREIRRFQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSSAIGALQESVEAYLVSLFEDTNLAAIHAKRVTIQKKDIKLARRLRGERS",
+    "source": "UniProt UniProtKB reviewed (Swiss-Prot)"
+  },
+  {
+    "id": "Spo_H3",
+    "accession": "P09988",
+    "organism": "Schizosaccharomyces pombe (strain 972 / ATCC 24843)",
+    "kind": "H3",
+    "group": "Fungi",
+    "description": "Histone H3.1/H3.2",
+    "sequence": "MARTKQTARKSTGGKAPRKQLASKAARKAAPATGGVKKPHRYRPGTVALREIRRYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSSAIGALQEAVEAYLVSLFEDTNLCAIHGKRVTIQPKDMQLARRLRGERS",
+    "source": "UniProt UniProtKB reviewed (Swiss-Prot)"
+  },
+  {
+    "id": "Pfa_H3",
+    "accession": "C6KSV0",
+    "organism": "Plasmodium falciparum (isolate 3D7)",
+    "kind": "H3",
+    "group": "Alveolate",
+    "description": "Histone H3",
+    "sequence": "MARTKQTARKSTAGKAPRKQLASKAARKSAPISAGIKKPHRYRPGTVALREIRRYQKSTDLLIRKLPFQRLVREIAQDYKTDLRFQSSAVMALQEAAEAYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERS",
+    "source": "UniProt UniProtKB unreviewed (TrEMBL)"
+  },
+  {
+    "id": "Tth_H3",
+    "accession": "P41353",
+    "organism": "Tetrahymena thermophila (strain SB210)",
+    "kind": "H3",
+    "group": "Alveolate",
+    "description": "Histone H3.3",
+    "sequence": "MARTKQTARKSTGVKAPRKQLATKAARKSAPVSGGVKKPHKFRPGTVALREIRKYQKTTDLLIRKLPFQRLVRDIAMEMKSDIRFQSQAILALQEAAEAYLVGLFEDTNLCAIHARRVTIMTKDLHLARRIRGERF",
+    "source": "UniProt UniProtKB reviewed (Swiss-Prot)"
+  },
+  {
+    "id": "Hvu_H3",
+    "accession": "KAE8814771.1",
+    "organism": "Hordeum vulgare",
+    "kind": "H3",
+    "group": "Plant",
+    "description": "histone H3 [Hordeum vulgare]",
+    "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKSAPATGGVKKPHRFRPGTVALREIRKYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSSAVSALQEAAESYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERA",
+    "source": "NCBI GenBank/RefSeq"
+  },
+  {
+    "id": "Sbi_CENH3",
+    "accession": "XP_002441290.1",
+    "organism": "Sorghum bicolor",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "histone H3 [Sorghum bicolor]",
+    "sequence": "MARTKHQAVRKLPQKPKKKLQFERAGGASTSATPERRNAGTGGGAAARVARGRVEKKHRWRAGTVALREIRKYQKSTEPLIPFAPFVRVVKELTAFITDWRIGRYTPEALLALQEAAEFHLIELFEVANLCAIHAKRVTVMQKDIQLARRIGGRRWS",
+    "source": "NCBI GenBank/RefSeq",
+    "reference": "Frontiers 2021 supplementary accession table, doi:10.3389/fpls.2021.729734"
+  },
+  {
+    "id": "Sbi_H3",
+    "accession": "A0A1B6QLV9",
+    "organism": "Sorghum bicolor",
+    "kind": "H3",
+    "group": "Plant",
+    "description": "Histone H3",
+    "sequence": "MARTKSTARNSTGGKAPRKQLVKKIFIAARKRVPATGGVKKPRRYRPGTVALREIRKYQKGTELLIRKMPFQRLVREISQLHKSDLRFQSHAILALQEAAEAYLVALFEDTNLCAIHAKRVTIMPKDVHLATRIRGERH",
+    "source": "UniProt UniProtKB unreviewed (TrEMBL)"
+  },
+  {
+    "id": "Cam_CENH3",
+    "accession": "BAP26970.1",
+    "organism": "Cenchrus americanus",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "centromeric histone H3 isoform a [Cenchrus americanus]",
+    "sequence": "MARTKHQAVRTAGRPPKKKLQFERSPRQRAAQTGGASTSGTSGRGAPARGGAAAAGAAGRIKRPHRWRPGTVALREIRKFQKSTNPLIPFAPFIRLVREITNDYSKEVTRWTPEALLALQEAAEFHLIELFEVANLLAIHGKRVTIMQRDIQLARRIGGRRWS",
+    "source": "NCBI GenBank/RefSeq",
+    "reference": "Frontiers 2021 supplementary accession table, doi:10.3389/fpls.2021.729734"
+  },
+  {
+    "id": "Asa_CENH3",
+    "accession": "BAQ19382.1",
+    "organism": "Avena sativa",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "centromere specific histone H3, partial [Avena sativa]",
+    "sequence": "MARTKRPAVRNSRPPPKKKLRFAARTAEQETGGASTSAAPRRGARRPTATPAPGAPEQQRTRKPHRFKPGTVALREIRKYQKSTELLIPFAPFVRLVKEVTDWASPKVTRWTPQALVGLQEAAEYMLVDLFERANLCAIHAKRVTLMQKDIHLARRI",
+    "source": "NCBI GenBank/RefSeq",
+    "reference": "Frontiers 2021 supplementary accession table, doi:10.3389/fpls.2021.729734"
+  },
+  {
+    "id": "Sof_CENH3",
+    "accession": "ANC33050.1",
+    "organism": "Saccharum officinarum",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "centromere-specific histone 3, partial [Saccharum officinarum]",
+    "sequence": "MARTKHQAVRRPTQKPKKKLQFERAGGASTSATPERNAGTGGGAAARVTRGRVEKKLRWRAGTVALREIRKYQKSTEPLIPFAPFVRVVKELTGFITDWRIGRYTPEALLALQEAAEFHLIELFEVANLCAIHAKRVTVMQKDIQ",
+    "source": "NCBI GenBank/RefSeq",
+    "reference": "Frontiers 2021 supplementary accession table, doi:10.3389/fpls.2021.729734"
+  },
+  {
+    "id": "Egu_CENH3",
+    "accession": "XP_010931498.1",
+    "organism": "Elaeis guineensis",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "histone H3-like centromeric protein CENH3 isoform X3 [Elaeis guineensis]",
+    "sequence": "MARTKHFTNKLRYRPKKRLRWNQPSQQQAGEASTSGTRSRSIHRGRPSARGGEPEAPQEEGTPADQTRRGRRFRPGTVALREIRKLQRTWKLLIPFAPFVRLVKEITSFYSRDVSRWTAEALFAIQEATECYIHGLFEDANLCAIHAKRVTLMIKDIQLARRIGGKRHW",
+    "source": "NCBI GenBank/RefSeq",
+    "reference": "Frontiers 2021 supplementary accession table, doi:10.3389/fpls.2021.729734"
+  },
+  {
+    "id": "Egu_H3",
+    "accession": "A0A6I9QX79",
+    "organism": "Elaeis guineensis var. tenera",
+    "kind": "H3",
+    "group": "Plant",
+    "description": "Histone H3",
+    "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKSAPATGGVKKPHRFRPGTVALREIRKYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSSAVAALQEAAEAYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERA",
+    "source": "UniProt UniProtKB unreviewed (TrEMBL)"
+  },
+  {
+    "id": "Pda_CENH3",
+    "accession": "XP_008792454.1",
+    "organism": "Phoenix dactylifera",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "PREDICTED: histone H3-like isoform X1 [Phoenix dactylifera]",
+    "sequence": "MARTKHFSNKPRSRSRKRLQWNQPSQQQAGEASTSGTPSRSTPRGDSNARSSEAEATPGEGGTPATQARKRRRFRPGTVALREIRKLQKTWTLLIPAAPFVRLVREITNFYSRDVSRWTPEALVAIQEAAECYILGLFEDANLCAIHAKRVTLMQKDIQLARRIAGKRHW",
+    "source": "NCBI GenBank/RefSeq",
+    "reference": "Frontiers 2021 supplementary accession table, doi:10.3389/fpls.2021.729734"
+  },
+  {
+    "id": "Pda_H3",
+    "accession": "A0A8B7BNJ8",
+    "organism": "Phoenix dactylifera",
+    "kind": "H3",
+    "group": "Plant",
+    "description": "Histone H3.3-like",
+    "sequence": "MARTKQTARKSTGGKAPTKLLATKAARKSLPTAGGVKRPHRFRPGTVALREIRKYQKSTELLIRRLPFQRLVREIAQEFKTDMRFQSHAVLALQEAAEAYLVGLFEDANLCAIHAKRVTIMCRDIQLAKRIRGERA",
+    "source": "UniProt UniProtKB unreviewed (TrEMBL)"
+  },
+  {
+    "id": "Mac_CENH3",
+    "accession": "AKI32604.1",
+    "organism": "Musa acuminata var. zebrina",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "centromere specific histone 3 [Musa acuminata var. zebrina]",
+    "sequence": "MARTKHLSNRSSSRPRKRFHFGRSPGQRTPADANRPATPSGATPRTTATRSRNAPQGAPSQSKKQPRRRRFRPGVVALREIRNLQKTWNLLIPFAPFVRLVREITHFYSKEVNRWTPEALVAIQEAAETHMIEMFEDAYLCAIHAKRVTLMQKDIHLARRIGGRKHW",
+    "source": "NCBI GenBank/RefSeq",
+    "reference": "Frontiers 2021 supplementary accession table, doi:10.3389/fpls.2021.729734"
+  },
+  {
+    "id": "Aco_CENH3",
+    "accession": "XP_020113817.1",
+    "organism": "Ananas comosus",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "histone H3-like isoform X1 [Ananas comosus]",
+    "sequence": "MARTKHFSNKPSSRSKKRLQWNRSPRPRPGGATTSATPSTARPRSNAPPQGTGAAATTSPGQQQQQKQRQRHRFRPGTVALREIRKLQKSVKLLIPFAPFVRIVKEISNFYSKDVSRWAAEALLALQEAAESHLQELFADANLCAIHAKRVTLMQKDIQLARRIGGQRTW",
+    "source": "NCBI GenBank/RefSeq",
+    "reference": "Frontiers 2021 supplementary accession table, doi:10.3389/fpls.2021.729734"
+  },
+  {
+    "id": "Aco_H3",
+    "accession": "A0A199UYP4",
+    "organism": "Ananas comosus",
+    "kind": "H3",
+    "group": "Plant",
+    "description": "Histone H3",
+    "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKSAPTTGGVKKPHRYRPGTVALREIRKYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSHAVLALQEAAEAYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERA",
+    "source": "UniProt UniProtKB unreviewed (TrEMBL)"
+  },
+  {
+    "id": "Ace_CENH3",
+    "accession": "BAL45432.1",
+    "organism": "Allium cepa",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "centromere specific histone H3 variant [Allium cepa]",
+    "sequence": "MARTKQMAHKKLRRKLNVDEAGPSTPVTRSTEVNPKSSRPTPITEDRGTGARKKHRFRPGTVALREIRKYQKTAELLIPAAPFIRLVREITNLYSKEVTRWTPEALLAIQEAAEFFIINLLEEANLCAIHAKRVTLMQKDIQLARRIGGARHFS",
+    "source": "NCBI GenBank/RefSeq",
+    "reference": "Frontiers 2021 supplementary accession table, doi:10.3389/fpls.2021.729734"
+  },
+  {
+    "id": "Peq_CENH3",
+    "accession": "XP_020572267.1",
+    "organism": "Phalaenopsis equestris",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "histone H3-like centromeric protein cnp1 isoform X1 [Phalaenopsis equestris]",
+    "sequence": "MARSKHFSTSRDGRSRRGFGSNQTAAQKQKQTESVDTHSEPESNHAAVGGAENAGQPHEGGAPHGEAGEAHQRSKRRFKPGTVALREIRKLQKTWNHLIPAAPFIRIVKDMTFFYSQEVNRWQAEALVAIQEAAESYLIELFEDANLCAIHAKRVTLMQKDLHLARRIAGRRHW",
+    "source": "NCBI GenBank/RefSeq",
+    "reference": "Frontiers 2021 supplementary accession table, doi:10.3389/fpls.2021.729734"
+  },
+  {
+    "id": "Bra_CENH3",
+    "accession": "NP_001288957.1",
+    "organism": "Brassica rapa",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "histone H3-like centromeric protein HTR12 [Brassica rapa]",
+    "sequence": "MARTKHFASRARDRNPTNATASSSAAAAAGPSATPTRRGGSQGGEAQQTATPPATTTAGRKKGGTKRTKQAMPKSSNKKKTFRYKPGTVALREIRHFQKTTKLLIPAASFIREVRSVTQIFAPPDVTRWTAEALMAIQEAAEDFLVGLFSDAMLCAIHARRVTLMRKDFELARRLGGKGRPL",
+    "source": "NCBI GenBank/RefSeq",
+    "reference": "Frontiers 2021 supplementary accession table, doi:10.3389/fpls.2021.729734"
+  },
+  {
+    "id": "Bra_H3",
+    "accession": "A0A397YSL9",
+    "organism": "Brassica campestris",
+    "kind": "H3",
+    "group": "Plant",
+    "description": "Histone H3",
+    "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKSAPTTGGVKKPHRYRPGTVALREIRKYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSHAVLALQEAAEAYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERA",
+    "source": "UniProt UniProtKB unreviewed (TrEMBL)"
+  },
+  {
+    "id": "Dpu_CENH3",
+    "accession": "AID21730.1",
+    "organism": "Daucus pusillus",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "centromeric histone H3, partial [Daucus pusillus]",
+    "sequence": "MARTKHPAKRSSGHRSRGPPLSGTPRTRTPASPREADAQGQEQRKPHRFKPGTVALREIRKFQKTWNLLIPAAPFIRTVREISFYLAPSITRWQAEALRAIQEAAEDFIIHLFEDAMLCAIHARRVTVMKKDWELARRLGKKAQPW",
+    "source": "NCBI GenBank/RefSeq",
+    "reference": "Frontiers 2021 supplementary accession table, doi:10.3389/fpls.2021.729734"
+  },
+  {
+    "id": "Ppe_CENH3",
+    "accession": "XP_007219168.2",
+    "organism": "Prunus persica",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "histone H3-like centromeric protein HTR12 [Prunus persica]",
+    "sequence": "MARVKHTANRKDNKSSRNQPGGRSPAPSPATQPEPSGRTQRSERNSPTTPGTQKKKRPQRNAPTTPETQRKKRRFRPGTVALREIRHFQKTCSLLIPAAPFIRAVREVSNNLSRGSIRWTPDALLAIQEAAEDHLVHLFEDSMLCAIHAKRVTLMKKDFELARRIGGIGRQW",
+    "source": "NCBI GenBank/RefSeq",
+    "reference": "Frontiers 2021 supplementary accession table, doi:10.3389/fpls.2021.729734"
+  },
+  {
+    "id": "Ppe_H3",
+    "accession": "A0A251NSN5",
+    "organism": "Prunus persica",
+    "kind": "H3",
+    "group": "Plant",
+    "description": "Histone H3",
+    "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKSAPTTGGVKKPHRYRPGTVALREIRKYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSHAVLALQEAAEAYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERA",
+    "source": "UniProt UniProtKB unreviewed (TrEMBL)"
+  },
+  {
+    "id": "Vvi_CENH3",
+    "accession": "XP_010661899.1",
+    "organism": "Vitis vinifera",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "histone H3-like centromeric protein CENH3 isoform X1 [Vitis vinifera]",
+    "sequence": "MTRTKHLARKSRNRRRQFAATPASPASAGPSSAPPRRPTRTATDASPSTAGSQGQRKPFRYRPGTVALREIRRFQKTTHLLIPAAPFIRTVREISYFFAPEISRWTAEALVALQEAAEDYLVHLFEDAMLCAIHAKRVTLMKKDWELARRIGGKGQPW",
+    "source": "NCBI GenBank/RefSeq",
+    "reference": "Frontiers 2021 supplementary accession table, doi:10.3389/fpls.2021.729734"
+  },
+  {
+    "id": "Vvi_H3",
+    "accession": "Q71H73",
+    "organism": "Vitis vinifera",
+    "kind": "H3",
+    "group": "Plant",
+    "description": "Histone H3.3",
+    "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKSAPTTGGVKKPHRYRPGTVALREIRKYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSHAVLALQEAAEAYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERA",
+    "source": "UniProt UniProtKB reviewed (Swiss-Prot)"
+  },
+  {
+    "id": "Csa_CENH3",
+    "accession": "XP_011659153.1",
+    "organism": "Cucumis sativus",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "histone H3-like centromeric protein HTR12 isoform X2 [Cucumis sativus]",
+    "sequence": "MARARHPPRRKSNRTPSGSGAAQSSPTAPSTPLNGRTQNVRQAQNSSSRTIKKKKRFRPGTVALKEIRNLQKSWNLLIPASCFIRAVKEVSNQLAPQITRWQAEALVALQEAAEDFLVHLFEDTMLCAIHAKRVTIMKKDFELARRLGGKGRPW",
+    "source": "NCBI GenBank/RefSeq",
+    "reference": "Frontiers 2021 supplementary accession table, doi:10.3389/fpls.2021.729734"
+  },
+  {
+    "id": "Csa_H3",
+    "accession": "A0A0A0KX00",
+    "organism": "Cucumis sativus",
+    "kind": "H3",
+    "group": "Plant",
+    "description": "Histone H3",
+    "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKSAPATGGVKKPHRFRPGTVALREIRKYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSSAVAALQEAAEAYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERA",
+    "source": "UniProt UniProtKB unreviewed (TrEMBL)"
+  },
+  {
+    "id": "Cmo_CENH3",
+    "accession": "XP_022959605.1",
+    "organism": "Cucurbita moschata",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "histone H3-like centromeric protein HTR12 [Cucurbita moschata]",
+    "sequence": "MARAKHPTQRNSNRKPSVAGASPSSSAAPSTPLSGRTQSGRQTQSPLSRTTGKKRRFRPGTVALREIRQLQKSWNLLIPASNFIRAVKEVSYQLAPQVTRWQAEALIALQEAAEDFLVHLFEDTMLCAIHAKRVTIMKKDFELARRLGGKGRPW",
+    "source": "NCBI GenBank/RefSeq",
+    "reference": "Frontiers 2021 supplementary accession table, doi:10.3389/fpls.2021.729734"
+  },
+  {
+    "id": "Cmo_H3",
+    "accession": "A0A6J1ETI9",
+    "organism": "Cucurbita moschata",
+    "kind": "H3",
+    "group": "Plant",
+    "description": "Histone H3",
+    "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKSAPATGGVKKPHRFRPGTVALREIRKYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSSAVAALQEAAEAYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERA",
+    "source": "UniProt UniProtKB unreviewed (TrEMBL)"
+  },
+  {
+    "id": "Ssy_CENH3a",
+    "accession": "AUN88454.1",
+    "organism": "Secale sylvestre",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "alpha centromeric histone H3 [Secale sylvestre]",
+    "sequence": "MARTKHPAVRKTKVPPKKKLGTRPSGGTQRRQDTDGAGTSATPRRAGRAAAPGAAEGATGQPKQRKPHRFRPGTVALREIRKYQKSVEFLIPFAPFVRLIKEVTDFFCPEISRWTPQALVAIQEAAEYHLVDVFERANHCAIHAKRVTVMQKDIQLARRIGGRRLW",
+    "source": "NCBI GenBank/RefSeq",
+    "reference": "Frontiers 2021 supplementary accession table, doi:10.3389/fpls.2021.729734"
+  },
+  {
+    "id": "Ssy_CENH3b",
+    "accession": "AUN88469.1",
+    "organism": "Secale sylvestre",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "beta centromeric histone H3 [Secale sylvestre]",
+    "sequence": "MGRTKHAVAATATTPETKKRLRFELSPRWRPPPPLRQVPPQPQPEKKKKRAYRFRPGTVALREIRKYQKSTEPLIPFAPFVRLVKEITTDLTKGEINHWTPQALVSLQEAAEYHIVDVFEKANLCAIHAKRVTIMQKDIQLARRIGGRRLW",
+    "source": "NCBI GenBank/RefSeq",
+    "reference": "Frontiers 2021 supplementary accession table, doi:10.3389/fpls.2021.729734"
+  },
+  {
+    "id": "Tae_CENH3",
+    "accession": "AEH95350.1",
+    "organism": "Triticum aestivum",
+    "kind": "CENH3",
+    "group": "Plant",
+    "description": "centromeric histone 3 [Triticum aestivum]",
+    "sequence": "MARTKHPAVRKTKALPKKQLGTRPSAGTPRRQETDGAGTSATPRRAGRAAAPGAAEGATGQPKQRKPHRFRPGTVALREIRKYQKSVDFLIPFAPFVRLIKEVTDFFCPEISRWTPQALVAIQEAAEYHLVDVFERANHCAIHAKRVTVMQKDIQLARRIGGRRLW",
+    "source": "NCBI GenBank/RefSeq",
+    "reference": "Published wheat CENH3 reference AEH95350"
+  },
+  {
+    "id": "Tae_H3",
+    "accession": "P68428",
+    "organism": "Triticum aestivum",
+    "kind": "H3",
+    "group": "Plant",
+    "description": "Histone H3.2",
+    "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKSAPATGGVKKPHRFRPGTVALREIRKYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSSAVSALQEAAEAYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERA",
+    "source": "UniProt UniProtKB reviewed (Swiss-Prot)"
+  },
+  {
+    "id": "Dre_CENH3",
+    "accession": "Q803H4",
+    "organism": "Danio rerio",
+    "kind": "CENH3",
+    "group": "Animal",
+    "description": "Histone H3-like centromeric protein A",
+    "sequence": "MPRHTSAHKRKPSTPRRRSPPASLPPPAGSRTRRHSGPSGSSPRKKHKFRPGTRALMEIRKYQKSTGLLLRKAPFSRLVREVCQMFSREHMMWQGYALMALQEAAEAFMVRLFSDANLCAIHAKRVTLFPRDIQLARRIRGVEHM",
+    "source": "UniProt UniProtKB reviewed (Swiss-Prot)"
+  },
+  {
+    "id": "Dre_H3",
+    "accession": "Q4QRF4",
+    "organism": "Danio rerio",
+    "kind": "H3",
+    "group": "Animal",
+    "description": "Histone H3.2",
+    "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKSAPATGGVKKPHRYRPGTVALREIRRYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSSAVMALQEASEAYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERA",
+    "source": "UniProt UniProtKB reviewed (Swiss-Prot)"
+  },
+  {
+    "id": "Gga_CENH3",
+    "accession": "Q6XXM1",
+    "organism": "Gallus gallus",
+    "kind": "CENH3",
+    "group": "Animal",
+    "description": "Histone H3-like centromeric protein A",
+    "sequence": "MPRPKPRSPRRRGRPPPAAPPPPPARPRARRYRPGQRALREIRRYQSSTALLLRRQPFARVVREICLLFTRGVDYRWQAMALLALQEAAEAFLVHLLEDAYLCSLHARRVTLYPKDLQLARRLRGLQGEGF",
+    "source": "UniProt UniProtKB reviewed (Swiss-Prot)"
+  },
+  {
+    "id": "Gga_H3",
+    "accession": "P84229",
+    "organism": "Gallus gallus",
+    "kind": "H3",
+    "group": "Animal",
+    "description": "Histone H3.2",
+    "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKSAPATGGVKKPHRYRPGTVALREIRRYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSSAVMALQEASEAYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERA",
+    "source": "UniProt UniProtKB reviewed (Swiss-Prot)"
+  },
+  {
+    "id": "Xtr_CENH3",
+    "accession": "Q28I31",
+    "organism": "Xenopus tropicalis",
+    "kind": "CENH3",
+    "group": "Animal",
+    "description": "Histone H3-like centromeric protein A",
+    "sequence": "MRPGSTPASRRKSRPPRRVSPPLPTTSTRSPGRPSAPEQRKAPRATPKKRFRPGTRALMEIRKYQKSTELLIRKAPFSRLVREVCMTYACGLNYSWQSMALMALQEASEAFLVRLFEDSYLCSLHAKRVTLYVQDIQLARRIRGVTEGLG",
+    "source": "UniProt UniProtKB reviewed (Swiss-Prot)"
+  },
+  {
+    "id": "Xtr_H3",
+    "accession": "Q28D37",
+    "organism": "Xenopus tropicalis",
+    "kind": "H3",
+    "group": "Animal",
+    "description": "Histone H3.2",
+    "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKSAPATGGVKKPHRYRPGTVALREIRRYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSSAVMALQEASEAYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERA",
+    "source": "UniProt UniProtKB reviewed (Swiss-Prot)"
+  }
+]

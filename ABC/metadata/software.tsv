@@ -1,0 +1,13 @@
+software	version_used	role	official_source
+Python	3.11.15 (analysis); 3.12.14 (Windows documents)	orchestration	https://www.python.org/
+Biopython	1.88	sequence and tree parsing	https://biopython.org/
+NCBI BLAST+	2.12.0	local similarity search	https://blast.ncbi.nlm.nih.gov/doc/blast-help/downloadblastdata.html
+MAFFT	7.505	L-INS-i alignments	https://mafft.cbrc.jp/alignment/software/
+EMBOSS	6.6.0	Water/dotmatcher	https://emboss.sourceforge.net/
+TRF	4.10.0rc2	tandem repeats	https://github.com/Benson-Genomics-Lab/TRF
+IQ-TREE	2.4.0	ML trees and support	https://github.com/iqtree/iqtree2/releases/tag/v2.4.0
+trimAl	1.5.1	alignment trimming	https://github.com/inab/trimal/releases/tag/v1.5.1
+NumPy	1.26.4 (analysis)	numerical work	https://numpy.org/
+Matplotlib	3.11.1 (analysis)	vector and PNG plots	https://matplotlib.org/
+python-docx	1.2.0	Word generation	https://python-docx.readthedocs.io/
+lxml	6.2.1	OOXML processing	https://lxml.de/

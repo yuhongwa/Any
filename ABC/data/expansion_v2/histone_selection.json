@@ -1,0 +1,238 @@
+[
+  {
+    "target": "Candida albicans",
+    "taxon_id": 5476,
+    "query": "taxonomy_id:5476 AND (protein_name:\"Histone H3\" OR gene:CSE4 OR gene:CENH3 OR gene:CENPA OR gene:CME099C)",
+    "eligible_CENH3": 2,
+    "eligible_H3": 4,
+    "included": [
+      {
+        "id": "Cal_CENH3",
+        "accession": "Q59LN9",
+        "organism": "Candida albicans (strain SC5314 / ATCC MYA-2876)",
+        "kind": "CENH3",
+        "group": "Yeast",
+        "description": "Histone H3-like centromeric protein CSE4",
+        "sequence": "MARLSGQSSGRQTGQGTSAEAIRQQREELRRQRELRLQQQQQAERQQQRQQYRTEQSPIVPAATSSSRYSQFGIYRNQPGDVVDTLASSLPRRTTTTRPEVNRTVPRVKKRYRPGTKALREIRQYQKSTDLLIRKLPFARLVREISLDFVGPSYGLRWQSNAILALQEASESFLIHLLEDTNLCAIHAKRVTIMQKDIQLARRIRGQSWIL",
+        "source": "UniProt UniProtKB reviewed (Swiss-Prot)",
+        "source_url": "https://www.uniprot.org/uniprotkb/Q59LN9/entry",
+        "evidence": "database annotation; experimental literature must be considered separately"
+      },
+      {
+        "id": "Cal_H3",
+        "accession": "Q59VN2",
+        "organism": "Candida albicans (strain SC5314 / ATCC MYA-2876)",
+        "kind": "H3",
+        "group": "Yeast",
+        "description": "Histone H3.1/H3.2",
+        "sequence": "MARTKQTARKSTGGKAPRKQLASKAARKSAPSTGGVKKPHRYKPGTVALREIRRFQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSSAIGALQEAVEAYLVGLFEDTNLCAIHAKRVTIQKKDMQLARRLRGERS",
+        "source": "UniProt UniProtKB reviewed (Swiss-Prot)",
+        "source_url": "https://www.uniprot.org/uniprotkb/Q59VN2/entry",
+        "evidence": "database annotation; experimental literature must be considered separately"
+      }
+    ]
+  },
+  {
+    "target": "Nakaseomyces glabratus",
+    "taxon_id": 5478,
+    "query": "taxonomy_id:5478 AND (protein_name:\"Histone H3\" OR gene:CSE4 OR gene:CENH3 OR gene:CENPA OR gene:CME099C)",
+    "eligible_CENH3": 1,
+    "eligible_H3": 1,
+    "included": [
+      {
+        "id": "Cgl_CENH3",
+        "accession": "Q874J6",
+        "organism": "Candida glabrata (strain ATCC 2001 / BCRC 20586 / JCM 3761 / NBRC 0622 / NRRL Y-65 / CBS 138)",
+        "kind": "CENH3",
+        "group": "Yeast",
+        "description": "Histone H3-like centromeric protein CSE4",
+        "sequence": "MSTRQAVFERDVDEDRWPRSARGLAGVNTVFEGDSEINSKAMRLLEKTRHRRNLLNRREDRRRYLGGVKAKAIESDYYHRNQLPSSYDAGNDDFEPINNSHVESEEENKRLPEKYSLDKYVKRSRKQRDHRHIVAKPKEKRNFAPSKLAMYEIEKYQRSTALLIQKIPFAKLVKEVTEEFAGESQDLRWQSMAILALQEASEAYLVGLLEHTNLLALHAKRITIMKKDMQLARRIRGQFI",
+        "source": "UniProt UniProtKB reviewed (Swiss-Prot)",
+        "source_url": "https://www.uniprot.org/uniprotkb/Q874J6/entry",
+        "evidence": "database annotation; experimental literature must be considered separately"
+      },
+      {
+        "id": "Cgl_H3",
+        "accession": "P61833",
+        "organism": "Candida glabrata (strain ATCC 2001 / BCRC 20586 / JCM 3761 / NBRC 0622 / NRRL Y-65 / CBS 138)",
+        "kind": "H3",
+        "group": "Yeast",
+        "description": "Histone H3",
+        "sequence": "MARTKQTARKSTGGKAPRKQLASKAARKSAPSTGGVKKPHRYKPGTVALREIRRFQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSSAIGALQESVEAYLVSLFEDTNLAAIHAKRVTIQKKDIKLARRLRGERS",
+        "source": "UniProt UniProtKB reviewed (Swiss-Prot)",
+        "source_url": "https://www.uniprot.org/uniprotkb/P61833/entry",
+        "evidence": "database annotation; experimental literature must be considered separately"
+      }
+    ]
+  },
+  {
+    "target": "Kluyveromyces lactis",
+    "taxon_id": 28985,
+    "query": "taxonomy_id:28985 AND (protein_name:\"Histone H3\" OR gene:CSE4 OR gene:CENH3 OR gene:CENPA OR gene:CME099C)",
+    "eligible_CENH3": 1,
+    "eligible_H3": 1,
+    "included": [
+      {
+        "id": "Kla_CENH3",
+        "accession": "Q6CTI2",
+        "organism": "Kluyveromyces lactis (strain ATCC 8585 / CBS 2359 / DSM 70799 / NBRC 1267 / NRRL Y-1140 / WM37)",
+        "kind": "CENH3",
+        "group": "Yeast",
+        "description": "Histone H3-like centromeric protein CSE4",
+        "sequence": "MEQSIRSIDGSRSLSNVGASLIDRESINQRALQLLQRNRRRRLLLNRSEDKARYIQPERSASSQQIHPPEHHISAHERITKARGTRYKPTDLALAEIRKYQRSTDLLISRMPFARLVKEVTDQFTTESEPLRWQSMAIMALQEASEAYLVGLLEHTNLLALHAKRITIMRKDMQLARRIRGQFI",
+        "source": "UniProt UniProtKB reviewed (Swiss-Prot)",
+        "source_url": "https://www.uniprot.org/uniprotkb/Q6CTI2/entry",
+        "evidence": "database annotation; experimental literature must be considered separately"
+      },
+      {
+        "id": "Kla_H3",
+        "accession": "P61831",
+        "organism": "Kluyveromyces lactis (strain ATCC 8585 / CBS 2359 / DSM 70799 / NBRC 1267 / NRRL Y-1140 / WM37)",
+        "kind": "H3",
+        "group": "Yeast",
+        "description": "Histone H3",
+        "sequence": "MARTKQTARKSTGGKAPRKQLASKAARKSAPSTGGVKKPHRYKPGTVALREIRRFQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSSAIGALQESVEAYLVSLFEDTNLAAIHAKRVTIQKKDIKLARRLRGERS",
+        "source": "UniProt UniProtKB reviewed (Swiss-Prot)",
+        "source_url": "https://www.uniprot.org/uniprotkb/P61831/entry",
+        "evidence": "database annotation; experimental literature must be considered separately"
+      }
+    ]
+  },
+  {
+    "target": "Yarrowia lipolytica",
+    "taxon_id": 4952,
+    "query": "taxonomy_id:4952 AND (protein_name:\"Histone H3\" OR gene:CSE4 OR gene:CENH3 OR gene:CENPA OR gene:CME099C)",
+    "eligible_CENH3": 1,
+    "eligible_H3": 1,
+    "included": [
+      {
+        "id": "Yli_CENH3",
+        "accession": "Q6CER9",
+        "organism": "Yarrowia lipolytica (strain CLIB 122 / E 150)",
+        "kind": "CENH3",
+        "group": "Yeast",
+        "description": "Histone H3-like centromeric protein CSE4",
+        "sequence": "MARISLASSSAGVAGKPRGGGGLHPLGQTRKTLPGERRDTTQKITKPRYKPGQKALKEIRRYQRGTELLIAKLPFARVVREVALNYLGSEYGNLQWQSMALLALQEAAEAFLVHLFEDVNLCAIHAKRVTIMQKDMQLARRIRGAWGGAG",
+        "source": "UniProt UniProtKB reviewed (Swiss-Prot)",
+        "source_url": "https://www.uniprot.org/uniprotkb/Q6CER9/entry",
+        "evidence": "database annotation; experimental literature must be considered separately"
+      },
+      {
+        "id": "Yli_H3",
+        "accession": "Q6C0C4",
+        "organism": "Yarrowia lipolytica (strain CLIB 122 / E 150)",
+        "kind": "H3",
+        "group": "Yeast",
+        "description": "Histone H3",
+        "sequence": "MARTKSTVIARKVTGGKAPRKQIGSKAARKSAAPSNTSGGVKKPHRYKPGTVALREIRRYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSSAIGALQESVEAYLVSLFEDTNLCAIHAKRVTIQKKDIHLARRLRGE",
+        "source": "UniProt UniProtKB reviewed (Swiss-Prot)",
+        "source_url": "https://www.uniprot.org/uniprotkb/Q6C0C4/entry",
+        "evidence": "database annotation; experimental literature must be considered separately"
+      }
+    ]
+  },
+  {
+    "target": "Saccharomyces paradoxus",
+    "taxon_id": 27291,
+    "query": "taxonomy_id:27291 AND (protein_name:\"Histone H3\" OR gene:CSE4 OR gene:CENH3 OR gene:CENPA OR gene:CME099C)",
+    "eligible_CENH3": 0,
+    "eligible_H3": 0,
+    "included": []
+  },
+  {
+    "target": "Volvox carteri",
+    "taxon_id": 3067,
+    "query": "taxonomy_id:3067 AND (protein_name:\"Histone H3\" OR gene:CSE4 OR gene:CENH3 OR gene:CENPA OR gene:CME099C)",
+    "eligible_CENH3": 0,
+    "eligible_H3": 3,
+    "included": [
+      {
+        "id": "Vca_H3",
+        "accession": "P08437",
+        "organism": "Volvox carteri",
+        "kind": "H3",
+        "group": "Green_alga",
+        "description": "Histone H3",
+        "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKTPATGGVKKPHRYRPGTVALREIRKYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSQAVLALQEAAEAYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERA",
+        "source": "UniProt UniProtKB reviewed (Swiss-Prot)",
+        "source_url": "https://www.uniprot.org/uniprotkb/P08437/entry",
+        "evidence": "database annotation; experimental literature must be considered separately"
+      }
+    ]
+  },
+  {
+    "target": "Chlorella variabilis",
+    "taxon_id": 554065,
+    "query": "taxonomy_id:554065 AND (protein_name:\"Histone H3\" OR gene:CSE4 OR gene:CENH3 OR gene:CENPA OR gene:CME099C)",
+    "eligible_CENH3": 0,
+    "eligible_H3": 4,
+    "included": [
+      {
+        "id": "Cva_H3",
+        "accession": "E1ZFV1",
+        "organism": "Chlorella variabilis",
+        "kind": "H3",
+        "group": "Green_alga",
+        "description": "Histone H3",
+        "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKSAPATGGVKKPHRYRPGTVALREIRKYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSSAVLALQEAAEAYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERA",
+        "source": "UniProt UniProtKB unreviewed (TrEMBL)",
+        "source_url": "https://www.uniprot.org/uniprotkb/E1ZFV1/entry",
+        "evidence": "database annotation; experimental literature must be considered separately"
+      }
+    ]
+  },
+  {
+    "target": "Cyanidioschyzon merolae",
+    "taxon_id": 45157,
+    "query": "taxonomy_id:45157 AND (protein_name:\"Histone H3\" OR gene:CSE4 OR gene:CENH3 OR gene:CENPA OR gene:CME099C)",
+    "eligible_CENH3": 1,
+    "eligible_H3": 1,
+    "included": [
+      {
+        "id": "Cme_CENH3",
+        "accession": "M1UPI1",
+        "organism": "Cyanidioschyzon merolae (strain NIES-3377 / 10D)",
+        "kind": "CENH3",
+        "group": "Red_alga",
+        "description": "Histone H3 variant",
+        "sequence": "MVRVFGNPVGGAHQYRQTQALNRDESLREQLQRTTVAEQDENIEPEPERSSPDEAQSRLKSLLGSVARSSSLLGRRVAGPPGSSLSNLAETRLLTEEAANRPTGAGRSERVSAGRAEPLPPGPTTATTNADANTVQRGLSVASAFPPRAPLQAAGFTVARRTTRSGVQRKHRFRPGSRAIMEIRKFQRSTELLLRRLPFARLVREICERLFGSSAFRWQASALEALQTAAEDYLIHLFEDSNLCAIHARRVTIMPRDIALARRIRGYHSDPHGYL",
+        "source": "UniProt UniProtKB unreviewed (TrEMBL)",
+        "source_url": "https://www.uniprot.org/uniprotkb/M1UPI1/entry",
+        "evidence": "database annotation; experimental literature must be considered separately"
+      },
+      {
+        "id": "Cme_H3",
+        "accession": "M1UTW6",
+        "organism": "Cyanidioschyzon merolae (strain NIES-3377 / 10D)",
+        "kind": "H3",
+        "group": "Red_alga",
+        "description": "Histone H3",
+        "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKSAPSVGGVKKPHRYRPGTVALREIRRYQKSTELLIRKLPFQRLVREIAQDFKTDLRFQSSAVLALQEAAEAYLVNLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERA",
+        "source": "UniProt UniProtKB unreviewed (TrEMBL)",
+        "source_url": "https://www.uniprot.org/uniprotkb/M1UTW6/entry",
+        "evidence": "database annotation; experimental literature must be considered separately"
+      }
+    ]
+  },
+  {
+    "target": "Phaeodactylum tricornutum",
+    "taxon_id": 2850,
+    "query": "taxonomy_id:2850 AND (protein_name:\"Histone H3\" OR gene:CSE4 OR gene:CENH3 OR gene:CENPA OR gene:CME099C)",
+    "eligible_CENH3": 0,
+    "eligible_H3": 2,
+    "included": [
+      {
+        "id": "Ptr_H3",
+        "accession": "B7FR39",
+        "organism": "Phaeodactylum tricornutum (strain CCAP 1055/1)",
+        "kind": "H3",
+        "group": "Diatom",
+        "description": "Histone H3",
+        "sequence": "MARTKQTARKSTGGKAPRKQLATKAARKSAPATGGVKKPHRYRPGTVALREIRRYQKSTDLLIRKLPFQRLVREIAQDFKSDLRFQGSAVLALQEAAEAYLVGLFEDTNLCAIHAKRVTIMPKDIQLARRIRGERS",
+        "source": "UniProt UniProtKB unreviewed (TrEMBL)",
+        "source_url": "https://www.uniprot.org/uniprotkb/B7FR39/entry",
+        "evidence": "database annotation; experimental literature must be considered separately"
+      }
+    ]
+  }
+]

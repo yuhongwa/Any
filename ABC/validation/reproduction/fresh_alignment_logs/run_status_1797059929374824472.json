@@ -1,0 +1,118 @@
+{
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+  "executable": "/mnt/d/Github/Any/ABC/.venv-repro/bin/python",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "steps": [
+    "search",
+    "trees",
+    "domains",
+    "sensitivity",
+    "summary",
+    "context",
+    "figures",
+    "report"
+  ],
+  "jobs": [
+    {
+      "step": "search",
+      "script": "04_analyze.py",
+      "arguments": [
+        "search"
+      ],
+      "returncode": 0,
+      "seconds": 4.321,
+      "log": "results/logs/workflow_04_analyze_search.log"
+    },
+    {
+      "step": "search",
+      "script": "12_full_search.py",
+      "arguments": [],
+      "returncode": 0,
+      "seconds": 19.652,
+      "log": "results/logs/workflow_12_full_search.log"
+    },
+    {
+      "step": "trees",
+      "script": "04_analyze.py",
+      "arguments": [
+        "trees"
+      ],
+      "returncode": 0,
+      "seconds": 266.657,
+      "log": "results/logs/workflow_04_analyze_trees.log"
+    },
+    {
+      "step": "domains",
+      "script": "13_domains_and_satellite_tree.py",
+      "arguments": [],
+      "returncode": 0,
+      "seconds": 9.169,
+      "log": "results/logs/workflow_13_domains_and_satellite_tree.log"
+    },
+    {
+      "step": "sensitivity",
+      "script": "16_HFD_sensitivity.py",
+      "arguments": [],
+      "returncode": 0,
+      "seconds": 65.153,
+      "log": "results/logs/workflow_16_HFD_sensitivity.log"
+    },
+    {
+      "step": "summary",
+      "script": "09_summarize.py",
+      "arguments": [],
+      "returncode": 0,
+      "seconds": 0.439,
+      "log": "results/logs/workflow_09_summarize.log"
+    },
+    {
+      "step": "context",
+      "script": "33_hit_context.py",
+      "arguments": [],
+      "returncode": 0,
+      "seconds": 6.352,
+      "log": "results/logs/workflow_33_hit_context.log"
+    },
+    {
+      "step": "figures",
+      "script": "10_figures.py",
+      "arguments": [],
+      "returncode": 0,
+      "seconds": 3.249,
+      "log": "results/logs/workflow_10_figures.log"
+    },
+    {
+      "step": "figures",
+      "script": "15_satellite_figure.py",
+      "arguments": [],
+      "returncode": 0,
+      "seconds": 1.512,
+      "log": "results/logs/workflow_15_satellite_figure.log"
+    },
+    {
+      "step": "figures",
+      "script": "34_figure1_context.py",
+      "arguments": [],
+      "returncode": 0,
+      "seconds": 1.525,
+      "log": "results/logs/workflow_34_figure1_context.log"
+    },
+    {
+      "step": "report",
+      "script": "35_build_polished_paper.py",
+      "arguments": [],
+      "returncode": 0,
+      "seconds": 1.664,
+      "log": "results/logs/workflow_35_build_polished_paper.log"
+    },
+    {
+      "step": "report",
+      "script": "36_audit_polished_paper.py",
+      "arguments": [],
+      "returncode": 1,
+      "seconds": 0.947,
+      "log": "results/logs/workflow_36_audit_polished_paper.log"
+    }
+  ],
+  "status": "FAILED"
+}

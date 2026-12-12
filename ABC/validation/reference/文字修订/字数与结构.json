@@ -1,0 +1,21 @@
+{
+  "count_basis": "Paragraph characters, including captions; excluding tables and bibliography, same rule for both versions",
+  "old_main_characters": 5167,
+  "new_main_characters": 8251,
+  "results_before": {
+    "3.1": 499,
+    "3.2": 308,
+    "3.3": 417,
+    "3.4": 404
+  },
+  "results_after": {
+    "3.1": 1140,
+    "3.2": 319,
+    "3.3": 402,
+    "3.4": 399
+  },
+  "old_images": 14,
+  "new_images": 16,
+  "bibliography": 16,
+  "output": "D:\\Awang\\Course\\ABC\\Cen\\05_报告\\pku26gXr3_课程论文_修订版_含附录.docx"
+}

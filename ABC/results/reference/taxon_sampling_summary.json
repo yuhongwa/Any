@@ -1,0 +1,13 @@
+{
+  "combined_protein_species": 58,
+  "histone_species": 36,
+  "RT_host_species": 28,
+  "plant_histone_species": 25,
+  "angiosperm_histone_species": 23,
+  "angiosperm_histone_orders": 10,
+  "combined_angiosperm_orders": 17,
+  "alias_merge": {
+    "Brassica campestris": "Brassica rapa"
+  },
+  "alias_reference": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=7636"
+}

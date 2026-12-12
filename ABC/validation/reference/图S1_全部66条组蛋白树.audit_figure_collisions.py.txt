@@ -1,0 +1,10 @@
+Nature Figure Rendered Collision Audit
+pdf: D:\Awang\Course\ABC\Cen\04_科研图\图S1_全部66条组蛋白树.pdf
+pages: 1
+visible text boxes: 67
+stroke paths: 204
+
+
+summary: 0 fail, 0 warn, 0 contained fill overlays, 0 contained image overlays
+verdict: PASS
+note: contained overlays can be intentional; WARN findings need final-size visual review

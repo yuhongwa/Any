@@ -1,0 +1,213 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "histone_records",
+      "passed": true,
+      "detail": "66 FASTA records exactly match manifest sequences"
+    },
+    {
+      "check": "histone_species",
+      "passed": true,
+      "detail": "36 species codes; 38 CENH3 + 28 H3"
+    },
+    {
+      "check": "protein_characters",
+      "passed": true,
+      "detail": "No stops, ambiguous residues or non-protein characters in selected histones"
+    },
+    {
+      "check": "RT_records",
+      "passed": true,
+      "detail": "40 plant + 5 fungal/fish domains"
+    },
+    {
+      "check": "deduplicated_host_taxa",
+      "passed": true,
+      "detail": "Species-level alias normalization retained in sampling table"
+    },
+    {
+      "check": "query_count",
+      "passed": true,
+      "detail": "13 biological queries + 1 separately named technical control"
+    },
+    {
+      "check": "native_wheat_record",
+      "passed": true,
+      "detail": "301-nt record is exactly AB088401.1:783-1083; 305-nt annotation is distinct"
+    },
+    {
+      "check": "BLASTX_negative_and_positive_control",
+      "passed": true,
+      "detail": "All 13 biological queries negative at stated threshold; technical RT query positive"
+    },
+    {
+      "check": "histones_bootstrap_count",
+      "passed": true,
+      "detail": {
+        "replicates": 1000
+      }
+    },
+    {
+      "check": "histones_alignment",
+      "passed": true,
+      "detail": {
+        "sequences": 66,
+        "columns": 90
+      }
+    },
+    {
+      "check": "RT_bootstrap_count",
+      "passed": true,
+      "detail": {
+        "replicates": 1000
+      }
+    },
+    {
+      "check": "RT_alignment",
+      "passed": true,
+      "detail": {
+        "sequences": 45,
+        "columns": 274
+      }
+    },
+    {
+      "check": "plant_CENH3_bootstrap_count",
+      "passed": true,
+      "detail": {
+        "replicates": 1000
+      }
+    },
+    {
+      "check": "plant_CENH3_alignment",
+      "passed": true,
+      "detail": {
+        "sequences": 27,
+        "columns": 111
+      }
+    },
+    {
+      "check": "histones_unique_HFD_bootstrap_count",
+      "passed": true,
+      "detail": {
+        "replicates": 1000
+      }
+    },
+    {
+      "check": "histones_unique_HFD_alignment",
+      "passed": true,
+      "detail": {
+        "sequences": 53,
+        "columns": 90
+      }
+    },
+    {
+      "check": "REXdb_LFS_payload",
+      "passed": true,
+      "detail": {
+        "bytes": 134166009,
+        "sha256": "5e605b14df5a7e6de27a4139b7c5604b6f0a2cfa6f17e16584bfeb0042ae62d4"
+      }
+    },
+    {
+      "check": "pku26gXr3_实测版.docx_zip_crc",
+      "passed": true,
+      "detail": "DOCX CRC valid"
+    },
+    {
+      "check": "pku26gXr3_实测版.docx_no_scientific_placeholders",
+      "passed": true,
+      "detail": "Only student identity and group designation remain to be filled"
+    },
+    {
+      "check": "pku26gXr3_实测版.docx_no_highlight_placeholders",
+      "passed": true,
+      "detail": "No anticipated-results yellow highlights carried over from template"
+    },
+    {
+      "check": "数据库实操与复现说明.docx_zip_crc",
+      "passed": true,
+      "detail": "DOCX CRC valid"
+    },
+    {
+      "check": "数据库实操与复现说明.docx_no_scientific_placeholders",
+      "passed": true,
+      "detail": "Only student identity and group designation remain to be filled"
+    },
+    {
+      "check": "数据库实操与复现说明.docx_no_highlight_placeholders",
+      "passed": true,
+      "detail": "No anticipated-results yellow highlights carried over from template"
+    },
+    {
+      "check": "图1_核酸同源与重复结构.pdf_audit_pdf_text.py",
+      "passed": true,
+      "detail": "equired: 5 pt\nminimum found: 6.7 pt\ntext runs: 67\nbelow minimum: 0\nverdict: PASS\nnote: Tf scanning does not replace final-size visual inspection or account for every PDF transform\n"
+    },
+    {
+      "check": "图1_核酸同源与重复结构.pdf_audit_figure_collisions.py",
+      "passed": true,
+      "detail": "mmary: 0 fail, 0 warn, 0 contained fill overlays, 0 contained image overlays\nverdict: PASS\nnote: contained overlays can be intentional; WARN findings need final-size visual review\n"
+    },
+    {
+      "check": "图2_RT最大似然树.pdf_audit_pdf_text.py",
+      "passed": true,
+      "detail": "equired: 5 pt\nminimum found: 6.9 pt\ntext runs: 53\nbelow minimum: 0\nverdict: PASS\nnote: Tf scanning does not replace final-size visual inspection or account for every PDF transform\n"
+    },
+    {
+      "check": "图2_RT最大似然树.pdf_audit_figure_collisions.py",
+      "passed": true,
+      "detail": "mmary: 0 fail, 0 warn, 0 contained fill overlays, 0 contained image overlays\nverdict: PASS\nnote: contained overlays can be intentional; WARN findings need final-size visual review\n"
+    },
+    {
+      "check": "图3_CENH3跨真核系统树.pdf_audit_pdf_text.py",
+      "passed": true,
+      "detail": " required: 5 pt\nminimum found: 7 pt\ntext runs: 45\nbelow minimum: 0\nverdict: PASS\nnote: Tf scanning does not replace final-size visual inspection or account for every PDF transform\n"
+    },
+    {
+      "check": "图3_CENH3跨真核系统树.pdf_audit_figure_collisions.py",
+      "passed": true,
+      "detail": "mmary: 0 fail, 0 warn, 0 contained fill overlays, 0 contained image overlays\nverdict: PASS\nnote: contained overlays can be intentional; WARN findings need final-size visual review\n"
+    },
+    {
+      "check": "图4_植物CENH3复制与分化.pdf_audit_pdf_text.py",
+      "passed": true,
+      "detail": " required: 5 pt\nminimum found: 7 pt\ntext runs: 28\nbelow minimum: 0\nverdict: PASS\nnote: Tf scanning does not replace final-size visual inspection or account for every PDF transform\n"
+    },
+    {
+      "check": "图4_植物CENH3复制与分化.pdf_audit_figure_collisions.py",
+      "passed": true,
+      "detail": "mmary: 0 fail, 0 warn, 0 contained fill overlays, 0 contained image overlays\nverdict: PASS\nnote: contained overlays can be intentional; WARN findings need final-size visual review\n"
+    },
+    {
+      "check": "图S1_全部66条组蛋白树.pdf_audit_pdf_text.py",
+      "passed": true,
+      "detail": "equired: 5 pt\nminimum found: 6.7 pt\ntext runs: 67\nbelow minimum: 0\nverdict: PASS\nnote: Tf scanning does not replace final-size visual inspection or account for every PDF transform\n"
+    },
+    {
+      "check": "图S1_全部66条组蛋白树.pdf_audit_figure_collisions.py",
+      "passed": true,
+      "detail": "mmary: 0 fail, 0 warn, 0 contained fill overlays, 0 contained image overlays\nverdict: PASS\nnote: contained overlays can be intentional; WARN findings need final-size visual review\n"
+    },
+    {
+      "check": "图S2_比对修剪依据.pdf_audit_pdf_text.py",
+      "passed": true,
+      "detail": " required: 5 pt\nminimum found: 7 pt\ntext runs: 23\nbelow minimum: 0\nverdict: PASS\nnote: Tf scanning does not replace final-size visual inspection or account for every PDF transform\n"
+    },
+    {
+      "check": "图S2_比对修剪依据.pdf_audit_figure_collisions.py",
+      "passed": true,
+      "detail": "mmary: 0 fail, 0 warn, 0 contained fill overlays, 0 contained image overlays\nverdict: PASS\nnote: contained overlays can be intentional; WARN findings need final-size visual review\n"
+    },
+    {
+      "check": "10_figures.py_static_preflight",
+      "passed": true,
+      "detail": "Source preflight passed; advisory raster/log warnings reviewed"
+    },
+    {
+      "check": "15_satellite_figure.py_static_preflight",
+      "passed": true,
+      "detail": "Source preflight passed; advisory raster/log warnings reviewed"
+    }
+  ]
+}

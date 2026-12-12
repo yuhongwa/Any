@@ -1,0 +1,2555 @@
+{
+  "source_label": "course-project snapshot collected 2026-12-11; repository import 2026-12-12",
+  "files": [
+    {
+      "source": "00_原始文档/make_report_docx.js",
+      "target": "docs/source_documents/make_report_docx.js",
+      "source_sha256": "3c3c7702c271fd7778fb4f8086ddc4fa925f89d377b5f3beec984c7aa642f78a",
+      "copied_unchanged": true
+    },
+    {
+      "source": "00_原始文档/pku26gXr3.docx",
+      "target": "docs/source_documents/pku26gXr3.docx",
+      "source_sha256": "fe6595266f8843e3278744cd7b834d02219e80a8216cdd37036fb33dc93e547e",
+      "copied_unchanged": true
+    },
+    {
+      "source": "00_原始文档/pku26gXr3.docx.txt",
+      "target": "docs/source_documents/pku26gXr3.docx.txt",
+      "source_sha256": "d88f62259d6d3b012c3b308cb12c3282ab4d68acee891a86109f47fce111c7ed",
+      "copied_unchanged": true
+    },
+    {
+      "source": "00_原始文档/r3操作手册.docx",
+      "target": "docs/source_documents/r3操作手册.docx",
+      "source_sha256": "2eacd90b9d2e2f35f0081574e9230c9605197cc81077e21ea6842fdd9bfc0745",
+      "copied_unchanged": true
+    },
+    {
+      "source": "00_原始文档/r3操作手册.docx.txt",
+      "target": "docs/source_documents/r3操作手册.docx.txt",
+      "source_sha256": "e38d90565f19d6e2c365c84a9571428fdf1cb963c021518e5b0835edfeaa3c13",
+      "copied_unchanged": true
+    },
+    {
+      "source": "00_原始文档/先前小课题与分析方案.md",
+      "target": "docs/source_documents/先前小课题与分析方案.md",
+      "source_sha256": "d1553798998d1e8c3885e17c6d12bdb7124704a5293eaf7d9ba5f64c992060bd",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/58种蛋白分析抽样总表.tsv",
+      "target": "data/inputs/58种蛋白分析抽样总表.tsv",
+      "source_sha256": "e6723b9685150d458f96c34fdce1e34fcd3f78c88afb09a7c9566770c079564b",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/all_RT.faa",
+      "target": "data/inputs/all_RT.faa",
+      "source_sha256": "44f6cc808abf73ac45ddd60d06970476f20ec8a413ae7033c3b641c7c6616d0c",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/array_5kb.fna",
+      "target": "data/inputs/array_5kb.fna",
+      "source_sha256": "16714b02164b93233726affad6f40b3a504f2f0b6c4f2dee512cc27d4e420cfc",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/CENH3_8物种_起始序列.fasta",
+      "target": "data/inputs/CENH3_8物种_起始序列.fasta",
+      "source_sha256": "2e28883cfb05443da605823a53f99ca4bcd42b7801421a7f5733c4c264321061",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/CENH3_blast_queries.faa",
+      "target": "data/inputs/CENH3_blast_queries.faa",
+      "source_sha256": "08919ebd95787fc939c5a4fceb0469655fdf3bdba4025ee74ee8299b4e223c36",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/CENH3_下载核验.json",
+      "target": "data/inputs/CENH3_下载核验.json",
+      "source_sha256": "69d6ecf5e656ac26ecf6e09161fedc651675ba3be9a3b7f7425e500cf4e869c9",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/cross_pol_and_gag.faa",
+      "target": "data/inputs/cross_pol_and_gag.faa",
+      "source_sha256": "b47c399e45804e4ae69128019d2a6bebb1e71133d54bb16e33afd26c148e0be8",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/cross_protein_manifest.json",
+      "target": "data/inputs/cross_protein_manifest.json",
+      "source_sha256": "1d7159e816e6df14f4243a733477fce4970a7fc22265dc845842e64094b6c742",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/cross_RT_manifest.json",
+      "target": "data/inputs/cross_RT_manifest.json",
+      "source_sha256": "c739cffe4231ee0923bd1619683b7acfbf5ff74250b848b7d9be32bd780b3c3a",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/genbank_features.json",
+      "target": "data/inputs/genbank_features.json",
+      "source_sha256": "2b8bff86628f7822bd074617f6223566b9880fc948f1eaca29274ff747f412c6",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/histone_manifest.json",
+      "target": "data/inputs/histone_manifest.json",
+      "source_sha256": "ab8799abc7b89ac8e5a19833b062b02eed48bd044474b017bd4c26c11a971327",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/histones.faa",
+      "target": "data/inputs/histones.faa",
+      "source_sha256": "7cc4464d803dc6afd209feb2c398d39c4ea93cca5553c9af9b1ac27cab595e8e",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/histones_15species.faa",
+      "target": "data/inputs/histones_15species.faa",
+      "source_sha256": "3c6ffe879b9f67c0b164752bc981229e701dfd38793b3a8e305655f322cf5d6d",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/NCBI_CENH3原始记录.xml",
+      "target": "data/inputs/NCBI_CENH3原始记录.xml",
+      "source_sha256": "46515101d07b93c80ff107316c38fd8d577074a253f9a02f723ecf53c050c6db",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/NCBI_玉米DNA原始记录.xml",
+      "target": "data/inputs/NCBI_玉米DNA原始记录.xml",
+      "source_sha256": "30e22e7d9d9abefc0446a0261fa0fdef734cce73cd188ce446249265e3f33fa1",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/plant_RT.faa",
+      "target": "data/inputs/plant_RT.faa",
+      "source_sha256": "5d1ebf46dbedc487d927e7912a29250ec55c13d071965b4a90b0c961965ce660",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/plant_RT_manifest.json",
+      "target": "data/inputs/plant_RT_manifest.json",
+      "source_sha256": "dcc644977433074f35af9136ba44b9ddbc06f9250cec48b24a7a4370b8b75aed",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/A8J8Q1.json",
+      "target": "data/inputs/raw/A8J8Q1.json",
+      "source_sha256": "d0791016569f77345b46f5f8d3eac93b3f49a85bb159cc6e8c1409d84c63b567",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/additional_animal_Dre.json",
+      "target": "data/inputs/raw/additional_animal_Dre.json",
+      "source_sha256": "52e593f6f4864ceca35fc2cf540641a21c708ca7a78a867f2bc9049db6e81faf",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/additional_animal_Gga.json",
+      "target": "data/inputs/raw/additional_animal_Gga.json",
+      "source_sha256": "0f7106f87eb382f21c2a6f0bd321d550536d37002a50d17d9aa64cb4232f4c32",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/additional_animal_H3_Dre.json",
+      "target": "data/inputs/raw/additional_animal_H3_Dre.json",
+      "source_sha256": "164c4d533a785b9568e9588bdbbe22b32b6cde3787a54b5fbed55a3f82079369",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/additional_animal_H3_Gga.json",
+      "target": "data/inputs/raw/additional_animal_H3_Gga.json",
+      "source_sha256": "e1adba1e32db6d0f731b751e984dbd952a87a0cf5b077a95aca3b3ed2b6c4d54",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/additional_animal_H3_Xtr.json",
+      "target": "data/inputs/raw/additional_animal_H3_Xtr.json",
+      "source_sha256": "a8c7ae905a7c66560f7bf5d1e31743d4b02ecf45ecb1738d77e7b7c8786dd26c",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/additional_animal_Xtr.json",
+      "target": "data/inputs/raw/additional_animal_Xtr.json",
+      "source_sha256": "a641cb0185398479dc5e50f34536e8d2b21eeac46881d9ee765c78aa734f99be",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/additional_DNA.xml",
+      "target": "data/inputs/raw/additional_DNA.xml",
+      "source_sha256": "9d83038e1ef92e7bda22b5037b768f5464e98a6fdaa17d7fdc6656c145b799aa",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/at_satellite.json",
+      "target": "data/inputs/raw/at_satellite.json",
+      "source_sha256": "83a83833707d79243d5c316c9f9ad396770062854312c3cc805482f9e3d7ec2f",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/barley_h3.json",
+      "target": "data/inputs/raw/barley_h3.json",
+      "source_sha256": "76301a1af4808184fb0f7f15a76b140bbd984fb104da0ae19b6ce2371e5919a0",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/barley_h3_records.xml",
+      "target": "data/inputs/raw/barley_h3_records.xml",
+      "source_sha256": "d59040937c65142436f82eaf1824948418ec5919e2c513de78ab36093e8a7f30",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/cen180_short.json",
+      "target": "data/inputs/raw/cen180_short.json",
+      "source_sha256": "a623e7c85589f8046a8ae91268c5d635188043706eedb798e60a5b2352fdfc45",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/cen180_short_records.xml",
+      "target": "data/inputs/raw/cen180_short_records.xml",
+      "source_sha256": "a4a8ac1d2302b8a8c67ab8b264cf390572609260e3e3488837c1618ef8b0fe28",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/chlamy_b.json",
+      "target": "data/inputs/raw/chlamy_b.json",
+      "source_sha256": "5ad986f6b55ae9b3fe032ba216dca3a557a7a02b92f3095dd78a5ea26606ff69",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/chlamy_b_broad.json",
+      "target": "data/inputs/raw/chlamy_b_broad.json",
+      "source_sha256": "f286bcaced3bfcab71d3d3d1f75f95340bb69a0bdb6cf49e2b5d9e4d47e097b2",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/chlamy_cenh3_broader.json",
+      "target": "data/inputs/raw/chlamy_cenh3_broader.json",
+      "source_sha256": "5021e624e752b001ce3e3846e8f158ed4aeb93a4c9a72fdb35a0c5b14a0eea84",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/chlamy_cenh3b.json",
+      "target": "data/inputs/raw/chlamy_cenh3b.json",
+      "source_sha256": "5021e624e752b001ce3e3846e8f158ed4aeb93a4c9a72fdb35a0c5b14a0eea84",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/cross_kingdom_DNA.xml",
+      "target": "data/inputs/raw/cross_kingdom_DNA.xml",
+      "source_sha256": "b8e2406f418d3ebe7debeca84685cbd3b42f782f8e8b946effece03934fb0a60",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/expanded_CENH3.xml",
+      "target": "data/inputs/raw/expanded_CENH3.xml",
+      "source_sha256": "e97ce1e85a4901ff32b35af9067da72ee4c2fd57ec16f0b8b9b223b4b607e11b",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/expanded_H3_Ace.json",
+      "target": "data/inputs/raw/expanded_H3_Ace.json",
+      "source_sha256": "5021e624e752b001ce3e3846e8f158ed4aeb93a4c9a72fdb35a0c5b14a0eea84",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/expanded_H3_Aco.json",
+      "target": "data/inputs/raw/expanded_H3_Aco.json",
+      "source_sha256": "793390943e09766ff26d3d03ecb816add53299ca601b679e7fe3bd09d1058d92",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/expanded_H3_Asa.json",
+      "target": "data/inputs/raw/expanded_H3_Asa.json",
+      "source_sha256": "5021e624e752b001ce3e3846e8f158ed4aeb93a4c9a72fdb35a0c5b14a0eea84",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/expanded_H3_Bra.json",
+      "target": "data/inputs/raw/expanded_H3_Bra.json",
+      "source_sha256": "b7a3a4c35d13823c26ebea09fd911afad5afb58ff4e6d3d25246bada4903e488",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/expanded_H3_Cam.json",
+      "target": "data/inputs/raw/expanded_H3_Cam.json",
+      "source_sha256": "5021e624e752b001ce3e3846e8f158ed4aeb93a4c9a72fdb35a0c5b14a0eea84",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/expanded_H3_Cmo.json",
+      "target": "data/inputs/raw/expanded_H3_Cmo.json",
+      "source_sha256": "edc75a73fdba59c639e10188c02ae645caed21daa290482264c0f64a171042a5",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/expanded_H3_Csa.json",
+      "target": "data/inputs/raw/expanded_H3_Csa.json",
+      "source_sha256": "aa1389720eedb402e7658023c52afbcbf4fa14ebf8c80fac80398a1d6dd85fa2",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/expanded_H3_Dpu.json",
+      "target": "data/inputs/raw/expanded_H3_Dpu.json",
+      "source_sha256": "5ab4522d992403eecf5ba4fb59b1619d2e67d42492c540a9b86e6576d88f9408",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/expanded_H3_Egu.json",
+      "target": "data/inputs/raw/expanded_H3_Egu.json",
+      "source_sha256": "8d47ff1e24b3c4a9c4f3ef9c44fe11fd8200edcd27a4db773ba636940a9e4438",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/expanded_H3_Mac.json",
+      "target": "data/inputs/raw/expanded_H3_Mac.json",
+      "source_sha256": "de14c3dd1c4c6c7f19a00f567aa710da387b65c27a5f1586347ad89a84276e87",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/expanded_H3_Pda.json",
+      "target": "data/inputs/raw/expanded_H3_Pda.json",
+      "source_sha256": "642fd5562d10aa3e18e7acef8090d28ed45a834353086ce2b1584766dd1a5e2c",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/expanded_H3_Peq.json",
+      "target": "data/inputs/raw/expanded_H3_Peq.json",
+      "source_sha256": "5021e624e752b001ce3e3846e8f158ed4aeb93a4c9a72fdb35a0c5b14a0eea84",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/expanded_H3_Ppe.json",
+      "target": "data/inputs/raw/expanded_H3_Ppe.json",
+      "source_sha256": "8933fd6226fdd7f28c583638d5c379642bea5af667cd54f7c84d698243f06ddb",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/expanded_H3_Sbi.json",
+      "target": "data/inputs/raw/expanded_H3_Sbi.json",
+      "source_sha256": "d3a4fd4e7a34bfff6f730532a456823e87a8afeebae8562e6bf2ca627b209989",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/expanded_H3_Sof.json",
+      "target": "data/inputs/raw/expanded_H3_Sof.json",
+      "source_sha256": "5021e624e752b001ce3e3846e8f158ed4aeb93a4c9a72fdb35a0c5b14a0eea84",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/expanded_H3_Ssy.json",
+      "target": "data/inputs/raw/expanded_H3_Ssy.json",
+      "source_sha256": "5021e624e752b001ce3e3846e8f158ed4aeb93a4c9a72fdb35a0c5b14a0eea84",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/expanded_H3_Tae.json",
+      "target": "data/inputs/raw/expanded_H3_Tae.json",
+      "source_sha256": "8213826fe479905b66237231527d7aa6ccd9a2691e0e65ab40c61a9d39c4c6fe",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/expanded_H3_Vvi.json",
+      "target": "data/inputs/raw/expanded_H3_Vvi.json",
+      "source_sha256": "40516514ebe42a8238ba6aa38aec7a4ab8c2ebb3c74f6388f37a807cbdfb823a",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/extra_cenh3.xml",
+      "target": "data/inputs/raw/extra_cenh3.xml",
+      "source_sha256": "8aa8ef7ec4338bc81cce39b4ec861a4cf249e9ce58dfa5db6f41112ef50d0149",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/fern.json",
+      "target": "data/inputs/raw/fern.json",
+      "source_sha256": "b1c70d8b8d551ce84997d924a4ac93fb888af377c89ee25b1df7386f52098ea6",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/G1APU2.json",
+      "target": "data/inputs/raw/G1APU2.json",
+      "source_sha256": "8a2b76ab05cc1d1f4b0889c32a09597559c9c0391a019fcdd84e9c6bb7dd8a0a",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/G1APU3.json",
+      "target": "data/inputs/raw/G1APU3.json",
+      "source_sha256": "8b31f0bc27bc3a9091cb17f6805572e69b7896321bf8adac934aa0e23b15d78e",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/GyDB_Gmr1.html",
+      "target": "data/inputs/raw/GyDB_Gmr1.html",
+      "source_sha256": "fb40d46f101056cc38e157679ec7da8b8712d20aee9622464bb3ad99cb848507",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/GyDB_Maggy.html",
+      "target": "data/inputs/raw/GyDB_Maggy.html",
+      "source_sha256": "ab0a5c09579b02dc8b78e3fb93a5e7304507561858c5137416ffc556c6810f89",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/GyDB_MarY1.html",
+      "target": "data/inputs/raw/GyDB_MarY1.html",
+      "source_sha256": "a06e9caf0df33b38c2de66f27089b27e2128520422938ca805b3c9fea6f2c5a3",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/GyDB_MGLR3.html",
+      "target": "data/inputs/raw/GyDB_MGLR3.html",
+      "source_sha256": "548ff81ac3f0105682669a2130b7196ef13db35579bb4e71356ba2234379abc1",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/GyDB_Pyret.html",
+      "target": "data/inputs/raw/GyDB_Pyret.html",
+      "source_sha256": "360753c5d61be756952a3003e6cf6749f22333b4e08350a9cd0905623eaa91fc",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/GyDB_Skippy.html",
+      "target": "data/inputs/raw/GyDB_Skippy.html",
+      "source_sha256": "d63cd4e94d421f9fbac92710cfbe8b5dacd06a1b016f7c5e7f8d2908b8a43e18",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/gymnosperm.json",
+      "target": "data/inputs/raw/gymnosperm.json",
+      "source_sha256": "2356848ea9458a878f3f52cdf192c3cbe2eeafa173f60d86a0a734c0574056c9",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/H3_Ath.json",
+      "target": "data/inputs/raw/H3_Ath.json",
+      "source_sha256": "2de9b5527de39b4862952585b2e45594c85a2faa09ac8e03c2fea0d52e7f3aa4",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/H3_Cel.json",
+      "target": "data/inputs/raw/H3_Cel.json",
+      "source_sha256": "4ff4e2e10af70ad5da6727e7676ab5bdf0cbb327b7217a67e2df2788789ccbe5",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/H3_Cre.json",
+      "target": "data/inputs/raw/H3_Cre.json",
+      "source_sha256": "caf48bed347f991a90a7b8e247ab596dc98b36411ace991ce71c95618874b558",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/H3_Dme.json",
+      "target": "data/inputs/raw/H3_Dme.json",
+      "source_sha256": "cbc204d1b64640dc2dfc68c4f615356ffa01e6f72327225f4ad98597fa9fad29",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/H3_Hsa.json",
+      "target": "data/inputs/raw/H3_Hsa.json",
+      "source_sha256": "8a655657d01d43b1346f105a6d68fc54406baacfd2a1edbc2109863387947a84",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/H3_Hvu.json",
+      "target": "data/inputs/raw/H3_Hvu.json",
+      "source_sha256": "4873ac882e859a428518b888f06160e46473cd1e447897386bdb2377292ee10d",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/H3_Mmu.json",
+      "target": "data/inputs/raw/H3_Mmu.json",
+      "source_sha256": "4cf683a8d778f6f24696e84fe76f318dcbe36c77d9027b9ba79d137b4d3a4447",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/H3_Osa.json",
+      "target": "data/inputs/raw/H3_Osa.json",
+      "source_sha256": "159e392eedf0b9ebbdf355e73e38ee95836a582a49b00de93f8b6eb64932a649",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/H3_Pfa.json",
+      "target": "data/inputs/raw/H3_Pfa.json",
+      "source_sha256": "cbaed00f5c5617f4228934a10e80391c7ea85fd7db995082c65d75a1c6f09e2f",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/H3_Ppa.json",
+      "target": "data/inputs/raw/H3_Ppa.json",
+      "source_sha256": "f0e4a919369456ba4d86399cfc9cdfd0af7a484586445ff03567d8a88a2845e3",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/H3_Sce.json",
+      "target": "data/inputs/raw/H3_Sce.json",
+      "source_sha256": "c3b3ed95a0e72d910788d35879a2343d01e4771e219c5be9869784aebed3010f",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/H3_Spo.json",
+      "target": "data/inputs/raw/H3_Spo.json",
+      "source_sha256": "4c551257898af7529ce066d3e394d0dbfce2b6ca83b4f2be4934da9487a7f62d",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/H3_Stu.json",
+      "target": "data/inputs/raw/H3_Stu.json",
+      "source_sha256": "b3d1ca4a98ad94729c4d1fc7acc66573bba6ae574472b331efc6508356975ec8",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/H3_Tth.json",
+      "target": "data/inputs/raw/H3_Tth.json",
+      "source_sha256": "1234d11d504b839b492ab8106bbd74a709803314c766e70717b7086809c20734",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/H3_Zma.json",
+      "target": "data/inputs/raw/H3_Zma.json",
+      "source_sha256": "ea2035c89e95187f91cce5d4ebc5ba5630e83553715e52dde5c575f2bb41221c",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/lyco.json",
+      "target": "data/inputs/raw/lyco.json",
+      "source_sha256": "f877995704a9bb9e1b09544f5245846faa7fce21e5c2f51a88ee2425d5783e06",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/NCBI_webBLAST_result.zip",
+      "target": "data/inputs/raw/NCBI_webBLAST_result.zip",
+      "source_sha256": "99c293915c44e1485ca7260b90a22ccdac047f1683541dda9175f404c287f830",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/NCBI_webBLAST_submit.html",
+      "target": "data/inputs/raw/NCBI_webBLAST_submit.html",
+      "source_sha256": "e323ae38ea5458bc5d4202ba13dd888b4f0714faeb0ebfd82f2bec16c517a66f",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/neurospora.json",
+      "target": "data/inputs/raw/neurospora.json",
+      "source_sha256": "d250e5fb4857f11b6d48e3fc3f664de62dff02e116e4e7f828c864ddfda53612",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/P68431.json",
+      "target": "data/inputs/raw/P68431.json",
+      "source_sha256": "a8146367ee6f717a6b7b8ee83cb3cdd782d626168339a40c854b59f6d3d67018",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/TE_Ale_R17668.fasta",
+      "target": "data/inputs/raw/TE_Ale_R17668.fasta",
+      "source_sha256": "556962a6254ccb9da40329fdf8b7d99f91ee6673948aac642f5de97471aabc62",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/TE_Athila_R17873.fasta",
+      "target": "data/inputs/raw/TE_Athila_R17873.fasta",
+      "source_sha256": "ddcd3209a707a905f39b77ffb1e2b4e39c4ff116a861c76dacba57ba96f2a251",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/TE_Athila_R17889.fasta",
+      "target": "data/inputs/raw/TE_Athila_R17889.fasta",
+      "source_sha256": "76fcb52500a56ef4e86ec99bc6ec403341dbbf6ef22089f5e1a0b07fad39cffa",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/TE_Athila_R17892.fasta",
+      "target": "data/inputs/raw/TE_Athila_R17892.fasta",
+      "source_sha256": "a377da0568f770c7d91381dcf00c4f5a722ddb64bbb633a071564671e8416c14",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/TE_CRM_R17943.fasta",
+      "target": "data/inputs/raw/TE_CRM_R17943.fasta",
+      "source_sha256": "4cb714b2d24f9ce2cf1ba78ec3f9374464c4f96f60ac01aa35ee0be09ddc6f07",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/TE_CRM_R17948.fasta",
+      "target": "data/inputs/raw/TE_CRM_R17948.fasta",
+      "source_sha256": "cde8952977bcc0c024a745cf55601b0cd80eda8026ba6624c35c97bb48c78fc4",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/TE_CRM_R17954.fasta",
+      "target": "data/inputs/raw/TE_CRM_R17954.fasta",
+      "source_sha256": "25a88ec399fd54adc9e349d38f04a8c74c615f43f0399ec3d7d9c761c28ec0bc",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/TE_CRM_R17961.fasta",
+      "target": "data/inputs/raw/TE_CRM_R17961.fasta",
+      "source_sha256": "6be296f897d771c2b25c958944309c60f0da5e8eafe2066daf6dd812fa1ab939",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/TE_CRM_R17967.fasta",
+      "target": "data/inputs/raw/TE_CRM_R17967.fasta",
+      "source_sha256": "6a1dae6d85ba5886725b7b3d4af0a377564b65f466046027d6eb783d419178ba",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/TE_Galadriel_R17977.fasta",
+      "target": "data/inputs/raw/TE_Galadriel_R17977.fasta",
+      "source_sha256": "10e6b5e06b8f48d3c7276ca0b6b66ef80edcf52094e17ee96126b4bed3b06cc4",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/TE_Galadriel_R17978.fasta",
+      "target": "data/inputs/raw/TE_Galadriel_R17978.fasta",
+      "source_sha256": "4d6112739654fd801ff0c43bd53dae5e50a55d2730b14d553d45d6453061cb10",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/TE_Galadriel_R17992.fasta",
+      "target": "data/inputs/raw/TE_Galadriel_R17992.fasta",
+      "source_sha256": "8ccc6c7fc357fd909f58d291f25639fc39aac6017861cc3814ac4cea147c0b61",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/TE_Reina_R18087.fasta",
+      "target": "data/inputs/raw/TE_Reina_R18087.fasta",
+      "source_sha256": "8ec669d8f03bf96a858759ba493a031778e94b1d24bc2562a975c0bfb10ed87a",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/TE_Reina_R18088.fasta",
+      "target": "data/inputs/raw/TE_Reina_R18088.fasta",
+      "source_sha256": "60d68139f8f4f130d8881b9de4c22882b62699f21d936a0d51c4020b925a450e",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/TE_Reina_R18101.fasta",
+      "target": "data/inputs/raw/TE_Reina_R18101.fasta",
+      "source_sha256": "db390c86c6cf4c4c570632df8789ffef78b893e7cb7cd8a576af73d4ede3fcb1",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/TE_SIRE_R17819.fasta",
+      "target": "data/inputs/raw/TE_SIRE_R17819.fasta",
+      "source_sha256": "ed520257da8105a0151d29d08125b26263e6dcaff08d99171c44820ec1d2c135",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/TE_Tekay_R18133.fasta",
+      "target": "data/inputs/raw/TE_Tekay_R18133.fasta",
+      "source_sha256": "526672c50fd1ce60afc89edf2aadfa3f50f68d2f173fae793dadd86bf2ba1116",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/TE_Tekay_R18142.fasta",
+      "target": "data/inputs/raw/TE_Tekay_R18142.fasta",
+      "source_sha256": "2914659e8c7e9cb6d421e9947bf7f1fd2f1c34850f73e0a7622dc7049ad09d7e",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/TE_Tekay_R18149.fasta",
+      "target": "data/inputs/raw/TE_Tekay_R18149.fasta",
+      "source_sha256": "321bc9c9aa8620655a97ba07602ec82cc12f6a0862a841eea583a0c6e0337e49",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/UniProt_P49450_API.fasta",
+      "target": "data/inputs/raw/UniProt_P49450_API.fasta",
+      "source_sha256": "afb435cabc1a31204b33b78d107522d9f1bbb319f43378c37309564dcdb549ac",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/wheat_author.json",
+      "target": "data/inputs/raw/wheat_author.json",
+      "source_sha256": "85f323f719dd57d38991f6066363fc7f5ae2d2aa0a413fd1a55635a8f49cb2ad",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/wheat_followup_clones.xml",
+      "target": "data/inputs/raw/wheat_followup_clones.xml",
+      "source_sha256": "ead77141b38d337e08ec3875ca10397a383100bf5939ea10a894c2e8291f71cd",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/wheat_paper.json",
+      "target": "data/inputs/raw/wheat_paper.json",
+      "source_sha256": "00c4f60d28841ce5f961d8770073bf4edcdb0d8b32e05302849326b41a8fba3a",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/wheat_pbs301.json",
+      "target": "data/inputs/raw/wheat_pbs301.json",
+      "source_sha256": "178b4d43c206446a76685bec6d1eabdcd544517b282fed089eeeb34d9b166f93",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/raw/wheat_positive.xml",
+      "target": "data/inputs/raw/wheat_positive.xml",
+      "source_sha256": "1bd9e99b52c1abb960c45365c65cc7ceee4d309ae73c09c2c75057f0ed9fd793",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/satellite_manifest.json",
+      "target": "data/inputs/satellite_manifest.json",
+      "source_sha256": "88741f35b284577b9ffcae6cf7cf9a47414c7e766cc20de3024f64781c55a66c",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/satellite_queries.fna",
+      "target": "data/inputs/satellite_queries.fna",
+      "source_sha256": "c32b4c170e06cec2988ead20633ba2fde843c33327f38047dd81b6f8e94df5ee",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/TE_DNA.fna",
+      "target": "data/inputs/TE_DNA.fna",
+      "source_sha256": "aef95bc53118582ce2aff71099fcdea3aa2c42abebe25b65b000f966c192fcdc",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/TE_DNA_manifest.json",
+      "target": "data/inputs/TE_DNA_manifest.json",
+      "source_sha256": "ba46fafdcf1729b8ce18006909da64d8469cc1acede4eae8d4bcfb7e30570335",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/Viridiplantae_v4.0.classification",
+      "target": "data/inputs/Viridiplantae_v4.0.classification",
+      "source_sha256": "c385d75e52c4d5456020fe06ce9188f0031a65e05c72871419647cb20c3d89a3",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/Viridiplantae_v4.0.fasta",
+      "target": "data/external/Viridiplantae_v4.0.fasta.gz",
+      "source_sha256": "7092949ae957a8c8959c5bc4e5e1b1cadddc2d0b3b6042999fc4154f4a946450",
+      "copied_unchanged": false
+    },
+    {
+      "source": "01_数据/Viridiplantae_v4.0_ALL_DNA.fasta",
+      "target": "data/external/Viridiplantae_v4.0_ALL_DNA.fasta.gz",
+      "source_sha256": "5e605b14df5a7e6de27a4139b7c5604b6f0a2cfa6f17e16584bfeb0042ae62d4",
+      "copied_unchanged": false
+    },
+    {
+      "source": "01_数据/Viridiplantae_v4.0_ALL_info-species-source_taxid",
+      "target": "data/inputs/Viridiplantae_v4.0_ALL_info-species-source_taxid",
+      "source_sha256": "2462adb5001cb098949e1176fce70c1e9235ed8416b3476512288210ea47be89",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/物种与序列清单.tsv",
+      "target": "data/inputs/物种与序列清单.tsv",
+      "source_sha256": "9612653c3d045f4413b3320f265a643078dd04a00a42bd1cad2392447715c16e",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/玉米DNA_下载核验.json",
+      "target": "data/inputs/玉米DNA_下载核验.json",
+      "source_sha256": "0389cca567a82fdb0db18d3fccdf45e777432edd27cd1eea81fd3d6105716cf5",
+      "copied_unchanged": true
+    },
+    {
+      "source": "01_数据/玉米DNA_来源序列_尚未提取单体.fasta",
+      "target": "data/inputs/玉米DNA_来源序列_尚未提取单体.fasta",
+      "source_sha256": "c6893c2c0520f850e19a8e0dec7dcfd92df454022b3312ebd0a163b5f8969212",
+      "copied_unchanged": true
+    },
+    {
+      "source": "02_代码/01_collect.py",
+      "target": "scripts/01_collect.py",
+      "source_sha256": "98f4975c9889514d84f5eb115b2a22936c0d0a64ca7edfd1680f0bdb588292f3",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/02_prepare.py",
+      "target": "scripts/02_prepare.py",
+      "source_sha256": "84fcbb10e1112a0549087d2d9dbc1de4cd6a359c250e847f00f83898ddfdceaa",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/03_expand_species.py",
+      "target": "scripts/03_expand_species.py",
+      "source_sha256": "595effc5e2c4944abd262e384cb5886816ee44e2bc4f034a88fd20920d334407",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/04_analyze.py",
+      "target": "scripts/04_analyze.py",
+      "source_sha256": "64593557b437305b3c03f1b84ea5b1b619ebf326813bf594e2cf708858e24cd2",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/05_ncbi_assisted.js",
+      "target": "archive/browser_scripts/05_ncbi_assisted.js",
+      "source_sha256": "8906021c1d97ebaec1338310a9244fb7d3ed1552c58ec284e31399003d7a5feb",
+      "copied_unchanged": true
+    },
+    {
+      "source": "02_代码/06_expand_dna.py",
+      "target": "scripts/06_expand_dna.py",
+      "source_sha256": "c9220b66b53572508912083e6718b810bb74ce8532bd221c679c5ce8eb85babc",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/06b_resume_dna.py",
+      "target": "scripts/06b_resume_dna.py",
+      "source_sha256": "dade12fc911d3a1fd9fe393cf11c4b2801fdab9f13ebfba3425028f81cb70ec9",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/07_database_screenshots.js",
+      "target": "archive/browser_scripts/07_database_screenshots.js",
+      "source_sha256": "b196242c665a6914821fa88c51f648300b8112c0d18f9d211606ecfe27089f58",
+      "copied_unchanged": true
+    },
+    {
+      "source": "02_代码/08_ncbi_screenshots.js",
+      "target": "archive/browser_scripts/08_ncbi_screenshots.js",
+      "source_sha256": "5a4b86f5e4a810219b78b53aeb8698b7f71a46ac83a2e9e37c76796156108db2",
+      "copied_unchanged": true
+    },
+    {
+      "source": "02_代码/09_summarize.py",
+      "target": "scripts/09_summarize.py",
+      "source_sha256": "790bf0a1b9df1a718387267ff5aee75c1a683a853cf4232965e89a2043d1d0d4",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/10_figures.py",
+      "target": "scripts/10_figures.py",
+      "source_sha256": "378c7a37a4988373e570e433ccef3d4535ba34b3a48e946d988fa13072ff7b45",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/11_browser_supplement.js",
+      "target": "archive/browser_scripts/11_browser_supplement.js",
+      "source_sha256": "de7a207f3889ae22468f952e4dc87653207f00887dc6ef0bbedd896dc163bff4",
+      "copied_unchanged": true
+    },
+    {
+      "source": "02_代码/12_full_search.py",
+      "target": "scripts/12_full_search.py",
+      "source_sha256": "add9d2588b3b7c9b699a07aed16757988f83d687ac40527773895e84b4c645b2",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/13_domains_and_satellite_tree.py",
+      "target": "scripts/13_domains_and_satellite_tree.py",
+      "source_sha256": "c8ac77741e59b5dd153a21596afa797a207b7de0f6cf3d2426093a7f73637266",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/14_web_blast.js",
+      "target": "archive/browser_scripts/14_web_blast.js",
+      "source_sha256": "696408e1f314f6e7279c83eac0894e9a11a048f0eb30fb07b0687512bb6f22f6",
+      "copied_unchanged": true
+    },
+    {
+      "source": "02_代码/14b_blast_form.js",
+      "target": "archive/browser_scripts/14b_blast_form.js",
+      "source_sha256": "02af2b07723f07b8697dabff82388131f182cfb4bf4d540642c68aa8955dede0",
+      "copied_unchanged": true
+    },
+    {
+      "source": "02_代码/15_satellite_figure.py",
+      "target": "scripts/15_satellite_figure.py",
+      "source_sha256": "ab908ef562e4400b7270df29d23144a75500aa90e623a1d9a10e3da35bc2206d",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/16_HFD_sensitivity.py",
+      "target": "scripts/16_HFD_sensitivity.py",
+      "source_sha256": "04abbfecef4d9fc55ede9a455f4b5227cab391e3a6973643ce424186116996a7",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/17_uniprot_download.js",
+      "target": "archive/browser_scripts/17_uniprot_download.js",
+      "source_sha256": "9cd7522f8703fef7f1adb4558d56e755910e2d70e248acafc930310976dec13e",
+      "copied_unchanged": true
+    },
+    {
+      "source": "02_代码/18_live_BLAST_result.js",
+      "target": "archive/browser_scripts/18_live_BLAST_result.js",
+      "source_sha256": "c4d907654de83fab04db83f6210cc115290319fd8e5f66000f6d18ce8e6cc0d6",
+      "copied_unchanged": true
+    },
+    {
+      "source": "02_代码/19_build_reports.py",
+      "target": "scripts/19_build_reports.py",
+      "source_sha256": "02f571acd9eb76ba9c49b6df3d126dd1151271f3b893d09df25809345e68d3ca",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/20_render_reports.ps1",
+      "target": "scripts/20_render_reports.ps1",
+      "source_sha256": "fe2b55aae7a2ed19e264076ea751b5f764d12f70e4c7ebcd6ffe8bb0faba83c2",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/21_capture_adjustments.js",
+      "target": "archive/browser_scripts/21_capture_adjustments.js",
+      "source_sha256": "794a0e81ce8ab0b34ec79382e56f39f693e6908d049837ccc82f67fbe861df61",
+      "copied_unchanged": true
+    },
+    {
+      "source": "02_代码/22_render_QA.py",
+      "target": "scripts/22_render_QA.py",
+      "source_sha256": "cc47db7ae9e527210ad70a5cc877dcbbcf3d9a1b74ce5c510c8428c4bfc16f34",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/23_ncbi_checked_capture.js",
+      "target": "archive/browser_scripts/23_ncbi_checked_capture.js",
+      "source_sha256": "1b61c5138277d654d07758f11043b6676b23439ed43fa41a716f2162643b2305",
+      "copied_unchanged": true
+    },
+    {
+      "source": "02_代码/24_final_audit.py",
+      "target": "scripts/24_final_audit.py",
+      "source_sha256": "428213d7c5d45a0951f61c3f6a9dcc865661479b7798351a46d3273825767f9b",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/25_package.py",
+      "target": "scripts/25_package.py",
+      "source_sha256": "6dcab8b4160c2cc0cb331a058e0d2c1667e9b4c42c0ac92772494308e9b63daa",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/26_web_BLAST_api.py",
+      "target": "scripts/26_web_BLAST_api.py",
+      "source_sha256": "2455a0ddf5f84f7c99448473fc487518160e77b82372712076e8ed7d15b737ca",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/27_merge_report_appendices.py",
+      "target": "scripts/27_merge_report_appendices.py",
+      "source_sha256": "1d4b62a7a0dc52faa98db10af2915458ce60ced7a92bc058c99168d6bd63e75f",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/28_merge_and_export.ps1",
+      "target": "scripts/28_merge_and_export.ps1",
+      "source_sha256": "9c42d78ee6899253690161c7983110638a72afa19c22b70404b722317ae270b8",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/29_check_merged_report.py",
+      "target": "scripts/29_check_merged_report.py",
+      "source_sha256": "1f9a21d99cf5dc4fcafe76744f549e7d03ee53e7ae985cfdb4f6581f2f7851df",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/30_revise_course_paper.py",
+      "target": "scripts/30_revise_course_paper.py",
+      "source_sha256": "5db49a4d4b5b57cfcaa0e43cd4d008dd450bd47ea86ce7a39137709f34b1dc9f",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/31_render_revised_paper.ps1",
+      "target": "scripts/31_render_revised_paper.ps1",
+      "source_sha256": "cbaf8ae64abe53060d9c3d56c3db61e7fb1e03b74637fd4bdeb4c6e4488bb9d1",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/32_audit_revised_paper.py",
+      "target": "scripts/32_audit_revised_paper.py",
+      "source_sha256": "d847a87be7068fba939c8828e2d16f65ce87242654b488174c9f5d690edbe842",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/33_hit_context.py",
+      "target": "scripts/33_hit_context.py",
+      "source_sha256": "4116953ba1b2c187b7e16630dbed90359b8c20a228fc3b315fe908fc676e058f",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/34_figure1_context.py",
+      "target": "scripts/34_figure1_context.py",
+      "source_sha256": "d3f01f08799e758ffb3a7132172b43ee3bfa0bfd3454776f98278daff9cbdd51",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/35_build_polished_paper.py",
+      "target": "scripts/35_build_polished_paper.py",
+      "source_sha256": "e5f58b0191de715abad4db17fece3890d07bead8f806286fddd67261f9ae7bdc",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/36_audit_polished_paper.py",
+      "target": "scripts/36_audit_polished_paper.py",
+      "source_sha256": "5f99cf50c09aebd337be783b679045819432ad89dc431c74c59eaebd16185543",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/37_build_final_paper.py",
+      "target": "scripts/37_build_final_paper.py",
+      "source_sha256": "824ccf31aa8b42296d793b0541887fb7e9061d35cc4484d299615e93e2724481",
+      "copied_unchanged": false
+    },
+    {
+      "source": "02_代码/requirements-figures.txt",
+      "target": "scripts/requirements-figures.txt",
+      "source_sha256": "fb3e91378e299e6802ffe16cba80ce7bd5e2f6a763aac0eccd0f7f3452affad6",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/alignment_column_QC.tsv",
+      "target": "results/reference/alignment_column_QC.tsv",
+      "source_sha256": "c8ec2f542572ef3f4f073e323517d718166b019bc139a54ee8f4570738f420bf",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/analysis_summary.json",
+      "target": "results/reference/analysis_summary.json",
+      "source_sha256": "cdccf24cf11708a51c8294d5f6fd0cc5dba3d89a3ced4757a53ebc7d1a01fec0",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/blast/CENH3_blastp.tsv",
+      "target": "results/reference/blast/CENH3_blastp.tsv",
+      "source_sha256": "61aa27f297293336a0a01bcfb747c53bc227d2de35a0b782d667d690e8fc95e0",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/blast/FINAL_blastn_dust_no.tsv",
+      "target": "results/reference/blast/FINAL_blastn_dust_no.tsv",
+      "source_sha256": "2f5d3c80bc0f7623f09a53a80969bdc5634a7178380dde9508ca02d7536f13af",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/blast/FINAL_blastn_dust_yes.tsv",
+      "target": "results/reference/blast/FINAL_blastn_dust_yes.tsv",
+      "source_sha256": "e154c58eaabad36bc86cb5b972b1433aa32a00819dba5d7a7bd449f82a95c5c2",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/blast/FINAL_blastx_seg_no.tsv",
+      "target": "results/reference/blast/FINAL_blastx_seg_no.tsv",
+      "source_sha256": "116f427bd44715b5e5c197f2592b23ad1c71176754e624d18215249aa5e214e2",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/blast/FINAL_blastx_seg_yes.tsv",
+      "target": "results/reference/blast/FINAL_blastx_seg_yes.tsv",
+      "source_sha256": "116f427bd44715b5e5c197f2592b23ad1c71176754e624d18215249aa5e214e2",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/blast/RT_to_cross_pol.tsv",
+      "target": "results/reference/blast/RT_to_cross_pol.tsv",
+      "source_sha256": "fd4e9f3561a01c46f5079175edcf8d84a6caeb7ec5df0c5cfd169883b1ac72cb",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/blast/satellite_blastn_dust_no.tsv",
+      "target": "results/reference/blast/satellite_blastn_dust_no.tsv",
+      "source_sha256": "3bcf210863e3e11b3a809a9275bf7f0c1b337e1769577482538ed5d6f0c810af",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/blast/satellite_blastn_dust_yes.tsv",
+      "target": "results/reference/blast/satellite_blastn_dust_yes.tsv",
+      "source_sha256": "3bcf210863e3e11b3a809a9275bf7f0c1b337e1769577482538ed5d6f0c810af",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/blast/satellite_blastx_seg_no.tsv",
+      "target": "results/reference/blast/satellite_blastx_seg_no.tsv",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/blast/satellite_blastx_seg_yes.tsv",
+      "target": "results/reference/blast/satellite_blastx_seg_yes.tsv",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/domain_and_NJ_run.log",
+      "target": "results/reference/domain_and_NJ_run.log",
+      "source_sha256": "4d529197b9bf25156ac12b504e071749524af6e92259a2d90a586a74bc927abd",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/domain_mapping/CRW_ID59.fna",
+      "target": "results/reference/domain_mapping/CRW_ID59.fna",
+      "source_sha256": "75cecf323e00182dc94325271166233bc5104a0429206c1e57c05cf3ea186751",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/domain_mapping/mapped_domains.json",
+      "target": "results/reference/domain_mapping/mapped_domains.json",
+      "source_sha256": "1695c2cb51f372a3cbc80b9a5c49e60bb2fb83a4b92a82fb8f08ae811fa8526a",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/domain_mapping/reference_DNA.fna",
+      "target": "results/reference/domain_mapping/reference_DNA.fna",
+      "source_sha256": "57d2ed96626c5adb9a8b38179fd5f0fac43111fc57f4d482668835850bb08e85",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/domain_mapping/reference_domains.faa",
+      "target": "results/reference/domain_mapping/reference_domains.faa",
+      "source_sha256": "03be17374bfa72518348888f38712f93493aab6732ae1460981e33913077971a",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/domain_mapping/tblastn.tsv",
+      "target": "results/reference/domain_mapping/tblastn.tsv",
+      "source_sha256": "e0b7573382c06fc83a5e2513b43aa153e6a046c4d5c5d2e6bdd71a37922e8fbc",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/domain_mapping/wheat_CRW_dot.svg",
+      "target": "results/reference/domain_mapping/wheat_CRW_dot.svg",
+      "source_sha256": "cdc0b834c77ea70574b4ef0b84868680c7f59cfa50eceab1b1b423362c7b3463",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/domain_mapping/wheat_CRW_water.txt",
+      "target": "results/reference/domain_mapping/wheat_CRW_water.txt",
+      "source_sha256": "627c61ddf9b568653a24e83ddf8fc61581d1a65b6c4fe80f4983123367a4b752",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/domain_mapping/wheat_repeat.fna",
+      "target": "results/reference/domain_mapping/wheat_repeat.fna",
+      "source_sha256": "46f13d1b740a257b6493113f3c556a36f86d199a697c9472412df879b661cf82",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/emboss/Aes_pBs301_clone.fa",
+      "target": "results/reference/emboss/Aes_pBs301_clone.fa",
+      "source_sha256": "fce3a775d668deccb38280bac4f27f4181a101ba84f9b00d8d0522be37b23e13",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/emboss/Aes_pBs301_clone_dot.svg",
+      "target": "results/reference/emboss/Aes_pBs301_clone_dot.svg",
+      "source_sha256": "530835ca9b5bd5c30a6d572c85a0cca797ed1eb6e39b45af746c5b631d6c438d",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/emboss/Aes_pBs301_clone_water.txt",
+      "target": "results/reference/emboss/Aes_pBs301_clone_water.txt",
+      "source_sha256": "7a18ed18d3f3c5e560f86aaf58819c5f169898685579c8fdfbace16c485062f2",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/emboss/Aes_pBs301_repeat.fa",
+      "target": "results/reference/emboss/Aes_pBs301_repeat.fa",
+      "source_sha256": "46f13d1b740a257b6493113f3c556a36f86d199a697c9472412df879b661cf82",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/emboss/Aes_pBs301_repeat_dot.svg",
+      "target": "results/reference/emboss/Aes_pBs301_repeat_dot.svg",
+      "source_sha256": "51bc16830ec5f69ae51167719554844dc8da8349be12376459ff0e08e1f39c22",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/emboss/Aes_pBs301_repeat_water.txt",
+      "target": "results/reference/emboss/Aes_pBs301_repeat_water.txt",
+      "source_sha256": "4d66118116ca028998e024905ba5c793ae21f69d278cae9fe48417991f7c57ba",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/emboss/array_self_dot.svg",
+      "target": "results/reference/emboss/array_self_dot.svg",
+      "source_sha256": "e90c1854ef8e62a45c2437ac58323d2a4f2c6a2d80fb4e474e3b670ab874e2e1",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/emboss/AY040832.1.fa",
+      "target": "results/reference/emboss/AY040832.1.fa",
+      "source_sha256": "ab54de9cabfe0d8e2ec059dd1e53ff8b0e103718cb865477437ec92916bb7afc",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/emboss/AY129008.1.fa",
+      "target": "results/reference/emboss/AY129008.1.fa",
+      "source_sha256": "ae1c8cf4bf926b434dd007aa348ea1f1ec30b5e2ce049cab9d27c8d6c3b98ce6",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/emboss/Zma_CRM4TR_candidate.fa",
+      "target": "results/reference/emboss/Zma_CRM4TR_candidate.fa",
+      "source_sha256": "29cd4767bd4b68d64034e5598e5147d27274f5d8c5929461bd39b1f002f8f7e7",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/emboss/Zma_CRM4TR_candidate_dot.svg",
+      "target": "results/reference/emboss/Zma_CRM4TR_candidate_dot.svg",
+      "source_sha256": "8d08153de45fb383c09ee55c3795477a98400055b681efd5ec3dd1ece02d85a8",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/emboss/Zma_CRM4TR_candidate_water.txt",
+      "target": "results/reference/emboss/Zma_CRM4TR_candidate_water.txt",
+      "source_sha256": "7664091667dde4f769d7a5beb7f1167c632c3a114a198a98cc9f69487c02577c",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/final_database_scope.json",
+      "target": "results/reference/final_database_scope.json",
+      "source_sha256": "f0403d175c22e98c0b3e3d1027cc587f0897d0984fadb72dce7334e1c439f9f4",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/final_search_run.log",
+      "target": "results/reference/final_search_run.log",
+      "source_sha256": "539d9f72252d0adb6134bf2a4c8f6858427307c9388e1fd208158bf8c469cf38",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/hit_context/hit_context.json",
+      "target": "results/reference/hit_context/hit_context.json",
+      "source_sha256": "d337acc02279ba8a6a6191adc206c889e819a42b5e7b5852b84fa550eef87189",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/hit_context/pBs301_Gag_alignment.txt",
+      "target": "results/reference/hit_context/pBs301_Gag_alignment.txt",
+      "source_sha256": "a159f8155fb73cb0c16fa75800b80ffd8021af711c4f7bd40cf19415a85a879b",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/logs/commands.jsonl",
+      "target": "results/reference/logs/commands.jsonl",
+      "source_sha256": "75f753b4a14fccc19114bbc91751e94cb87f74bff0704d56bee7c3b3257c8424",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/satellite_search_summary.json",
+      "target": "results/reference/satellite_search_summary.json",
+      "source_sha256": "9544d0d7cf72af4f80dc28a75959b339a2c88621bd19c7d96396b4b606be8fa8",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/search_run.log",
+      "target": "results/reference/search_run.log",
+      "source_sha256": "04b95220662a43e3d7e199642639faef6e71da4551211f5a052ad1178c4233e2",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/sensitivity_run.log",
+      "target": "results/reference/sensitivity_run.log",
+      "source_sha256": "463826da1032eb4a1b9e4da057e9b336236772de0653f05c1115e08be4d8bad1",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/summary_run.log",
+      "target": "results/reference/summary_run.log",
+      "source_sha256": "19fcd1a0f51626e07ad42060ad8a6359383943e5299dc143c84cf61474bb49e0",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/taxon_sampling_summary.json",
+      "target": "results/reference/taxon_sampling_summary.json",
+      "source_sha256": "8557a2b94e28b1941a09cb88d82feff20297e9ccae0f1f11388cfa0f7f07ed7a",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/tree_plot_data.json",
+      "target": "results/reference/tree_plot_data.json",
+      "source_sha256": "59b912b506028e212676be2fe7c8a19ecf4b87e9472ef0851ab3a7836b9f0543",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones.bionj",
+      "target": "results/reference/trees/histones.bionj",
+      "source_sha256": "f83c89dacea918d9647df165727f8dea42a8ae8eed67a8d7c82d11f51b93b7c9",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones.ckp.gz",
+      "target": "results/reference/trees/histones.ckp.gz",
+      "source_sha256": "9f34663fefbf715e1cef0be23f6984e01fbd4df4df0322543320ac984c26eb77",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones.contree",
+      "target": "results/reference/trees/histones.contree",
+      "source_sha256": "33d5dec33ea6b4f7440b8b86637745082b4db6632ccbc8ee0197569a38facae4",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones.HFD_anchor.faa",
+      "target": "results/reference/trees/histones.HFD_anchor.faa",
+      "source_sha256": "df85a13504fb615f3daed6ba81d418e017bbbcdf25fcbe77d88fbae1c71a8682",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones.iqtree",
+      "target": "results/reference/trees/histones.iqtree",
+      "source_sha256": "dbcaffb83a4d1ecb9f82da3b949b452fddd8ce7eef82b65f6ad5156c0b18194f",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones.log",
+      "target": "results/reference/trees/histones.log",
+      "source_sha256": "13cb5922c81cc8869109776fcd3b2ca7da2394c0495049b329f9854969aff5f7",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones.mafft.faa",
+      "target": "results/reference/trees/histones.mafft.faa",
+      "source_sha256": "9a8174eb27fd698866e15c69ae6cddd81300adc0c51b40d3c4d0c8095d9956cc",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones.mldist",
+      "target": "results/reference/trees/histones.mldist",
+      "source_sha256": "cf18eabaa81619b68d4ad12061d728f4119fbde99d6b0fe62eec8831858d7543",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones.model.gz",
+      "target": "results/reference/trees/histones.model.gz",
+      "source_sha256": "a0b3cef03bc5e3f22eecd017edcff814fd31c5b9d45e770613879fd0410f03ac",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones.splits.nex",
+      "target": "results/reference/trees/histones.splits.nex",
+      "source_sha256": "aae50d1e1b419942df6159a95cf8b3afdeb477f78fc1c118fe3e8f75caaa4085",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones.treefile",
+      "target": "results/reference/trees/histones.treefile",
+      "source_sha256": "414effaaf966a5cfcc9e80fd4792bf7ecf089e0d277b36c1d5bded35cfae56bb",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones.trim.faa",
+      "target": "results/reference/trees/histones.trim.faa",
+      "source_sha256": "8e3e2ccf88a50322796d11fe13b76beec3f9a4becaa7a7245ec935532326de43",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones.ufboot",
+      "target": "results/reference/trees/histones.ufboot",
+      "source_sha256": "1f6a8c45c7a3e0fd4d4fb4a13df9f737287aa3d9ed01ffbceee963b8f6f7cc3d",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones_bipartitions.tsv",
+      "target": "results/reference/trees/histones_bipartitions.tsv",
+      "source_sha256": "e87c3f69cfe73952374b68588de5f552d6814bd787e0ee046d53511fd586068f",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones_HFD_coordinates.json",
+      "target": "results/reference/trees/histones_HFD_coordinates.json",
+      "source_sha256": "c88088f388284a03b11d70e6f4a97e4e908b4bfdb7cbcbc3041f9a8a5c62abbd",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones_unique_HFD.bionj",
+      "target": "results/reference/trees/histones_unique_HFD.bionj",
+      "source_sha256": "d42cdaab2cb5413c1fcbbcd5c32ddca41b6e32cc7eff0c27536af4d7c361153b",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones_unique_HFD.ckp.gz",
+      "target": "results/reference/trees/histones_unique_HFD.ckp.gz",
+      "source_sha256": "67cf10b0739c1973eb855017d141b50e84c94f2773c636354b2c55bed835ef6a",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones_unique_HFD.contree",
+      "target": "results/reference/trees/histones_unique_HFD.contree",
+      "source_sha256": "fea0af325eef7d18c706be4accc62f7e7c988ac16960443f47d6bbff748748d2",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones_unique_HFD.faa",
+      "target": "results/reference/trees/histones_unique_HFD.faa",
+      "source_sha256": "5597db69c7a662cd6521d0ecc9afb2d1949d97b76a73cfe9d8abc5befcd1040d",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones_unique_HFD.iqtree",
+      "target": "results/reference/trees/histones_unique_HFD.iqtree",
+      "source_sha256": "a0285abbf65e71a91331d4c1b2a02f2c7ee6835c82b0642376c9237aacbfe90b",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones_unique_HFD.log",
+      "target": "results/reference/trees/histones_unique_HFD.log",
+      "source_sha256": "92a14c1a4ee217dcbaa4fbc476178a3f28de676d72edddea8c15cd6d86dbdc54",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones_unique_HFD.mldist",
+      "target": "results/reference/trees/histones_unique_HFD.mldist",
+      "source_sha256": "3fec70263510c5fe003cbbda3b7035209bd450105fa95da5146e57d4b1c87e4c",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones_unique_HFD.splits.nex",
+      "target": "results/reference/trees/histones_unique_HFD.splits.nex",
+      "source_sha256": "b40b95d7944267a1f11f27cad9a3f238d00b604c650752f69721b466f79cecd1",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones_unique_HFD.treefile",
+      "target": "results/reference/trees/histones_unique_HFD.treefile",
+      "source_sha256": "ec17f4b13f006327403cd1d135ff0d3d4f74b17434f0c7a827d5d35eb916a10a",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones_unique_HFD.ufboot",
+      "target": "results/reference/trees/histones_unique_HFD.ufboot",
+      "source_sha256": "9c0443cffe3d2e2fa9ade37a9cf2b86d5757f947eccb33421fd80fd0924a0f28",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones_unique_HFD_groups.json",
+      "target": "results/reference/trees/histones_unique_HFD_groups.json",
+      "source_sha256": "12692ef0f78bae2c9f96dc3931b7244f5e00c17e3687ad1f9ccf331f9ab9683f",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/histones_unique_HFD_summary.json",
+      "target": "results/reference/trees/histones_unique_HFD_summary.json",
+      "source_sha256": "a77e5523fd2d57bdc18fc14d8d6736651c6f16f3a5a14238a4899c69c299e519",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/plant_CENH3.bionj",
+      "target": "results/reference/trees/plant_CENH3.bionj",
+      "source_sha256": "e759357c88ca5462c8217954a516b2e56fe276e747b4c309d6be5f1950ba1c27",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/plant_CENH3.ckp.gz",
+      "target": "results/reference/trees/plant_CENH3.ckp.gz",
+      "source_sha256": "60153199f5c1ba06acb9969b7b36f917a675afa4353bc61154497c7b9c383157",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/plant_CENH3.contree",
+      "target": "results/reference/trees/plant_CENH3.contree",
+      "source_sha256": "9c6ce51989a6df246f8c5b45728d694aea8e490754ead90850899dc493202166",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/plant_CENH3.faa",
+      "target": "results/reference/trees/plant_CENH3.faa",
+      "source_sha256": "c159910003a2c0eabb2ce46fdeae3eaefb84f9cdcb387e698797e1a9018e3970",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/plant_CENH3.fullaln.faa",
+      "target": "results/reference/trees/plant_CENH3.fullaln.faa",
+      "source_sha256": "a36ea193ba4e2693be9391e99b0533b08eceae78a5b6b4fedc99688bc90bc9dd",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/plant_CENH3.iqtree",
+      "target": "results/reference/trees/plant_CENH3.iqtree",
+      "source_sha256": "254d12206a84e5eae10f359bbd30295bc3bb8b4cb54de14310b57c111e74d3f2",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/plant_CENH3.log",
+      "target": "results/reference/trees/plant_CENH3.log",
+      "source_sha256": "12ca06feda7acd130ffdf754124b0ff9c8b9a5f099324eec4b2f8c40027a9a77",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/plant_CENH3.mafft.faa",
+      "target": "results/reference/trees/plant_CENH3.mafft.faa",
+      "source_sha256": "6a3e6b10f23f0603fb9cfec9e678d77c54fd53142aa7379b21c23ab6a162922d",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/plant_CENH3.mldist",
+      "target": "results/reference/trees/plant_CENH3.mldist",
+      "source_sha256": "afe4d5bdef74d09e593555f2310c05e5319c3de068f931ac5c930ccf489692e1",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/plant_CENH3.model.gz",
+      "target": "results/reference/trees/plant_CENH3.model.gz",
+      "source_sha256": "4c68aabf193865fe7682ed79f70ae1ee57fad8065e9caf74c856f3087fd392be",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/plant_CENH3.splits.nex",
+      "target": "results/reference/trees/plant_CENH3.splits.nex",
+      "source_sha256": "1285327a5350523920da619902c02292536fe4b7a2d632084f5df3bee768a543",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/plant_CENH3.treefile",
+      "target": "results/reference/trees/plant_CENH3.treefile",
+      "source_sha256": "a6a35f3547371628959ee1b1f12de9656321077ac64bb4566f86b475e233638b",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/plant_CENH3.trim.faa",
+      "target": "results/reference/trees/plant_CENH3.trim.faa",
+      "source_sha256": "1b368ee51ed7a205aca8d6cba5f3c95db1b7bb3fbbed053aef0fe8f3037b5d86",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/plant_CENH3.ufboot",
+      "target": "results/reference/trees/plant_CENH3.ufboot",
+      "source_sha256": "4ec3b3e7e45be13a92fb8bcbeb4adaa85fadbdc43cf76098a80af8ce78405211",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/plant_CENH3_bipartitions.tsv",
+      "target": "results/reference/trees/plant_CENH3_bipartitions.tsv",
+      "source_sha256": "73be0207fe4e021e6120ae794e083d9ec9f1e90962a597154f0fbe27366062cb",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/RT.bionj",
+      "target": "results/reference/trees/RT.bionj",
+      "source_sha256": "5daa6266b5c39b01efd992a6ce9a12cc1b1caf82637dcbeb9712986abb552b4d",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/RT.ckp.gz",
+      "target": "results/reference/trees/RT.ckp.gz",
+      "source_sha256": "decabaae915d52d1f63bc730c33945e8f95e2c3079b93682dff71720cf0a86d9",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/RT.contree",
+      "target": "results/reference/trees/RT.contree",
+      "source_sha256": "130dba273af84c647de32fa9b3a897387a58147fb57aeb4f51300d5a6ce11751",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/RT.iqtree",
+      "target": "results/reference/trees/RT.iqtree",
+      "source_sha256": "a1c92b449ea3e65bd6521975b06bb4b9afe0972ffa061fabb935974e99fc44a8",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/RT.log",
+      "target": "results/reference/trees/RT.log",
+      "source_sha256": "4cd92bf6491a9a5a52436e342f7ffe3d92f1b093737c7dd41ad1c975f140e410",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/RT.mafft.faa",
+      "target": "results/reference/trees/RT.mafft.faa",
+      "source_sha256": "ff30d2ba95cec9afcbd8dd7e93878d9a07cd0833c7d2e9a75aafa9b85a817921",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/RT.mldist",
+      "target": "results/reference/trees/RT.mldist",
+      "source_sha256": "a6ed38378ab889b119011e3b65c81ef283800242270b31333708f37ac4c4e3c9",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/RT.model.gz",
+      "target": "results/reference/trees/RT.model.gz",
+      "source_sha256": "64b53b7919ba7b3a20c734e36f307c293c6e777a2230e27a2e79b8963f5245cd",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/RT.splits.nex",
+      "target": "results/reference/trees/RT.splits.nex",
+      "source_sha256": "d204655e8f90f6a3ba2ee55402ccf1c779d02f9196b12d4eb95015759360ec42",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/RT.treefile",
+      "target": "results/reference/trees/RT.treefile",
+      "source_sha256": "3ec6070db4d295961c49631b44555f6d8b569846ac0ca74d2132cdf9db7a7e5a",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/RT.trim.faa",
+      "target": "results/reference/trees/RT.trim.faa",
+      "source_sha256": "ff30d2ba95cec9afcbd8dd7e93878d9a07cd0833c7d2e9a75aafa9b85a817921",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/RT.ufboot",
+      "target": "results/reference/trees/RT.ufboot",
+      "source_sha256": "468661f4509166d9a8b86b2c2c42f7aeee1289a79aa1ffb98cbecbec9b8e1de0",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/RT_bipartitions.tsv",
+      "target": "results/reference/trees/RT_bipartitions.tsv",
+      "source_sha256": "011273006b50ea43c60c192b34e9df09ace2088cbe50f1feaba6c26fe65b939a",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/satellite_family.complete_deletion.fna",
+      "target": "results/reference/trees/satellite_family.complete_deletion.fna",
+      "source_sha256": "b7d884ef4bb1b88950d5b5b427114e3004ce309cb9234c8a4d53b0bcdb2f7f8a",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/satellite_family.fna",
+      "target": "results/reference/trees/satellite_family.fna",
+      "source_sha256": "8255e40d2f632ce4904b5bd08bcc516446abd16961f1b76380fad9b4e49cead8",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/satellite_family.mafft.fna",
+      "target": "results/reference/trees/satellite_family.mafft.fna",
+      "source_sha256": "25152c88ddbdfc786faec4aaaebda2f87e1723659122e9f3fc1c7e81cb02c708",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/satellite_family.NJ.newick",
+      "target": "results/reference/trees/satellite_family.NJ.newick",
+      "source_sha256": "3e9563336f19a8b10ead716b6d0c58d8d5a4b02ddbcf03d602acb5c4fc5dcb99",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/satellite_family.NJ_bootstrap_consensus.newick",
+      "target": "results/reference/trees/satellite_family.NJ_bootstrap_consensus.newick",
+      "source_sha256": "f8b36065d34e10db2d9073cef1acf85f738f380dd9dcdf87a8981e3b58ed6bb7",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees/satellite_family_summary.json",
+      "target": "results/reference/trees/satellite_family_summary.json",
+      "source_sha256": "405e3a3803a67ac501761c259c409a1035b87638f29b8882f4efe1adaf13b2fd",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trees_run.log",
+      "target": "results/reference/trees_run.log",
+      "source_sha256": "25fa546589d57c87703e637fb666768aa343f661be8c03750251ff140a8642c0",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trf/arrays.json",
+      "target": "results/reference/trf/arrays.json",
+      "source_sha256": "ee8ca81f1600831b7545dd42d1b0fd623109695a14ad92aa316fcc038b7a0d08",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trf/CentO_clone.fa",
+      "target": "results/reference/trf/CentO_clone.fa",
+      "source_sha256": "9563b8dc99be3e8ce0b62b752746fc4e1c796ed74b9caa92f133a5cc10a8c519",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trf/CentO_clone.fa.2.7.7.80.10.50.2000.dat",
+      "target": "results/reference/trf/CentO_clone.fa.2.7.7.80.10.50.2000.dat",
+      "source_sha256": "fd1142342c610b2987bac750f26f21a54aa219490fecbc4c510a3b956e6f8648",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trf/run.log",
+      "target": "results/reference/trf/run.log",
+      "source_sha256": "5a7cab9f854b39365b02134caf5524cb02696ac8edfbb56a050cbf21b6a5ae1c",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/trf/玉米DNA_来源序列_尚未提取单体.fasta.2.7.7.80.10.50.2000.dat",
+      "target": "results/reference/trf/玉米DNA_来源序列_尚未提取单体.fasta.2.7.7.80.10.50.2000.dat",
+      "source_sha256": "74a8be6e88c2e47d7fa8151aa7742ab0111ccb509bc9f6de27c35f3e43cc72ea",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/webBLAST/HRZ5BZJV014.xml",
+      "target": "results/reference/webBLAST/HRZ5BZJV014.xml",
+      "source_sha256": "985f51c048f2dd58a3f58563192d2f5234051f2c9f2796a12ccb812762b192fd",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/webBLAST/HRZ5BZJV014_1.xml",
+      "target": "results/reference/webBLAST/HRZ5BZJV014_1.xml",
+      "source_sha256": "3538a775f8b940d5d1f10c20d622787ae1fcc20d1f280a33675072e63d1148cf",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/webBLAST/NCBI_webBLAST_hits.json",
+      "target": "results/reference/webBLAST/NCBI_webBLAST_hits.json",
+      "source_sha256": "dad1b7ee31fccf7195949b0492df08dabec9efc09ddd88bd1dbf34d4bab43b9a",
+      "copied_unchanged": true
+    },
+    {
+      "source": "03_分析/卫星与元件检索详细表.tsv",
+      "target": "results/reference/卫星与元件检索详细表.tsv",
+      "source_sha256": "e5d1dd20ff94aa4bd674eaa64cb7c79db30bf6227d6c97ac26b4c8b1e78132f3",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/图1_核酸同源与重复结构.alignment.json",
+      "target": "figures/图1_核酸同源与重复结构.alignment.json",
+      "source_sha256": "6d2dfe03dab6b69ecba5734c2f83248b9cf787c761de29135b4658ef469fa1e5",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/图1_核酸同源与重复结构.pdf",
+      "target": "figures/图1_核酸同源与重复结构.pdf",
+      "source_sha256": "d940d312b757a84f04aca1f77afca5b84e2d0d2ff8a5536434beeeb002de605a",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/图1_核酸同源与重复结构.png",
+      "target": "figures/图1_核酸同源与重复结构.png",
+      "source_sha256": "01796cecfdf28494beb0cc99ae551cfb5013f25bf1c7ea3f7bc01f5f8c1010cb",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/图1_核酸同源与重复结构.svg",
+      "target": "figures/图1_核酸同源与重复结构.svg",
+      "source_sha256": "e5af0f946c51f403ba1ccc9a0483567809ae6e68d72501a5802653db0f901cf2",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/图1_重复序列在元件中的位置.pdf",
+      "target": "figures/图1_重复序列在元件中的位置.pdf",
+      "source_sha256": "a9c8f13a50b2d3cc7206e8de3f46316e025301eaa77f2987208edf79dada257f",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/图1_重复序列在元件中的位置.png",
+      "target": "figures/图1_重复序列在元件中的位置.png",
+      "source_sha256": "7b72a98ab317fbc3a27f407ffcbde180537bdc78df806b3c94fb77da5aa35c77",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/图1_重复序列在元件中的位置.svg",
+      "target": "figures/图1_重复序列在元件中的位置.svg",
+      "source_sha256": "7766e003fac9efd758b355b34e43fa5f928d5d779fc4815c2bf71901f359c01f",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/图2_RT最大似然树.pdf",
+      "target": "figures/图2_RT最大似然树.pdf",
+      "source_sha256": "7eadfb7629984d180b2ab799447e70cd9c1c3911b80fdb212936cff0fbc64e07",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/图2_RT最大似然树.png",
+      "target": "figures/图2_RT最大似然树.png",
+      "source_sha256": "5f7d6b45e83f40c09f5f6dca53082fa6cbc755ff2fbc5367c564aa6f0deeccc6",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/图2_RT最大似然树.svg",
+      "target": "figures/图2_RT最大似然树.svg",
+      "source_sha256": "837a1c1d8e5992031bfeb1e124a3ba0fc45848d5a5d11048b0987e36ebe8ad39",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/图3_CENH3跨真核系统树.pdf",
+      "target": "figures/图3_CENH3跨真核系统树.pdf",
+      "source_sha256": "0c0efa2f9fe965b4a6e754ba570470084353c61b39a0035b317c93bbe6f82931",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/图3_CENH3跨真核系统树.png",
+      "target": "figures/图3_CENH3跨真核系统树.png",
+      "source_sha256": "a25fe7e6abdf419f6ca504a847db9dbe7156c0a047d697b66ee3cdbbb82ce740",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/图3_CENH3跨真核系统树.svg",
+      "target": "figures/图3_CENH3跨真核系统树.svg",
+      "source_sha256": "dd95444a939760de003ee1e1c4f154f9553cce9aeb5eb358e7d6e1c1c5e1b7e6",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/图4_植物CENH3复制与分化.pdf",
+      "target": "figures/图4_植物CENH3复制与分化.pdf",
+      "source_sha256": "9ae590d8ac2709feb0f74de7c7fac44c61e7c0569fa6658c1e42331c1967be2d",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/图4_植物CENH3复制与分化.png",
+      "target": "figures/图4_植物CENH3复制与分化.png",
+      "source_sha256": "baaa9fedc1b85f7abf29a40d7f201e4970b837144667156f332108fe18364cb0",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/图4_植物CENH3复制与分化.svg",
+      "target": "figures/图4_植物CENH3复制与分化.svg",
+      "source_sha256": "435108136f3f87f62aff10836e4551cd63ae3f2811927849434e58ee2edeceac",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/图S1_全部66条组蛋白树.pdf",
+      "target": "figures/图S1_全部66条组蛋白树.pdf",
+      "source_sha256": "0bd10985b8c2da86ec0b3ddf29d8434b0f0f812f545babdca4033664218b0877",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/图S1_全部66条组蛋白树.png",
+      "target": "figures/图S1_全部66条组蛋白树.png",
+      "source_sha256": "2ab2de7d9fcd57d4cdf46d09d7e2f8383caf808faae7a011e878761b430e585e",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/图S1_全部66条组蛋白树.svg",
+      "target": "figures/图S1_全部66条组蛋白树.svg",
+      "source_sha256": "0f23319bd0817ef87f3a6b977dd7cc2a30620330b704f537e48f59d147b0f4e4",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/图S2_比对修剪依据.alignment.json",
+      "target": "figures/图S2_比对修剪依据.alignment.json",
+      "source_sha256": "f60e58dea17dcbd34b5edc0888a831930e6f5db19b167f7a2f408fbb37409bd6",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/图S2_比对修剪依据.pdf",
+      "target": "figures/图S2_比对修剪依据.pdf",
+      "source_sha256": "70354f20c3bb6516ec8284d84964273609a61ae123eab83486449c8a139569d9",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/图S2_比对修剪依据.png",
+      "target": "figures/图S2_比对修剪依据.png",
+      "source_sha256": "64f0c9125f09d6a500562d9f5d4a75a7767e57a8f121bf7a9b01c82063ef500f",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/图S2_比对修剪依据.svg",
+      "target": "figures/图S2_比对修剪依据.svg",
+      "source_sha256": "04c325e74b1365d75a09fcb0cb16e61210d91212eaeb9d806efbfc2d4f4c2ac7",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/00_图片索引.md",
+      "target": "figures/数据库实操/00_图片索引.md",
+      "source_sha256": "69664db4a60823a8d265b7077128b55e471d1e20738d1951d8cd24d21adfc001",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/01_UniProt条目核验_annotated.png",
+      "target": "figures/数据库实操/01_UniProt条目核验_annotated.png",
+      "source_sha256": "055460fa5841ca4f2d01ee1dede8e5a8d79572134100c0851d3a002ac48b5907",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/01_UniProt条目核验_raw.png",
+      "target": "figures/数据库实操/01_UniProt条目核验_raw.png",
+      "source_sha256": "ce81fd0efd0d0082c0b9d8c44c57e43f8319875788441adf7efc6ec0e5af0fba",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/02_UniProt下载选项_annotated.png",
+      "target": "figures/数据库实操/02_UniProt下载选项_annotated.png",
+      "source_sha256": "e9cd320d25d39296604696eb141aa09c7e11f7cd6f5d05869df1e17006074f7b",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/02_UniProt下载选项_raw.png",
+      "target": "figures/数据库实操/02_UniProt下载选项_raw.png",
+      "source_sha256": "57614c5e93c7ace473fa77107970afe670614ad348271e29c6364b0f99ef1fba",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/08_NCBI记录与下载入口_annotated.png",
+      "target": "figures/数据库实操/08_NCBI记录与下载入口_annotated.png",
+      "source_sha256": "4da439b684f8b470c0e77ecdbd9a129f82abc3ff7247c8566730336599988dd6",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/08_NCBI记录与下载入口_raw.png",
+      "target": "figures/数据库实操/08_NCBI记录与下载入口_raw.png",
+      "source_sha256": "381ae9ce0b1a081269d9dd08516e800468987887e9c70b72de483c8038749c2e",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/09_NCBI真实FASTA序列_annotated.png",
+      "target": "figures/数据库实操/09_NCBI真实FASTA序列_annotated.png",
+      "source_sha256": "40fb86b23889e5c42323bdab5b6aa5d5b4bb81eeda20463b9d55aa119611c484",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/09_NCBI真实FASTA序列_raw.png",
+      "target": "figures/数据库实操/09_NCBI真实FASTA序列_raw.png",
+      "source_sha256": "6383d053e1618a288fa87c7cc50a369b5cf1bcf3e14955918ca96296dab42435",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/10_NCBI小麦原始克隆_annotated.png",
+      "target": "figures/数据库实操/10_NCBI小麦原始克隆_annotated.png",
+      "source_sha256": "7638ef8cdbbce82294f93194f38f219c854cacc8b2660f806476e83953a139b6",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/10_NCBI小麦原始克隆_raw.png",
+      "target": "figures/数据库实操/10_NCBI小麦原始克隆_raw.png",
+      "source_sha256": "1a993ebe02ee147e993b20d1321e59f3fda23de078b95300287259388e3632e8",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/14_REXdb真实文件列表_annotated.png",
+      "target": "figures/数据库实操/14_REXdb真实文件列表_annotated.png",
+      "source_sha256": "30ee14692b7921360d8cedf4d45a774f34dc73b8fae35981c9ec0133f22f28ab",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/14_REXdb真实文件列表_raw.png",
+      "target": "figures/数据库实操/14_REXdb真实文件列表_raw.png",
+      "source_sha256": "51b82ae2880b371fb4ec92920114855979965be6089b802976e8eb3b0d260fd7",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/15_REXdb_GitLFS下载核验_annotated.png",
+      "target": "figures/数据库实操/15_REXdb_GitLFS下载核验_annotated.png",
+      "source_sha256": "95ed6a5d354f95f16d3b62a2328b5ff5efb5056f408adca88205e701f26e7fc1",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/15_REXdb_GitLFS下载核验_raw.png",
+      "target": "figures/数据库实操/15_REXdb_GitLFS下载核验_raw.png",
+      "source_sha256": "e95d84bf4099245e665259ac3917b35c20007872cb386c84171cdc57b8389190",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/16_BLAST双序列实操_annotated.png",
+      "target": "figures/数据库实操/16_BLAST双序列实操_annotated.png",
+      "source_sha256": "3dd37348396fde12fdb4eeddbce65f9628e9b09724aa8e5790612ecae0441d20",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/16_BLAST双序列实操_raw.png",
+      "target": "figures/数据库实操/16_BLAST双序列实操_raw.png",
+      "source_sha256": "c98ad52f227f1bb7f70f8ddeadc8fab7ab054e9b9612c6a44cf3b7250e55bfc2",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/22_BLAST数据库检索界面_annotated.png",
+      "target": "figures/数据库实操/22_BLAST数据库检索界面_annotated.png",
+      "source_sha256": "3a6f34c75a746dc202c6660c3f83d5ab88837b2e03b2f257c0a33fe655408726",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/22_BLAST数据库检索界面_raw.png",
+      "target": "figures/数据库实操/22_BLAST数据库检索界面_raw.png",
+      "source_sha256": "80865e0af4ebac4239ce407c9888fdf4f495995eb8b0206de0c5fc561b51dd3d",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/23_BLAST参数与运行入口_annotated.png",
+      "target": "figures/数据库实操/23_BLAST参数与运行入口_annotated.png",
+      "source_sha256": "48b067ec67c1b46f8d3d275096189ab795aece44787e0976653211ad0db02e4c",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/23_BLAST参数与运行入口_raw.png",
+      "target": "figures/数据库实操/23_BLAST参数与运行入口_raw.png",
+      "source_sha256": "fe851dfb7974df0d9cbef07adcb0826cc6a2bbcbc1e0324bf31ca787d720f3c1",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/24_BLAST实际提交记录_annotated.png",
+      "target": "figures/数据库实操/24_BLAST实际提交记录_annotated.png",
+      "source_sha256": "81a8ddd2521c383d037f2313980aef4a0a95831e71d361de8505ae730f4c148e",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/24_BLAST实际提交记录_raw.png",
+      "target": "figures/数据库实操/24_BLAST实际提交记录_raw.png",
+      "source_sha256": "4b24bf41f5b05b9cedcff7555235662e5831579aad4c440a0057259e228d9b5d",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/26_UniProt审核与物种信息_annotated.png",
+      "target": "figures/数据库实操/26_UniProt审核与物种信息_annotated.png",
+      "source_sha256": "c3ab63af9577fcd7a9cf563d9f16a288530be4847c2e4f0a1f983271acb1e15d",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/26_UniProt审核与物种信息_raw.png",
+      "target": "figures/数据库实操/26_UniProt审核与物种信息_raw.png",
+      "source_sha256": "a082fa2d9fa7ad0d347541eae6c3c9a9a0f3f3617e341703457caebb352fdcd6",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/27_UniProt选择FASTA下载_annotated.png",
+      "target": "figures/数据库实操/27_UniProt选择FASTA下载_annotated.png",
+      "source_sha256": "86214f8fe5bc7a50984f006a56d15290258dd2ea15973862e7d423ccad91ac23",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/27_UniProt选择FASTA下载_raw.png",
+      "target": "figures/数据库实操/27_UniProt选择FASTA下载_raw.png",
+      "source_sha256": "7b6303a2d05d4441231c36f477d2f05ab1d7d338fe1685f5b70beec201693536",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/28_NCBI_BLAST真实结果概览_annotated.png",
+      "target": "figures/数据库实操/28_NCBI_BLAST真实结果概览_annotated.png",
+      "source_sha256": "45729cb3e845fe90aac97dd342f608be26f8ab8939b154f967b6338825d105f9",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/28_NCBI_BLAST真实结果概览_raw.png",
+      "target": "figures/数据库实操/28_NCBI_BLAST真实结果概览_raw.png",
+      "source_sha256": "9dd57e158ce949aca0276c9061a76a3d40ceec5e19c0fca4481390f511ad2a35",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/BLAST真实界面操作记录.json",
+      "target": "figures/数据库实操/BLAST真实界面操作记录.json",
+      "source_sha256": "2f3f3fa0317634a997703f997ba3dbe72345e4d2b0ec2c797faecb4b824792b7",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/BLAST网页实际操作记录.json",
+      "target": "figures/数据库实操/BLAST网页实际操作记录.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/NCBI_assisted_capture.json",
+      "target": "figures/数据库实操/NCBI_assisted_capture.json",
+      "source_sha256": "ac32489b420788142d60a78667d6ae4367a3523fdded20cb4ee58e67e3c1061b",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/NCBI_BLAST官方实际结果页.json",
+      "target": "figures/数据库实操/NCBI_BLAST官方实际结果页.json",
+      "source_sha256": "9b5fd937bc78d8a6886785153c24de96974b4d97fe97dfc9d5079188cc37363d",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/NCBI_BLAST官方实际结果页.txt",
+      "target": "figures/数据库实操/NCBI_BLAST官方实际结果页.txt",
+      "source_sha256": "88b9767be7cd920acaca38ca0771987e62af7c0852afdbf006a9a3c3cb28ce17",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/NCBI_record_raw.png",
+      "target": "figures/数据库实操/NCBI_record_raw.png",
+      "source_sha256": "a355ca0105e405da2d6556e01905bdc2b6584fea4b6e4562900fa59dca1aeb5b",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/NCBI操作记录.json",
+      "target": "figures/数据库实操/NCBI操作记录.json",
+      "source_sha256": "4febc73670302cb3f7cf0961b5c53aca3547a44e219327905c6a12b9ad1bc10d",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/NCBI最终核验截图.json",
+      "target": "figures/数据库实操/NCBI最终核验截图.json",
+      "source_sha256": "57a82288086de6d00d37173542da5a9e5719d00e05b7567af9dddcd80ddd5dd5",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/UniProt真实下载操作记录.json",
+      "target": "figures/数据库实操/UniProt真实下载操作记录.json",
+      "source_sha256": "718bce77a77d49fd1a0d208c20b5e26698f31980bd69063bf5dc70da4d14b4c1",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/截图来源与操作记录.json",
+      "target": "figures/数据库实操/截图来源与操作记录.json",
+      "source_sha256": "fa11069fd82949a1d92f682d098874d2d9e261ab9b6d6c95a2b5b8e8e76f8051",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/最终截图修订记录.json",
+      "target": "figures/数据库实操/最终截图修订记录.json",
+      "source_sha256": "88d6a8e7cfa0ab76d4e7ba0ba19420826a6e6654de4adbfe497bb3ac2fb0a9b9",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/补充页面操作记录.json",
+      "target": "figures/数据库实操/补充页面操作记录.json",
+      "source_sha256": "ea6345e831d1982824a478f03de104fbde343ce64b77281749646db6b9a40c0f",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/过程_29_样式加载未完成_annotated.png",
+      "target": "figures/数据库实操/过程_29_样式加载未完成_annotated.png",
+      "source_sha256": "88648763f81cdcfb4b758dc998c8e0e05ebac55cb9094a3e44e4e2bb74cea4f7",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/数据库实操/过程_29_样式加载未完成_raw.png",
+      "target": "figures/数据库实操/过程_29_样式加载未完成_raw.png",
+      "source_sha256": "9f935047b54ef9b718830ea445cfc1f95c9e0f9e1ea9b50c017147d0117b9eb3",
+      "copied_unchanged": true
+    },
+    {
+      "source": "04_科研图/绘图依据与证据边界.md",
+      "target": "figures/绘图依据与证据边界.md",
+      "source_sha256": "efed63534911d12fc7867682fbb6f43da7e50b71d4a8e2fed117f6007608ef29",
+      "copied_unchanged": true
+    },
+    {
+      "source": "05_报告/pku26gXr3_实测版.docx",
+      "target": "reports/pku26gXr3_实测版.docx",
+      "source_sha256": "8692e8e9e344e67d2c50d858f975c65a8e3ce2fef4286fff363572c0d6f5d7fe",
+      "copied_unchanged": true
+    },
+    {
+      "source": "05_报告/pku26gXr3_实测版.pdf",
+      "target": "reports/pku26gXr3_实测版.pdf",
+      "source_sha256": "1e8dbbf403b1e0bc26644bb9731032bc48236fb74706534897c682fd6fc6d2ab",
+      "copied_unchanged": true
+    },
+    {
+      "source": "05_报告/pku26gXr3_课程报告_含复现附件.docx",
+      "target": "reports/pku26gXr3_课程报告_含复现附件.docx",
+      "source_sha256": "60fa3aae2e16504468cbf16a4b4ac3543ff016797c2953264e808f66e6271436",
+      "copied_unchanged": true
+    },
+    {
+      "source": "05_报告/pku26gXr3_课程报告_含复现附件.pdf",
+      "target": "reports/pku26gXr3_课程报告_含复现附件.pdf",
+      "source_sha256": "ad8f1bf7c014397a63c433d8c4ff7ccc96666bfce756e5b72bf4bbcdc4f5a543",
+      "copied_unchanged": true
+    },
+    {
+      "source": "05_报告/pku26gXr3_课程论文_修订版_含附录.docx",
+      "target": "reports/pku26gXr3_课程论文_修订版_含附录.docx",
+      "source_sha256": "00624fb9f91c2890e1b4471a89c53d19394f98fd433f8898972b24af67f9723e",
+      "copied_unchanged": true
+    },
+    {
+      "source": "05_报告/pku26gXr3_课程论文_修订版_含附录.pdf",
+      "target": "reports/pku26gXr3_课程论文_修订版_含附录.pdf",
+      "source_sha256": "0d77f171ca8be1036f71ec9be13d11011a27135aae88608ad6fa83f71758edb9",
+      "copied_unchanged": true
+    },
+    {
+      "source": "05_报告/pku26gXr3_课程论文_定稿.docx",
+      "target": "reports/pku26gXr3_课程论文_定稿.docx",
+      "source_sha256": "571207d449e91f8ad78a9c07cd928867a8d706f5b57902bf36c2e84995b7fd95",
+      "copied_unchanged": true
+    },
+    {
+      "source": "05_报告/pku26gXr3_课程论文_打磨版.docx",
+      "target": "reports/pku26gXr3_课程论文_打磨版.docx",
+      "source_sha256": "285f2a6cb3832632c01ec90c35fab8c85bd2d4bdecc1b9742e21653d7cf9cf99",
+      "copied_unchanged": true
+    },
+    {
+      "source": "05_报告/数据库实操与复现说明.docx",
+      "target": "reports/数据库实操与复现说明.docx",
+      "source_sha256": "d3a9bae42e191b81f59933120ad9590d576b0c514ba91efc06cf54760910cdea",
+      "copied_unchanged": true
+    },
+    {
+      "source": "05_报告/数据库实操与复现说明.pdf",
+      "target": "reports/数据库实操与复现说明.pdf",
+      "source_sha256": "2f6579ddaff9f7292cef8a2c85169ae18c9ae0860f8f9ec7a2e4c9d80acb05d5",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/10_figures.py.static_check.txt",
+      "target": "validation/reference/10_figures.py.static_check.txt",
+      "source_sha256": "140837f360fa1bc7a777895cfeaca06d6e504040a544d5faf3f082f9e6ba32f5",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/15_satellite_figure.py.static_check.txt",
+      "target": "validation/reference/15_satellite_figure.py.static_check.txt",
+      "source_sha256": "6698682ef8927ff8f8122cc61804a3f429404e0c9fbfa8bd234708d77bf09d4c",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/blast_form.log",
+      "target": "validation/reference/blast_form.log",
+      "source_sha256": "4177167bf47eba676b9c50631eb0da716070353472e3a0e2ff22d3da9801ca1a",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/browser_capture.log",
+      "target": "validation/reference/browser_capture.log",
+      "source_sha256": "ca4818f772bea35a2f94a175443c8722fd0cf1b88573da2ffd93b1bb2a42315e",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/browser_supplement.log",
+      "target": "validation/reference/browser_supplement.log",
+      "source_sha256": "09bc0b5d4c212e59c0eaf6d3cb63c9aee53c825218c8ba152da8aa3848eb549d",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/delivery_archive.json",
+      "target": "validation/reference/delivery_archive.json",
+      "source_sha256": "61dd682996ce5d556acc9dd485ae5b6bdbd4d8565d315e83a9d175b5f835e952",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/delivery_file_manifest.json",
+      "target": "validation/reference/delivery_file_manifest.json",
+      "source_sha256": "2754ddd3e9145357c79893731eb1a8d801ffd9111c88b784562941495df07d60",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/DNA_resume.log",
+      "target": "validation/reference/DNA_resume.log",
+      "source_sha256": "ab4acfa9ed210e7ed420d29a29509fb169902bc0c22601702ed67404b6a439f1",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/download_reference_databases.json",
+      "target": "validation/reference/download_reference_databases.json",
+      "source_sha256": "776434183aa5c13bd77c352039590b74c82153d2d8dc42d3b82551b719d6ecf9",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/expanded_missing_controls.json",
+      "target": "validation/reference/expanded_missing_controls.json",
+      "source_sha256": "22fcdfefe37eaa60441be6fd4b6e565647700493ebc1bb64e1c42cfd5a389780",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/figure_checks.json",
+      "target": "validation/reference/figure_checks.json",
+      "source_sha256": "c2c76bf0e256383c8efddfba2bb376f6f0dcf60c32949d99d7b40c01df36d201",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/final_checks.json",
+      "target": "validation/reference/final_checks.json",
+      "source_sha256": "e4f1e6d19de870217b8ccc8686c1043e5e772bc3f9b9c53c5883dbc96df204a9",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/final_screenshots.log",
+      "target": "validation/reference/final_screenshots.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/iqtree_release.json",
+      "target": "validation/reference/iqtree_release.json",
+      "source_sha256": "d5d3fa9327f01f0fcdd36bcd9e03613e4f4a0065394a90db1059d16dd7d81617",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/live_BLAST_result.log",
+      "target": "validation/reference/live_BLAST_result.log",
+      "source_sha256": "d18f2b791a1e10f60dcfa01cde33a7bb6dc08ee89c5e6e295320632d569e7fd3",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/ncbi_browser.log",
+      "target": "validation/reference/ncbi_browser.log",
+      "source_sha256": "5ddd09c8b25a6079b08a820da6ed05c48c6223f087cde4d4ff4affa40c29a31d",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/ncbi_final_capture.log",
+      "target": "validation/reference/ncbi_final_capture.log",
+      "source_sha256": "ea1d38bb45547c9d2ca27b88c4ecd5774664052a3b43bca2c6fd9c5bc631e398",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/NCBI_webBLAST_request.json",
+      "target": "validation/reference/NCBI_webBLAST_request.json",
+      "source_sha256": "1f33c45fa23939fca7af20cc7849936554f182cc9e453e407a746b290da67ad2",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/raw_download_manifest.json",
+      "target": "validation/reference/raw_download_manifest.json",
+      "source_sha256": "96f7f788246fea0c23b9537e0ea8bb76e73997a3e41dc70c3c50f5e3f00eee0c",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/report_render_checks.json",
+      "target": "validation/reference/report_render_checks.json",
+      "source_sha256": "342d1f135bb2eef67e2e224c07290810e25024ab2e1685f8ffa6213dee627078",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/REXdb_DNA_payload.json",
+      "target": "validation/reference/REXdb_DNA_payload.json",
+      "source_sha256": "b0debc791bd72fd034529885cff06d37d082b53b1806a57f3510972e8627305f",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/rexdb_listing.json",
+      "target": "validation/reference/rexdb_listing.json",
+      "source_sha256": "c8a5c920531011cb1323f1c0b234ec8649591ea13dde33e5be31ae4ad6bf2cdf",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/uniprot_download.log",
+      "target": "validation/reference/uniprot_download.log",
+      "source_sha256": "8e17d281a6b6288eaff206d3978d75e8942021ba157636dd0b15dc31499dafe6",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/UniProt_RefSeq_crosscheck.json",
+      "target": "validation/reference/UniProt_RefSeq_crosscheck.json",
+      "source_sha256": "2eb394da58f795952f622b3e2c44beff21b9cf3786c6e16ba462c0667ab5964a",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/visual_inspection_record.json",
+      "target": "validation/reference/visual_inspection_record.json",
+      "source_sha256": "a5278fd2dbcec404ca7a3b7e2ab1877ce67e938695cb92d9e38f1c8546cc7e11",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/web_blast.log",
+      "target": "validation/reference/web_blast.log",
+      "source_sha256": "42a273730878951dc97caefe77ebbd4ad2f1bffae719ca2398edd0e6222a214e",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/wheat_record_coordinate_check.json",
+      "target": "validation/reference/wheat_record_coordinate_check.json",
+      "source_sha256": "27811e079660257162795a288bdda00d19e67c896e987b2b708d9c7d6ab7dd27",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/图1_核酸同源与重复结构.audit_figure_collisions.py.txt",
+      "target": "validation/reference/图1_核酸同源与重复结构.audit_figure_collisions.py.txt",
+      "source_sha256": "8a57a46f2583fcb00298e1114066fa08a838089c9b8c34a6c831167e80caed12",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/图1_核酸同源与重复结构.audit_pdf_text.py.txt",
+      "target": "validation/reference/图1_核酸同源与重复结构.audit_pdf_text.py.txt",
+      "source_sha256": "1ec82440dd69a79f1d9ac1991a00d8c52dbaed4e8955b844bc8a8974ab4381ca",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/图1_核酸同源与重复结构.collision.json",
+      "target": "validation/reference/图1_核酸同源与重复结构.collision.json",
+      "source_sha256": "82ac5f2ffda40eb2e71be075f3ae71ddee800bf2dccb68a2197b2b4c11e6dcc4",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/图1_核酸同源与重复结构.collision.txt",
+      "target": "validation/reference/图1_核酸同源与重复结构.collision.txt",
+      "source_sha256": "149b4c3c40630c15907365ee29fbb5e82cb22020e1f91ce38164c55789c8420e",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/图2_RT最大似然树.audit_figure_collisions.py.txt",
+      "target": "validation/reference/图2_RT最大似然树.audit_figure_collisions.py.txt",
+      "source_sha256": "63129cdbe23057ccce441e17a433045378e13f583703249c01a517e3070fb89e",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/图2_RT最大似然树.audit_pdf_text.py.txt",
+      "target": "validation/reference/图2_RT最大似然树.audit_pdf_text.py.txt",
+      "source_sha256": "bddfc4a4eb06652aa2b03f2fef2568850d7bf427ac271841488df2f964f3b44b",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/图2_RT最大似然树.collision.json",
+      "target": "validation/reference/图2_RT最大似然树.collision.json",
+      "source_sha256": "a50d87f6a64d4eda43b63873921dfe1476b091e0d147637f56d329919fe1667d",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/图2_RT最大似然树.collision.txt",
+      "target": "validation/reference/图2_RT最大似然树.collision.txt",
+      "source_sha256": "63129cdbe23057ccce441e17a433045378e13f583703249c01a517e3070fb89e",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/图3_CENH3跨真核系统树.audit_figure_collisions.py.txt",
+      "target": "validation/reference/图3_CENH3跨真核系统树.audit_figure_collisions.py.txt",
+      "source_sha256": "93af05074198bd80e44ee89666f75714bf457b0236ed1c0b07a0f3498149db81",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/图3_CENH3跨真核系统树.audit_pdf_text.py.txt",
+      "target": "validation/reference/图3_CENH3跨真核系统树.audit_pdf_text.py.txt",
+      "source_sha256": "4aa38de5bfd76439d3ab58538688d13f171583edbedf5b1740fc3153294a3f12",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/图3_CENH3跨真核系统树.collision.json",
+      "target": "validation/reference/图3_CENH3跨真核系统树.collision.json",
+      "source_sha256": "d4db22e6c2bd3cfca9697c6343b8983be92786eb55eaadc9574419379746619f",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/图3_CENH3跨真核系统树.collision.txt",
+      "target": "validation/reference/图3_CENH3跨真核系统树.collision.txt",
+      "source_sha256": "93af05074198bd80e44ee89666f75714bf457b0236ed1c0b07a0f3498149db81",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/图4_植物CENH3复制与分化.audit_figure_collisions.py.txt",
+      "target": "validation/reference/图4_植物CENH3复制与分化.audit_figure_collisions.py.txt",
+      "source_sha256": "403c93ff15aeea3e4da8f8e457dbfaea91f01230c6a696b3e1fa42e98e3b39e8",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/图4_植物CENH3复制与分化.audit_pdf_text.py.txt",
+      "target": "validation/reference/图4_植物CENH3复制与分化.audit_pdf_text.py.txt",
+      "source_sha256": "f4dec90280084bb3cc0b08373efeea90de1cc4ed7ba47aa6a30c57af1973bf9b",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/图4_植物CENH3复制与分化.collision.json",
+      "target": "validation/reference/图4_植物CENH3复制与分化.collision.json",
+      "source_sha256": "6718b92ce117e56e6e25814ea1288e9de6f97116e54763ec223739dbbc6c5f66",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/图4_植物CENH3复制与分化.collision.txt",
+      "target": "validation/reference/图4_植物CENH3复制与分化.collision.txt",
+      "source_sha256": "403c93ff15aeea3e4da8f8e457dbfaea91f01230c6a696b3e1fa42e98e3b39e8",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/图S1_全部66条组蛋白树.audit_figure_collisions.py.txt",
+      "target": "validation/reference/图S1_全部66条组蛋白树.audit_figure_collisions.py.txt",
+      "source_sha256": "40c8943e484ee35ede618318b7556abdb5b8100cc7162441528b6df635a50001",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/图S1_全部66条组蛋白树.audit_pdf_text.py.txt",
+      "target": "validation/reference/图S1_全部66条组蛋白树.audit_pdf_text.py.txt",
+      "source_sha256": "f49ed3ff32d80d04ea36d58a8a97b4ad8cd0de285363c670b707063981b5ced2",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/图S1_全部66条组蛋白树.collision.json",
+      "target": "validation/reference/图S1_全部66条组蛋白树.collision.json",
+      "source_sha256": "80e3d4b74732e5524212fdab20e2582dce0777ed841cca4b58edbc46936fbfdf",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/图S1_全部66条组蛋白树.collision.txt",
+      "target": "validation/reference/图S1_全部66条组蛋白树.collision.txt",
+      "source_sha256": "40c8943e484ee35ede618318b7556abdb5b8100cc7162441528b6df635a50001",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/图S2_比对修剪依据.audit_figure_collisions.py.txt",
+      "target": "validation/reference/图S2_比对修剪依据.audit_figure_collisions.py.txt",
+      "source_sha256": "f0aeda663fdc33405349d3ff92eb789c9700ef45147460739a7abba6bac02cca",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/图S2_比对修剪依据.audit_pdf_text.py.txt",
+      "target": "validation/reference/图S2_比对修剪依据.audit_pdf_text.py.txt",
+      "source_sha256": "8ddc4eb5585305835c85748a05fea8d0ce61ccfc1e08eb8ad84aa7d996a97865",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/图S2_比对修剪依据.collision.json",
+      "target": "validation/reference/图S2_比对修剪依据.collision.json",
+      "source_sha256": "4cc48249521be6334818c5e58c360d88f1d7501284ad23119ffb2522019cd434",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/图S2_比对修剪依据.collision.txt",
+      "target": "validation/reference/图S2_比对修剪依据.collision.txt",
+      "source_sha256": "f0aeda663fdc33405349d3ff92eb789c9700ef45147460739a7abba6bac02cca",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/打磨版数值核验.txt",
+      "target": "validation/reference/打磨版数值核验.txt",
+      "source_sha256": "69e57c77481e128440c2906dcbb3ef94ca8d02659bf25b133ce6ce5cd3565b49",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/文字修订/10.1007_s00412-008-0161-9_metadata.json",
+      "target": "validation/reference/文字修订/10.1007_s00412-008-0161-9_metadata.json",
+      "source_sha256": "8df44e4b916dcff7ac08ecf48bd1bbf8735a6d5997d27083f9e3e42b3a6ddae6",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/文字修订/10.1073_pnas.1103190108_metadata.json",
+      "target": "validation/reference/文字修订/10.1073_pnas.1103190108_metadata.json",
+      "source_sha256": "3c75389b58ecc7604c32d947266a6f88856c06f7caec6fc8f0bbe0a84d31a367",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/文字修订/10.1093_genetics_164.2.665_metadata.json",
+      "target": "validation/reference/文字修订/10.1093_genetics_164.2.665_metadata.json",
+      "source_sha256": "7448a22913022c3aa14ba5c1015152dfaab86cd9269597ccc3c22f55e79672c2",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/文字修订/10.1105_tpc.010425_metadata.json",
+      "target": "validation/reference/文字修订/10.1105_tpc.010425_metadata.json",
+      "source_sha256": "91dc48435fec7a8f0440e7d457d0bc6af6fe719b167e75283ffb28b2f75e2e04",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/文字修订/10.1126_science.abi7489_metadata.json",
+      "target": "validation/reference/文字修订/10.1126_science.abi7489_metadata.json",
+      "source_sha256": "b2cacef0030438ae8c36493665ee6b46ae806b2aaf98fce18560b2ca020d4d0a",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/文字修订/10.1186_s13100-018-0144-1_metadata.json",
+      "target": "validation/reference/文字修订/10.1186_s13100-018-0144-1_metadata.json",
+      "source_sha256": "8de70e8b2e458452faec5a94742a2c7218ce4bebbbf3362d8a65408c1ea804e9",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/文字修订/literature_reading_sources.json",
+      "target": "validation/reference/文字修订/literature_reading_sources.json",
+      "source_sha256": "3b79b121d78328a61c8bce28aad83b13903f9f08c41e471261d4bf81708f64b0",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/文字修订/revised_paper_checks.json",
+      "target": "validation/reference/文字修订/revised_paper_checks.json",
+      "source_sha256": "0c75c7eb7675627ac841a9aaec2a6ab5b83b0b168a56fc9dbf5276a27566a1d1",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/文字修订/visual_review.json",
+      "target": "validation/reference/文字修订/visual_review.json",
+      "source_sha256": "7d247782985bcc00eb00f982bd5d09735cc5693fcbd99ad636704f3e88489e43",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/文字修订/修订正文.md",
+      "target": "validation/reference/文字修订/修订正文.md",
+      "source_sha256": "cdd8015035937e73b3979f747d9f328a75171cab7e8aa4cf5e1ae07979882592",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/文字修订/修订说明.md",
+      "target": "validation/reference/文字修订/修订说明.md",
+      "source_sha256": "5cf059c9d11ffc65abdeee53b7cfadcc30c25c3bde5856e22f67376c5558dea8",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/文字修订/字数与结构.json",
+      "target": "validation/reference/文字修订/字数与结构.json",
+      "source_sha256": "5ce97b4ff369d8fa63273191e53554b09ed3aee8fd6ffdf882861dac925f41db",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/文字修订/文献与数据复核记录.md",
+      "target": "validation/reference/文字修订/文献与数据复核记录.md",
+      "source_sha256": "5f5a3781bc2f64d7769cd44c992852fd26766d29f5cb1c1860eb3ac074a62309",
+      "copied_unchanged": true
+    },
+    {
+      "source": "06_核验/文字修订/最终正文提取.txt",
+      "target": "validation/reference/文字修订/最终正文提取.txt",
+      "source_sha256": "b87bcf0d0a531d8182bc76e2859ab7bebf741bf9cad173ff9dca271472b54280",
+      "copied_unchanged": true
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+RUN /mnt/d/Awang/Course/ABC/Cen/07_工具/iqtree-2.4.0-Linux-intel/bin/iqtree2 -s /mnt/d/Github/Any/ABC/work/replay/results/trees/histones_unique_HFD.faa -m LG+G4 -B 1000 --alrt 1000 -bnni -T 2 --seed 20261211 --prefix /mnt/d/Github/Any/ABC/work/replay/results/trees/histones_unique_HFD
+Sensitivity 53 [93.3, 98.0]

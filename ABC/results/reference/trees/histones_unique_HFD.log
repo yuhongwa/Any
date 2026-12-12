@@ -1,0 +1,179 @@
+IQ-TREE multicore version 2.4.0 for Linux x86 64-bit built Feb  7 2025
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor, Heiko Schmidt,
+Dominik Schrempf, Michael Woodhams, Ly Trong Nhan, Thomas Wong
+
+Host:    LAPTOP-2PBHLRO0 (AVX2, FMA3, 15 GB RAM)
+Command: /mnt/d/Awang/Course/ABC/Cen/07_工具/iqtree-2.4.0-Linux-intel/bin/iqtree2 -s /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/histones_unique_HFD.faa -m LG+G4 -B 1000 --alrt 1000 -bnni -T 2 --seed 20261211 --prefix /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/histones_unique_HFD
+Seed:    20261211 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Fri Dec 11 21:34:49 2026
+Kernel:  AVX+FMA - 2 threads (24 CPU cores detected)
+
+Reading alignment file /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/histones_unique_HFD.faa ... Fasta format detected
+Reading fasta file: done in 0.00101067 secs
+Alignment most likely contains protein sequences
+Alignment has 53 sequences with 90 columns, 90 distinct patterns
+68 parsimony-informative, 14 singleton sites, 8 constant sites
+            Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 1.0991e-05 secs using 100.1% CPU
+   1  Zma_CENH3     0.00%    passed     98.83%
+   2  Osa_CENH3     0.00%    passed    100.00%
+   3  Ath_CENH3     0.00%    passed     99.99%
+   4  Stu_CENH3     0.00%    passed     90.92%
+   5  Hsa_CENH3     2.22%    passed     88.85%
+   6  Dme_CENH3     0.00%    passed     39.76%
+   7  Spo_CENH3     0.00%    passed     98.41%
+   8  Sce_CENH3     0.00%    passed     94.55%
+   9  Mmu_CENH3     0.00%    passed     51.40%
+  10  Cel_CENH3     0.00%    passed     97.19%
+  11  Pfa_CENH3     0.00%    passed     99.37%
+  12  Tth_CENH3     0.00%    passed     96.74%
+  13  Ppa_CENH3     0.00%    passed     78.88%
+  14  Hvu_CENH3a    6.67%    passed     92.25%
+  15  Hvu_CENH3b    0.00%    passed     97.25%
+  16  Cre_CENH3a    0.00%    passed     99.31%
+  17  Aco_H3        0.00%    passed    100.00%
+  18  Cmo_H3        0.00%    passed    100.00%
+  19  Cre_H3        0.00%    passed     99.85%
+  20  Hsa_H3        0.00%    passed    100.00%
+  21  Dme_H3        0.00%    passed     99.99%
+  22  Cel_H3        0.00%    passed    100.00%
+  23  Sce_H3        0.00%    passed     97.07%
+  24  Spo_H3        0.00%    passed     99.96%
+  25  Pfa_H3        0.00%    passed     99.99%
+  26  Tth_H3        0.00%    passed     99.94%
+  27  Hvu_H3        0.00%    passed     99.98%
+  28  Sbi_CENH3     0.00%    passed     99.68%
+  29  Sbi_H3        0.00%    passed     99.99%
+  30  Cam_CENH3     0.00%    passed     97.55%
+  31  Asa_CENH3     3.33%    passed     99.89%
+  32  Sof_CENH3     8.89%    passed     98.93%
+  33  Egu_CENH3     0.00%    passed     99.90%
+  34  Pda_CENH3     0.00%    passed     99.94%
+  35  Pda_H3        0.00%    passed     99.99%
+  36  Mac_CENH3     0.00%    passed     94.66%
+  37  Aco_CENH3     0.00%    passed     99.31%
+  38  Ace_CENH3     0.00%    passed     90.91%
+  39  Peq_CENH3     0.00%    passed     99.47%
+  40  Bra_CENH3     0.00%    passed     98.79%
+  41  Dpu_CENH3     0.00%    passed     96.53%
+  42  Ppe_CENH3     0.00%    passed     98.60%
+  43  Vvi_CENH3     0.00%    passed     99.43%
+  44  Csa_CENH3     0.00%    passed     97.17%
+  45  Cmo_CENH3     0.00%    passed     99.98%
+  46  Ssy_CENH3a    0.00%    passed     96.64%
+  47  Ssy_CENH3b    0.00%    passed     99.29%
+  48  Tae_CENH3     0.00%    passed     96.29%
+  49  Tae_H3        0.00%    passed    100.00%
+  50  Dre_CENH3     0.00%    passed     80.52%
+  51  Dre_H3        0.00%    passed    100.00%
+  52  Gga_CENH3     0.00%    passed     26.47%
+  53  Xtr_CENH3     0.00%    passed     42.80%
+****  TOTAL         0.40%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.005 seconds
+Generating 1000 samples for ultrafast bootstrap (seed: 20261211)...
+
+NOTE: 4 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -3692.091
+2. Current log-likelihood: -3654.416
+3. Current log-likelihood: -3652.934
+Optimal log-likelihood: -3652.923
+Gamma shape alpha: 0.745
+Parameters optimization took 3 rounds (0.078 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.0632025 secs using 198.2% CPU
+Computing ML distances took 0.063676 sec (of wall-clock time) 0.125378 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.000929716 secs using 108.3% CPU
+Computing RapidNJ tree took 0.012137 sec (of wall-clock time) 0.008741 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -3640.266
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.188 second
+Computing log-likelihood of 98 initial trees ... 0.606 seconds
+Current best score: -3635.765
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -3617.528
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -3612.690
+Iteration 10 / LogL: -3621.881 / Time: 0h:0m:2s
+Iteration 20 / LogL: -3618.092 / Time: 0h:0m:3s
+Finish initializing candidate tree set (16)
+Current best tree score: -3612.690 / CPU time: 2.793
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 27: -3610.024
+Iteration 30 / LogL: -3611.220 / Time: 0h:0m:4s (0h:0m:14s left)
+Iteration 40 / LogL: -3610.024 / Time: 0h:0m:5s (0h:0m:12s left)
+Iteration 50 / LogL: -3611.266 / Time: 0h:0m:6s (0h:0m:10s left)
+Iteration 60 / LogL: -3610.024 / Time: 0h:0m:7s (0h:0m:8s left)
+Iteration 70 / LogL: -3610.024 / Time: 0h:0m:9s (0h:0m:7s left)
+Iteration 80 / LogL: -3610.466 / Time: 0h:0m:10s (0h:0m:6s left)
+Iteration 90 / LogL: -3610.024 / Time: 0h:0m:11s (0h:0m:4s left)
+Iteration 100 / LogL: -3615.765 / Time: 0h:0m:12s (0h:0m:3s left)
+Iteration 110 / LogL: -3612.877 / Time: 0h:0m:13s (0h:0m:2s left)
+Iteration 120 / LogL: -3612.401 / Time: 0h:0m:15s (0h:0m:0s left)
+Refining ufboot trees with NNI 1 branch...
+100 samples done
+200 samples done
+300 samples done
+400 samples done
+500 samples done
+600 samples done
+700 samples done
+800 samples done
+900 samples done
+1000 samples done
+Total 1000 ufboot trees refined
+TREE SEARCH COMPLETED AFTER 128 ITERATIONS / Time: 0h:0m:52s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -3610.024
+Optimal log-likelihood: -3610.024
+Gamma shape alpha: 0.750
+Parameters optimization took 1 rounds (0.015 sec)
+BEST SCORE FOUND : -3610.024
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+0.049 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/histones_unique_HFD.splits.nex
+Total tree length: 13.162
+
+Total number of iterations: 128
+CPU time used for tree search: 103.034 sec (0h:1m:43s)
+Wall-clock time used for tree search: 51.956 sec (0h:0m:51s)
+Total CPU time used: 103.638 sec (0h:1m:43s)
+Total wall-clock time used: 52.455 sec (0h:0m:52s)
+UFBoot trees printed to /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/histones_unique_HFD.ufboot
+
+Computing bootstrap consensus tree...
+Reading input file /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/histones_unique_HFD.splits.nex...
+53 taxa and 834 splits.
+Consensus tree written to /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/histones_unique_HFD.contree
+Reading input trees file /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/histones_unique_HFD.contree
+Log-likelihood of consensus tree: -3610.024
+
+Analysis results written to: 
+  IQ-TREE report:                /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/histones_unique_HFD.iqtree
+  Maximum-likelihood tree:       /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/histones_unique_HFD.treefile
+  Likelihood distances:          /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/histones_unique_HFD.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/histones_unique_HFD.splits.nex
+  Consensus tree:                /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/histones_unique_HFD.contree
+  UFBoot trees:                  /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/histones_unique_HFD.ufboot
+  Screen log file:               /mnt/d/Awang/Course/ABC/Cen/03_分析/trees/histones_unique_HFD.log
+
+Date and Time: Fri Dec 11 21:35:43 2026

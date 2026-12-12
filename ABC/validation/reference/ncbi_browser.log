@@ -1,0 +1,17 @@
+FASTA pre [
+  '>NP_563627.1 Histone superfamily protein [Arabidopsis thaliana]\n' +
+    'MARTKHRVTRSQPRNQTDAAGASSSQAAGPTTTPTRRGGEGGDNTQQTNPTTSPATGTRRGAKRSRQAMP\n' +
+    'RGSQKKSYRYRPGTVALKEIRHFQKQTNLLIPAASFIREVRSITHMLAPPQINRWTAEALVALQEAAEDY\n' +
+    'LVGLFSDSMLCAIHARRVTLMRKDFELARRLGGKGRPW\n' +
+    '\n'
+]
+page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastn&PAGE_TYPE=BlastSearch&BLAST_SPEC=blast2seq&LINK_LOC=blasttab", waiting until "domcontentloaded"
+
+    at D:\Awang\Course\ABC\Cen\02_代码\08_ncbi_screenshots.js:14:9 {
+  log: [
+    '  - navigating to "https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastn&PAGE_TYPE=BlastSearch&BLAST_SPEC=blast2seq&LINK_LOC=blasttab", waiting until "domcontentloaded"'
+  ],
+  name: 'TimeoutError'
+}

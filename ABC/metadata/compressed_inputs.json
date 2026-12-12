@@ -1,0 +1,16 @@
+[
+  {
+    "archive": "data/external/Viridiplantae_v4.0.fasta.gz",
+    "target": "data/inputs/Viridiplantae_v4.0.fasta",
+    "bytes": 15535593,
+    "sha256": "7092949ae957a8c8959c5bc4e5e1b1cadddc2d0b3b6042999fc4154f4a946450",
+    "archive_sha256": "3c12f9057498c551fe581017b6f6b47ae20cc36f826205c9c08d2f689be09a41"
+  },
+  {
+    "archive": "data/external/Viridiplantae_v4.0_ALL_DNA.fasta.gz",
+    "target": "data/inputs/Viridiplantae_v4.0_ALL_DNA.fasta",
+    "bytes": 134166009,
+    "sha256": "5e605b14df5a7e6de27a4139b7c5604b6f0a2cfa6f17e16584bfeb0042ae62d4",
+    "archive_sha256": "1f66cb20c57f9b8f4fba29996d74a5dc48e2a9e7389b9d5240d8a9b3f3401ccf"
+  }
+]

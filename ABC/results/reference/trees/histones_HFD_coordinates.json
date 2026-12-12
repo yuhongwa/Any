@@ -1,0 +1,9 @@
+{
+  "reference": "Hsa_H3 P68431",
+  "residues": "45-135 inclusive",
+  "alignment_columns_1based": [
+    266,
+    369
+  ],
+  "rationale": "Conserved H3 fold region; N-terminal tail excluded before automated column filtering"
+}

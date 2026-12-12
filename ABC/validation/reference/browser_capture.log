@@ -1,0 +1,133 @@
+UNIPROT DOWNLOAD 430	71-96	in isoform 2
+1 Publication	
+Tools
+Add
+Keywords
+Coding sequence diversity
+#Alternative splicing
+Technical term
+#3D-structure
+#Proteomics identification
+#Reference proteome
+Sequence databases
+CCDS
+CCDS1729.1 [P49450-1]
+CCDS42662.1 [P49450-2]
+PIR
+I38855I38855
+RefSeq
+NP_001035891.1NM_001042426.2 [P49450-2]
+NP_001800.1NM_001809.4 [P49450-1]
+	NUCLEOTIDE SEQUENCE	PROTEIN SEQUENCE	MOLECULE TYPE	STATUS
+	U14518
+EMBL· GenBank· DDBJ	AAA57416.1
+EMBL· GenBank· DDBJ	mRNA	
+	BT007246
+EMBL· GenBank· DDBJ	AAP35910.1
+EMBL· GenBank· DDBJ	mRNA	
+	AC011740
+EMBL· GenBank· DDBJ	AAX93267.1
+EMBL· GenBank· DDBJ	Genomic DNA	
+	CH471053
+EMBL· GenBank· DDBJ	EAX00669.1
+EMBL· GenBank· DDBJ	Genomic DNA	
+	CH471053
+EMBL· GenBank· DDBJ	EAX00670.1
+EMBL· GenBank· DDBJ	Genomic DNA	
+	BC000881
+EMBL· GenBank· DDBJ	AAH00881.1
+EMBL· GenBank· DDBJ	mRNA	
+	BC002703
+EMBL· GenBank· DDBJ	AAH02703.1
+EMBL· GenBank· DDBJ	mRNA	
+	U82609
+EMBL· GenBank· DDBJ	AAB47505.1
+EMBL· GenBank· DDBJ	Genomic DNA	
+Genome annotation databases
+Ensembl
+ENST00000233505.12ENSP00000233505.8ENSG00000115163.16 [P49450-2]
+ENST00000335756.9ENSP00000336868.4ENSG00000115163.16 [P49450-1]
+ENST00000916420.1ENSP00000586479.1ENSG00000115163.16 [P49450-1]
+GeneID
+1058
+KEGG
+hsa:1058
+MANE-Select
+ENST00000335756.9ENSP00000336868.4NM_001809.4NP_001800.1
+UCSC
+uc002rhr.4human [P49450-1]
+Similar Proteins
+UniRef clusters
+Homologs
+Orthologs & paralogs
+Phylogenomic databases
+GeneTree
+ENSGT01160000290809
+HOGENOM
+CLU_078295_3_2_1
+InParanoid
+P49450
+OMA
+AREICVI
+OrthoDB
+842664at2759
+PAN-GO
+P494508 GO annotations based on evolutionary models
+PhylomeDB
+P49450
+eggNOG
+KOG1745Eukaryota
+Organism-specific databases
+AGR
+HGNC:1851
+Disclaimer
+Any medical or genetic information present in this entry is provided for research, educational and informational purposes only. It is not in any way intended to be used as a substitute for professional medical advice, diagnosis, treatment or care. Our staff consists of biologists and biochemists that are not trained to give medical advice.
+This website requires cookies, and the limited processing of your personal data in order to function. By using the site you are agreeing to this as outlined in our Privacy Notice.I agree, dismiss this banner
+Help
+⬆
+① 记录稳定编号
+② 人工审核状态
+③ 核对物种
+④ 下载入口
+真实网页截图｜红框和编号为后加操作标注
+Download
+Dataset
+Entry   
+Features Only   
+Variations (includes UniProtKB)   (No data available)
+RNA Editing   (No data available)
+Mutagenesis (includes UniProtKB)   (No data available)
+Genomic Coordinates   (No data available)
+Proteomics-nonPTM   (No data available)
+Proteomics-PTM   (No data available)
+Human Proteome Project   (No data available)
+Epitope   (No data available)
+Antigen   (No data available)
+InterPro Representative Domains   (No data available)
+AlphaFold Confidence   (No data available)
+AlphaFold Coordinates   (No data available)
+AlphaMissense Annotations   (No data available)
+Format
+Text
+FASTA (canonical)
+FASTA (canonical & isoform)
+JSON
+XML
+RDF/XML
+GFF
+Generate URL for API
+Preview
+Cancel
+Download
+
+
+locator.scrollIntoViewIfNeeded: Timeout 30000ms exceeded.
+Call log:
+  - waiting for getByRole('link', { name: 'Viridiplantae_v4.0.fasta', exact: true }).first()
+
+    at D:\Awang\Course\ABC\Cen\02_代码\07_database_screenshots.js:19:103 {
+  log: [
+    "  - waiting for getByRole('link', { name: 'Viridiplantae_v4.0.fasta', exact: true }).first()"
+  ],
+  name: 'TimeoutError'
+}
