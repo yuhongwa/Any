@@ -1,0 +1,121 @@
+{
+  "status": "PASS_STRUCTURAL_AND_NUMERICAL",
+  "pages": [
+    {
+      "page": 1,
+      "characters": 1261,
+      "outside_page_blocks": [],
+      "text": "《实用生物信息技术》课程论文 \n— 1 — \n植物着丝粒重复序列的转座子关联 \n与CENH3 的跨真核比较 \n摘要：着丝粒能够维持染色体稳定分离，其DNA 组成却在物种间差异很大。为考察植物着丝粒重\n复与反转录转座子的关系，本研究结合数据库"
+    },
+    {
+      "page": 2,
+      "characters": 897,
+      "outside_page_blocks": [],
+      "text": "《实用生物信息技术》课程论文 \n— 2 — \n分析用于追踪局部序列联系，蛋白分析用于比较跨物种同源域，二者不拼接为同一套\n系统树。 \n2 材料与方法 \n2.1 序列来源与取样 \n核酸查询共14 条，其中13 条为生物材料，1 条为技术阳性对"
+    },
+    {
+      "page": 3,
+      "characters": 1244,
+      "outside_page_blocks": [],
+      "text": "《实用生物信息技术》课程论文 \n— 3 — \nRT 共56 条，包括8 个植物LTR 谱系的40 条、真菌与鱼类参照5 条、酵母\nTy1/Ty3 各1 条、衣藻和团藻共4 条，以及HIV-1、MLV、RSV、HTLV-1 和PFV 的5\n条"
+    },
+    {
+      "page": 4,
+      "characters": 1231,
+      "outside_page_blocks": [],
+      "text": "《实用生物信息技术》课程论文 \n— 4 — \n另用MEGA-CC 12.0.15 做邻接法（NJ）对照：蛋白采用Poisson 距离，小麦7 条\n同源DNA 片段采用p 距离，均设1000 次常规bootstrap 和Complete de"
+    },
+    {
+      "page": 5,
+      "characters": 461,
+      "outside_page_blocks": [],
+      "text": "《实用生物信息技术》课程论文 \n— 5 — \nCEN180 的两段匹配分别落在Ale 记录3–158 位和5945–6108 位，均在推定LTR\n边界之外。匹配因此更符合宿主侧翼序列被一并收入转座子记录的情形，不能作为\nCEN180 由Al"
+    },
+    {
+      "page": 6,
+      "characters": 1136,
+      "outside_page_blocks": [],
+      "text": "《实用生物信息技术》课程论文 \n— 6 — \n3.2 CRM 分支在不同RT 取样下保留 \n56 条RT 的最优模型为LG+R5，CRM 的6 条参照共同成支，支持度为98.1/99\n（图2）。这6 条参照来自不同种子植物，说明本次取样中的"
+    },
+    {
+      "page": 7,
+      "characters": 125,
+      "outside_page_blocks": [],
+      "text": "《实用生物信息技术》课程论文 \n— 7 — \n \n图2 56 条RT 结构域的最大似然树。基于151 个位点，LG+R5 模型。蓝色为CRM，橙色为酵母\nTy1/Ty3，青色为藻类RT，紫色为病毒参照；主要分支支持见图下注。展示根不代表演化"
+    },
+    {
+      "page": 8,
+      "characters": 138,
+      "outside_page_blocks": [],
+      "text": "《实用生物信息技术》课程论文 \n— 8 — \n \n图3 44 种真核生物79 条组蛋白的HFD 最大似然树。基于89 个位点，Q.insect+G4 模型。36 条H3 仅\n在显示时折叠，推断仍使用全部序列；橙色为酵母，青色为藻类。根置于C"
+    },
+    {
+      "page": 9,
+      "characters": 901,
+      "outside_page_blocks": [],
+      "text": "《实用生物信息技术》课程论文 \n— 9 — \n4 讨论 \n4.1 追踪重复来源，首先要解释匹配位置 \n三组核酸阳性结果说明，相似性搜索必须与元件结构一起解读。pBs301 的联系涉\n及预测编码区，玉米候选涉及LTR 及非翻译区，CEN180"
+    },
+    {
+      "page": 10,
+      "characters": 2945,
+      "outside_page_blocks": [],
+      "text": "《实用生物信息技术》课程论文 \n— 10 — \n5 结论与课程学习体会 \n核酸检索支持pBs301 与CRW 编码区、玉米候选与CRM LTR–UTR 的部分联系，\n而CEN180 主要匹配元件侧翼。RT 和HFD 树分别保留CRM 及CE"
+    },
+    {
+      "page": 11,
+      "characters": 2592,
+      "outside_page_blocks": [],
+      "text": "《实用生物信息技术》课程论文 \n— 11 — \n[14] Llorens C, Futami R, Covelli L, et al. The Gypsy Database (GyDB) of mobile genetic elements"
+    },
+    {
+      "page": 12,
+      "characters": 1594,
+      "outside_page_blocks": [],
+      "text": "《实用生物信息技术》课程论文 \n— 12 — \n附录A 取样物种与序列记录 \n表A1 按物种列出全部组蛋白输入。表内“未纳入”仅表示本研究没有使用该类型记录，不表示该物\n种缺少相应基因；Brassica campestris 按Brassi"
+    },
+    {
+      "page": 13,
+      "characters": 1297,
+      "outside_page_blocks": [],
+      "text": "《实用生物信息技术》课程论文 \n— 13 — \n类群 \n物种 \nCENH3 登录号 \nH3 登录号 \n酵母 \nCandida albicans \nQ59LN9 \nQ59VN2 \n酵母 \nCandida glabrata \nQ874J6 \nP"
+    },
+    {
+      "page": 14,
+      "characters": 613,
+      "outside_page_blocks": [],
+      "text": "《实用生物信息技术》课程论文 \n— 14 — \n附录B 数据库检索与下载操作 \n表B1 数据库用途与检索入口 \n数据库 \n用途 \n检索与核对事项 \nNCBI Nucleotide \nhttps://www.ncbi.nlm.nih.gov/"
+    },
+    {
+      "page": 15,
+      "characters": 159,
+      "outside_page_blocks": [],
+      "text": "《实用生物信息技术》课程论文 \n— 15 — \n \n图B1 NCBI Protein 记录。核对拟南芥CENH3 的登录号NP_563627.1、物种与HTR12 基因信息，再查\n看FASTA。 \n \n图B2 UniProtKB 的人CEN"
+    },
+    {
+      "page": 16,
+      "characters": 133,
+      "outside_page_blocks": [],
+      "text": "《实用生物信息技术》课程论文 \n— 16 — \n \n图B3 REXdb 文件列表。蛋白域库、核酸库、谱系表与宿主来源表配套使用。 \n \n图B4 AB088402.1 的NCBI 网页BLAST 结果。自匹配与所在克隆的匹配用于记录核验，不计"
+    },
+    {
+      "page": 17,
+      "characters": 1841,
+      "outside_page_blocks": [],
+      "text": "《实用生物信息技术》课程论文 \n— 17 — \n附录C 分析参数、文件与MEGA 操作 \n表C1 核心分析参数 \n步骤 \n软件与版本 \n设置 \n串联重复识别 \nTRF 4.10.0rc2 \n2 7 7 80 10 50 2000 \n核酸相似"
+    },
+    {
+      "page": 18,
+      "characters": 116,
+      "outside_page_blocks": [],
+      "text": "《实用生物信息技术》课程论文 \n— 18 — \n \n图C1 排除病毒后重新比对的51 条RT 最大似然树。221 个位点，LG+G4 模型；CRM 分支支持为\n94.8/100。它是改变取样后的分析，不直接与含病毒树的枝长比较。 \n"
+    }
+  ],
+  "page_count": 18,
+  "references": 26,
+  "citation_fields": 30,
+  "figures": 8,
+  "tables": 8,
+  "editorial_markers": "absent",
+  "personal_information": "not supplied; no placeholders",
+  "visual_review": "Required separately; not inferred from this automatic audit"
+}

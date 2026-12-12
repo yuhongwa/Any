@@ -24,7 +24,7 @@
 
 `expand_figures.py`读取真实treefile；36条H3只在显示时折叠，推断仍用79条。支持度先按未定根二分割保存，再改变显示根，避免错配标签。PDF/SVG保持文本，PNG300dpi。源数据坐标及标签见`figures/expansion_v2/source_data.json`。
 
-`expand_report.py`从保留的课程论文定稿插入扩展方法、结果、讨论与附录E；原数值明确属于原版，新增数值属于扩展版。新参考文献带Word书签与REF交叉引用。Windows可运行`powershell -File scripts/render_expanded_report.ps1`，需安装Microsoft Word；该步骤只打开、保存并关闭指定报告。纯Linux生成DOCX不依赖Word，版式可能受本地字体影响。
+当前整篇课程论文由`build_course_paper.py`生成，统一使用79条组蛋白和56条RT作为正文分析对象，并将MEGA列为方法对照。正文没有版本叙事，参考文献使用黑色上标REF交叉引用和DOI链接。Windows可运行`render_course_paper.ps1 -InputDocx <路径>`导出，再用`verify_course_paper_fields.ps1`验证实际引用域。两个脚本只处理指定文档，不关闭用户其他文档。纯Linux生成DOCX不依赖Word，版式可能受字体影响。`expand_report.py`及此前各生成器作为历史代码保留，不是当前提交稿入口。
 
 数据库网页截图属于历史真实浏览过程，红框是后加标注。联网重跑页面可能变化；扩展模块保留API原始响应，没有伪造新网页操作。
 

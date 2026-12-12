@@ -2,7 +2,7 @@
 
 《实用生物信息技术》课程项目。用公开序列完成数据库相似性搜索、序列比对和系统发生分析，考察植物着丝粒重复与LTR元件的关系，并以酵母、藻类和逆转录病毒扩展比较。**这里提供的是已运行的分析与证据，不是预测效果图。**
 
-首先阅读[整合课程论文（Word）](reports/ABC_课程论文_扩展版.docx)或[PDF](reports/ABC_课程论文_扩展版.pdf)。正文解释问题、方法和结果；复现操作、序列清单、真实数据库截图和扩展系统树放在同一文档附录。姓名、学号、分组仍留作作者本人填写。
+首先阅读[课程论文提交版（Word）](reports/ABC_课程论文_提交版.docx)或[PDF](reports/ABC_课程论文_提交版.pdf)。全文按研究问题统一组织，附录A–C提供序列清单、真实数据库截图、参数及MEGA操作。正文不含版本叙事，依作者要求不填写个人信息，也不留占位文字；原指定文件`ABC_课程论文_扩展版.docx`已同步为相同内容。改写前的文档保存在`reports/archive`。
 
 希望使用记事本或MEGA：打开[MEGA实操目录](mega/README.md)，其中有原始FASTA文本、MEGA比对、可导入的树，以及本机**MEGA-CC12实际计算的3组NJ＋1000次常规bootstrap结果**。与主ML分析分开解释。
 
@@ -59,10 +59,11 @@ python scripts/workflow.py compare --workspace work/reproduce
 python scripts/expand_analysis.py --out work/expansion_v2
 python scripts/expansion_search.py --out work/expansion_v2/blast
 python scripts/expand_figures.py --analysis work/expansion_v2 --out work/expansion_v2/figures
-python scripts/expand_report.py --analysis work/expansion_v2 --figures work/expansion_v2/figures --out work/expansion_v2/ABC_report.docx
 ```
 
 序列来自缓存，建树阶段不需要联网。`expand_collect.py`、`fetch_expansion_literature.py`只用于重新检索来源；数据库更新后的实时结果可能与缓存不同。[扩展统计与分析结论](docs/EXPANSION.md)列出材料、缺失和解释。
+
+论文生成与分析重跑分开。使用已发布的冻结结果生成整篇论文：`python scripts/build_course_paper.py --out work/course_paper.docx`。Windows下运行`powershell -File scripts/render_course_paper.ps1 -InputDocx <docx路径>`导出PDF，再用`audit_submission_paper.py`核验。正文可读稿保存在[course_paper_final.md](docs/course_paper_final.md)；`expand_report.py`作为历史生成器保留。
 
 ## 目录
 

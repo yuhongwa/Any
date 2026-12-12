@@ -12,7 +12,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 R=Path(__file__).resolve().parents[1]
-p=argparse.ArgumentParser();p.add_argument('--analysis',type=Path,default=R/'results/expansion_v2');p.add_argument('--out',type=Path,default=R/'work/expansion_figures');args=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('--analysis',type=Path,default=R/'results/expansion_v2');p.add_argument('--out',type=Path,default=R/'work/expansion_figures');p.add_argument('--integrated',action='store_true',help='Display one unified sample without change markers');args=p.parse_args()
 A=args.analysis.resolve();O=args.out.resolve();O.mkdir(parents=True,exist_ok=True)
 plt.rcParams.update({'font.family':'sans-serif','font.sans-serif':['DejaVu Sans'],'font.size':6,'pdf.fonttype':42,'svg.fonttype':'none','axes.linewidth':.5})
 H=json.loads((R/'data/expansion_v2/histones_expanded_manifest.json').read_text(encoding='utf8'))
@@ -52,7 +52,7 @@ for name,manifest in [('histones_expanded',H),('RT_expanded',RT),('RT_cellular',
         else:
             group=m['group'];color='#8058A5' if group=='Retrovirus' else '#C46B31' if group.startswith('Yeast_Ty') else '#168B87' if group=='Algal_LTR' else '#2B5C95' if m['clade']=='CRM' else '#6A7078'
             text=f'{t.name}  '+(m['accession'] if group=='Retrovirus' else org)
-        return ('* ' if new else '')+text,color
+        return ('* ' if new and not args.integrated else '')+text,color
     for c in tree.find_clades():
         x=depth[c]
         if c.clades:
@@ -73,7 +73,7 @@ for name,manifest in [('histones_expanded',H),('RT_expanded',RT),('RT_cellular',
     scale=.1 if maximum<2 else .5
     ax.plot([0,scale],[len(leaves)-.05]*2,color='#333333',lw=1)
     ax.text(scale/2,len(leaves)+.6,f'{scale:g} substitutions/site',ha='center',fontsize=6.2)
-    fig.text(.035,.047,'* New: yeast (orange), algae (teal), virus (purple). '+support_note,fontsize=6.2)
+    fig.text(.035,.047,('Yeast (orange); algae (teal); virus (purple). ' if args.integrated else '* New: yeast (orange), algae (teal), virus (purple). ')+support_note,fontsize=6.2)
     fig.text(.035,.027,'Key-split support: SH-aLRT / UFBoot (1,000 each). Display root gives no evolutionary direction.',fontsize=6)
     fig.canvas.draw()
     # One plot area: comparison-panel alignment is not applicable.

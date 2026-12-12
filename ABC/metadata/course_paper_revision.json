@@ -1,0 +1,14 @@
+{
+  "original_path": "reports/ABC_课程论文_扩展版.docx",
+  "submission_copy": "reports/ABC_课程论文_提交版.docx",
+  "before_document": "reports/archive/ABC_课程论文_20261212_重写前.docx",
+  "before_sha256": "f347bd166491db45a84a1bc5831f13f04225389e2a6b690edfaf8b7f009350f3",
+  "final_sha256": "ddfa3d83a881865fa61811e6371426c9ea24e893b79dfa8b3e64aedf9a7312c8",
+  "pdf_sha256": "6b92a3c7c106eca82e1b4bfa45c0854bfe4a3abc11670ba9f54cd185528ef242",
+  "pages": 18,
+  "references": 26,
+  "figures": 8,
+  "tables": 8,
+  "identity_information": "not supplied; no placeholders inserted",
+  "analyses": "Frozen results unchanged; presentation and manuscript reorganized"
+}

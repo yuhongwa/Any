@@ -4,7 +4,7 @@ type: software
 title: "ABC: reproducible comparative analysis of centromere repeats, LTR RT and CENH3"
 authors:
   - name: "ABC project contributors"
-version: 0.2.1
+version: 0.2.2
 date-released: 2026-12-12
 url: "https://github.com/yuhongwa/Any/tree/master/ABC"
 repository-code: "https://github.com/yuhongwa/Any"

@@ -6,6 +6,10 @@ import fitz
 from PIL import Image,ImageDraw
 R=Path(__file__).resolve().parents[1];O=R/'validation/expanded_report';O.mkdir(parents=True,exist_ok=True)
 doc=Document(R/'reports/ABC_课程论文_扩展版.docx')
+if 'paper_ref_' in doc._element.xml:
+    import subprocess,sys
+    subprocess.run([sys.executable,str(R/'scripts/audit_submission_paper.py'),'--docx',str(R/'reports/ABC_课程论文_扩展版.docx')],check=True)
+    raise SystemExit(0)
 text='\n'.join(p.text for p in doc.paragraphs)+'\n'+'\n'.join(c.text for t in doc.tables for row in t.rows for c in row.cells)
 checks={s:s in text for s in ['79条','44种','41种','97.5/97','98.1/99','94.8/100','99.3/100','89个位点','151个位点','221个位点','附录E','M1UPI1','Q59LN9','P04585','不能判定植物LTR元件来自哪一种现存病毒']}
 assert all(checks.values()),checks
